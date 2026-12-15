@@ -1,0 +1,13 @@
+DIERS RefHub v0.15.3 – Clinical Evaluation: größere Funktionserweiterung
+
+1) Bestehende klinische Bewertungen können einzeln nach Bestätigung gelöscht werden.
+   Der gelöschte Datensatz wird vor dem Entfernen als Snapshot im lokalen Auditprotokoll gespeichert.
+   Ein unabhängiger zweiter Bewertungsdatensatz und die Literaturreferenz bleiben erhalten.
+2) Frei definierte Schemafelder können gefiltert werden: Enthält / Gleich / Größer / Kleiner.
+   Zahlenvergleiche werden nur bei numerischen Schemafeldern ausgeführt; Datumsfelder können ebenfalls verglichen werden.
+3) Strukturierter HTML-Bewertungsbericht mit den gerade gefilterten Bewertungen und ihren vollständigen Schemafeldwerten.
+4) Audit-Export als JSON; bestehender CSV-/JSON-Datenexport bleibt vorhanden.
+5) SQLite-Schema 5 -> 6 mit vorheriger Migrationssicherung; Bestandsdaten werden nicht verändert.
+
+Abnahme auf Windows: siehe Testbericht_v0_15_3.md
+Lokale Installation: RefHub_starten.bat. Bibliothek vor Versionswechsel sichern.

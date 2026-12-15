@@ -1,0 +1,22 @@
+DIERS RefHub v0.14.9 – REF-05 Dublettenkontrolle
+Datum: 27.11.2026
+
+Änderungen:
+- PMID-Vergleich ignoriert Formatzeichen und führende Nullen.
+- Ergänzende, konservative Erkennung ähnlicher Titel unter Berücksichtigung von Autor/Jahr.
+- Verdächtige Treffer erhalten den Status "zur Prüfung"; kein automatischer Merge.
+- RIS/EndNote/NBIB-, CSL-JSON- und Scholar-Importvorschau zeigen bei erkannten Kandidaten einen Vergleich von Titel, Autoren, Jahr, DOI, PMID, Journal, Band, Heft und Seiten.
+- Bestehende Lösch-/Importregeln bleiben erhalten. Weder neue Zusammenführungsfunktionen noch automatische Löschungen.
+
+Durchgeführte Tests:
+- 162/162 Python unittest erfolgreich.
+- 43/43 JavaScript-Testdateien erfolgreich, darunter 7 neue gezielte REF-05-Prüfungen.
+- JavaScript-Syntaxprüfung mit node --check erfolgreich.
+- ZIP-Integrität geprüft.
+
+Nicht geprüft:
+- Windows-GUI-End-to-End-Interaktion. Vergleichsdarstellung nur per Code-/JavaScript-Test abgedeckt.
+- Die vollständige manuelle Zusammenführung bibliografischer Datensätze ist nicht implementiert. REF-05 bleibt in diesem Teil offen.
+- Realistische false-positive/false-negative-Raten erfordern einen kuratierten Referenzkorpus.
+
+Benötigte Dateien: keine. Vor Versionswechsel lokale SQLite-Sicherung erstellen.
