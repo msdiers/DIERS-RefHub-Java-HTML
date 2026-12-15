@@ -1,0 +1,13 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const html=fs.readFileSync(path.join(__dirname,'..','DIERS_RefHub_v0_16_6.html'),'utf8');
+const script=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)][0][1];
+let start=script.indexOf('/* v0.14.20: ordered free-form bibliographic list formatter.');
+let end=script.indexOf('function exportSelected()',start);
+assert(start>0&&end>start);
+let fragment=script.slice(start,end);
+const ctx=vm.createContext({refs:[{id:'one',sequence:13, title:'Test',authors:'A; B',year:'2026',journal:'Test Journal',customFields:{'Study Design':'RCT'}}],rhFieldTemplates:[],exportFields:['title'],rhSequenceText:r=>String(r.sequence),checked:new Set(),rhActiveExportProfile:null,esc:x=>x});
+vm.runInContext(fragment,ctx);
+assert.equal(vm.runInContext("rhFormattedRecords(refs,{fields:['title','custom:Study Design','year'],separator:' | ',recordSeparator:'\\n',numbered:false,missing:'omit',authorStyle:'as-is'})",ctx),'Test | RCT | 2026');
+assert.equal(vm.runInContext("rhFormattedRecords(refs,{fields:['title','pmid'],separator:'; ',recordSeparator:'\\n',numbered:false,missing:'placeholder'})",ctx),'Test; [–]');
+assert(vm.runInContext('rhFormatAvailableFields().includes("custom:Study Design")',ctx));
+console.log('0.14.17 ordered custom fields, missing-data rules, and preview formatting passed');

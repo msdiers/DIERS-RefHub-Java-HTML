@@ -1,0 +1,10 @@
+const assert=require('assert'),fs=require('fs'),path=require('path');
+const src=fs.readFileSync(path.join(__dirname,'..','DIERS_RefHub_v0_16_6.html'),'utf8');
+assert(src.includes('async function rhScholarEnrichPending('));
+assert(src.includes('async function rhEnrichLookup('));
+assert(src.includes('function rhEnrichCurrent('));
+assert(src.includes('Fehlende Metadaten suchen'));
+assert(src.includes("/^\\d+$/.test(q)?rhSequenceText(r).includes(q)"));
+assert(src.includes('if(rhScholarEnrichBusy)'));
+assert(src.includes('if(!String(r[f]||\'\').trim()'));
+console.log('Metadata enrichment UI: 7 assertions passed');
