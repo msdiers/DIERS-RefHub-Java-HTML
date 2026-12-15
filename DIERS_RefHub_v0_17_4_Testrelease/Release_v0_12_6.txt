@@ -1,0 +1,8 @@
+DIERS RefHub v0.12.6 – PDF-Identitätsprüfung
+- Lokal gebündelter pypdf-Textparser (BSD-Lizenz beigefügt), kein Installer oder Online-KI-Dienst notwendig.
+- DOI, Publikationstitel, Erstautor und Jahr in den ersten drei PDF-Seiten geprüft.
+- Hinweise: hohe Übereinstimmung / teilweise Übereinstimmung / möglicherweise andere Publikation / nicht prüfbar.
+- Befunde nur als Plausibilitätsprüfung; alle PDFs weiterhin visuell prüfen.
+- Kein OCR, keine automatische Ablehnung, keine Änderung der Bibliotheksdaten ohne Bestätigung.
+- Die Vorschau archiviert weiterhin nichts; Übernahme nutzt dieselben Bytes.
+- SQLite-Schema unverändert.

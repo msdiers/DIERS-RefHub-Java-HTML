@@ -1,0 +1,764 @@
+[
+  [
+    "python",
+    "test_author_enrichment_0146.py",
+    "PASS",
+    "....\n----------------------------------------------------------------------\nRan 4 tests in 0.000s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_backup_migrations.py",
+    "PASS",
+    "b_before_schema_2_to_7_20261207T132150Z_f529a85c.sqlite3\n.Sicherung vor Datenbankmigration: /tmp/tmpz7wmde98/Backups/RefHub_before_schema_2_to_7_20261207T132150Z_a7ea1da6.sqlite3\n.Sicherung vor Datenbankmigration: /tmp/tmpxaf3snlk/Backups/RefHub_before_schema_2_to_7_20261207T132150Z_6692c70b.sqlite3\n.\n----------------------------------------------------------------------\nRan 5 tests in 0.225s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_clinical_assessment_delete_0153.py",
+    "PASS",
+    ".Sicherung vor Datenbankmigration: /tmp/tmp18y9nj_9/Backups/RefHub_before_schema_5_to_7_20261207T132150Z_a69e7aaa.sqlite3\n..\n----------------------------------------------------------------------\nRan 3 tests in 0.205s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_clinical_assessment_http_0153.py",
+    "PASS",
+    "-0551cc118b81 HTTP/1.1\" 200 -\n127.0.0.1 - \"DELETE /api/evaluation/assessments/8db009fa-405b-4445-8ffc-0551cc118b81 HTTP/1.1\" 404 -\n127.0.0.1 - \"GET /api/evaluation/assessments HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/evaluation/audit HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/evaluation/audit HTTP/1.1\" 403 -\n.\n----------------------------------------------------------------------\nRan 1 test in 0.601s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_clinical_evaluation_0150.py",
+    "PASS",
+    ".Sicherung vor Datenbankmigration: /tmp/tmpqvgh52wv/Backups/RefHub_before_schema_3_to_7_20261207T132149Z_215fd0bc.sqlite3\n......\n----------------------------------------------------------------------\nRan 7 tests in 0.632s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_clinical_http_0150.py",
+    "PASS",
+    "\"POST /api/evaluation/assessments HTTP/1.1\" 201 -\n127.0.0.1 - \"GET /api/evaluation/assessments?ref_id=ref-1 HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/evaluation/assessments HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/evaluation/schemas HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/evaluation/schemas HTTP/1.1\" 403 -\n.\n----------------------------------------------------------------------\nRan 1 test in 0.588s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_clinical_reactivation_0155.py",
+    "PASS",
+    "127.0.0.1 - \"POST /api/evaluation/schemas/e4d5086e-5f53-476a-9e8e-b6da2791a5b1/reactivate HTTP/1.1\" 403 -\n127.0.0.1 - \"POST /api/evaluation/schemas/e4d5086e-5f53-476a-9e8e-b6da2791a5b1/reactivate HTTP/1.1\" 200 -\n..\n----------------------------------------------------------------------\nRan 2 tests in 0.789s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_clinical_schema_http_0152.py",
+    "PASS",
+    "/1.1\" 200 -\n127.0.0.1 - \"GET /api/evaluation/assessments HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/evaluation/assessments HTTP/1.1\" 400 -\n127.0.0.1 - \"DELETE /api/evaluation/schemas/d76e4ec0-d8e3-4ba3-b89b-8c56bab82e87 HTTP/1.1\" 403 -\n127.0.0.1 - \"DELETE /api/evaluation/schemas/not-found HTTP/1.1\" 404 -\n.\n----------------------------------------------------------------------\nRan 1 test in 0.646s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_clinical_schema_lifecycle_0152.py",
+    "PASS",
+    "Sicherung vor Datenbankmigration: /tmp/tmp5m6q9687/Backups/RefHub_before_schema_4_to_7_20261207T132152Z_45024cd8.sqlite3\n....\n----------------------------------------------------------------------\nRan 4 tests in 0.371s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_closeout_01417.py",
+    "PASS",
+    "...\n----------------------------------------------------------------------\nRan 3 tests in 0.418s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_combination_groups.py",
+    "PASS",
+    "TP/1.1\" 200 -\n.127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/combination-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"DELETE /api/smart-groups/sg-one HTTP/1.1\" 409 -\n127.0.0.1 - \"GET /api/combination-groups HTTP/1.1\" 200 -\n.\n----------------------------------------------------------------------\nRan 6 tests in 3.985s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_comprehensive_metadata_01311.py",
+    "PASS",
+    ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.025s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_csl_0161.py",
+    "PASS",
+    "...........\n----------------------------------------------------------------------\nRan 11 tests in 5.480s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_custom_typed_fields_0143.py",
+    "PASS",
+    ".\n----------------------------------------------------------------------\nRan 1 test in 0.083s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_dnb_thesis_1312.py",
+    "PASS",
+    "....\n----------------------------------------------------------------------\nRan 4 tests in 0.014s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_download_v0124.py",
+    "PASS",
+    ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.196s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_europepmc.py",
+    "PASS",
+    "Europe PMC parser error: TypeError('fixture')\n127.0.0.1 - \"GET /api/europepmc/search?term=gait HTTP/1.1\" 500 -\n.127.0.0.1 - \"GET /api/europepmc/search?term=gait HTTP/1.1\" 200 -\n127.0.0.1 - \"GET / HTTP/1.1\" 200 -\n......\n----------------------------------------------------------------------\nRan 7 tests in 1.026s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_europepmc_resilience.py",
+    "PASS",
+    "......\n----------------------------------------------------------------------\nRan 6 tests in 0.003s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_existing_doi_direct.py",
+    "PASS",
+    "...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_export_0133.py",
+    "PASS",
+    "....\n----------------------------------------------------------------------\nRan 4 tests in 4.824s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_export_cleanup_01332.py",
+    "PASS",
+    "[PDF-Aufräumen] [Errno 267] Der Verzeichnisname ist ungueltig: '/mnt/data/r171/.refhub-export-work/job_nolsilue/RefHub.docx' (Export bleibt gültig)\n..\n----------------------------------------------------------------------\nRan 2 tests in 0.007s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_export_com_cleanup_01333.py",
+    "PASS",
+    "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_export_pdf_diagnostics_01331.py",
+    "PASS",
+    "unittest/mock.py\", line 1173, in _mock_call\n    return self._execute_mock_call(*args, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/unittest/mock.py\", line 1228, in _execute_mock_call\n    raise effect\nOSError: [Errno 267] Der Verzeichnisname ist ungültig\n\n\n.\n----------------------------------------------------------------------\nRan 2 tests in 0.004s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_export_pdf_windows_fix.py",
+    "PASS",
+    ".\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_export_profile_format_01416.py",
+    "PASS",
+    ".\n----------------------------------------------------------------------\nRan 1 test in 0.045s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_export_scope_01415.py",
+    "PASS",
+    "..\n----------------------------------------------------------------------\nRan 2 tests in 0.205s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_findings_publication_type.py",
+    "PASS",
+    "..\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_fulltext.py",
+    "PASS",
+    "......\n----------------------------------------------------------------------\nRan 6 tests in 10.042s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_fulltext_closeout_01273.py",
+    "PASS",
+    "...\n----------------------------------------------------------------------\nRan 3 tests in 0.002s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_group_sets_01411.py",
+    "PASS",
+    ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.399s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_library_organization_0142.py",
+    "PASS",
+    "..\n----------------------------------------------------------------------\nRan 2 tests in 0.095s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_local_export_api_01419.py",
+    "PASS",
+    ".0.1 - \"POST /api/export-targets/select HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/export-targets?profileId=profile-1234567890-abcd HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/export/target HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/export/target HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/export/target HTTP/1.1\" 403 -\n.\n----------------------------------------------------------------------\nRan 1 test in 0.590s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_local_export_targets_01419.py",
+    "PASS",
+    ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.335s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_merge_01410.py",
+    "PASS",
+    "...\n----------------------------------------------------------------------\nRan 3 tests in 0.274s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_metadata_enrichment.py",
+    "PASS",
+    ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.002s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_metadata_robust.py",
+    "PASS",
+    ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.006s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_openalex.py",
+    "PASS",
+    "127.0.0.1 - \"GET /api/openalex/search?term=gait&retmax=100 HTTP/1.1\" 200 -\n........\n----------------------------------------------------------------------\nRan 8 tests in 0.034s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_pdf_identity_v0126.py",
+    "PASS",
+    "......\n----------------------------------------------------------------------\nRan 6 tests in 0.018s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_pdf_preview_v0125.py",
+    "PASS",
+    ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.496s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_pdf_server_diagnostics_01261.py",
+    "PASS",
+    ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.118s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_pdf_unicode_01272.py",
+    "PASS",
+    ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.027s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_project_reporting_0157.py",
+    "PASS",
+    ".127.0.0.1 - \"GET /api/evaluation/report HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/evaluation/report?project_id=b16461aa-265d-4071-85b5-eb613732aae6 HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/evaluation/report?project_id=unknown HTTP/1.1\" 400 -\n127.0.0.1 - \"GET /api/evaluation/report HTTP/1.1\" 403 -\n...\n----------------------------------------------------------------------\nRan 4 tests in 0.941s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_projects_consensus_0156.py",
+    "PASS",
+    "127.0.0.1 - \"GET /api/evaluation/projects HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/evaluation/projects HTTP/1.1\" 201 -\n127.0.0.1 - \"POST /api/evaluation/projects HTTP/1.1\" 403 -\n...\n----------------------------------------------------------------------\nRan 3 tests in 0.788s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_pubmed.py",
+    "PASS",
+    "..127.0.0.1 - \"GET /api/pubmed/search?term=gait%20AND%20posture HTTP/1.1\" 200 -\n127.0.0.1 - \"GET / HTTP/1.1\" 200 -\n.127.0.0.1 - \"GET /api/pubmed/search?retstart=0 HTTP/1.1\" 400 -\n.......\n----------------------------------------------------------------------\nRan 10 tests in 1.032s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_reference_workflow_0141.py",
+    "PASS",
+    ".\n----------------------------------------------------------------------\nRan 1 test in 0.060s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_regression.py",
+    "PASS",
+    "b557b2d537dc4aaeaea6444405684ff4 HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/pdfs/ref-1 HTTP/1.1\" 200 -\n....127.0.0.1 - \"GET / HTTP/1.1\" 200 -\n.127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/save HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/save HTTP/1.1\" 200 -\n.\n----------------------------------------------------------------------\nRan 16 tests in 8.704s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_smart_groups.py",
+    "PASS",
+    "0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/save HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/library HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/library HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/smart-groups HTTP/1.1\" 200 -\n.\n----------------------------------------------------------------------\nRan 4 tests in 2.364s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_style_manager_0166.py",
+    "PASS",
+    " \"POST /api/word/styles HTTP/1.1\" 403 -\n127.0.0.1 - \"POST /api/word/styles HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/word/styles HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/word/styles HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/word/styles HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/word/styles HTTP/1.1\" 200 -\n.......\n----------------------------------------------------------------------\nRan 9 tests in 2.217s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_team_0170.py",
+    "PASS",
+    "Dec/2026 13:22:06] \"PUT /v1/collections/ddf16274-bb59-44d9-b356-d6217be4c597/references/7b80be0d-2ed0-4803-9d97-89f56a6cc0ee HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 13:22:06] \"PUT /v1/collections/ddf16274-bb59-44d9-b356-d6217be4c597/references/7b80be0d-2ed0-4803-9d97-89f56a6cc0ee HTTP/1.1\" 409 -\n..\n----------------------------------------------------------------------\nRan 5 tests in 2.969s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_team_0171.py",
+    "PASS",
+    "ba14-a8adfbd775ca/references HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 13:22:05] \"GET /v1/collections/d03d275c-11e2-4a7d-8772-2a14bfe70d3c/references HTTP/1.1\" 404 -\n127.0.0.1 - - [07/Dec/2026 13:22:05] \"GET /v1/health HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 13:22:05] \"GET /v1/me HTTP/1.1\" 401 -\n.\n----------------------------------------------------------------------\nRan 4 tests in 1.271s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_v0123_1_journal_links.py",
+    "PASS",
+    "....\n----------------------------------------------------------------------\nRan 4 tests in 0.002s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_v0123_fulltext_sources.py",
+    "PASS",
+    "....\n----------------------------------------------------------------------\nRan 4 tests in 0.002s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_word_binding_0163.py",
+    "PASS",
+    "ve/references?libraryId=wrong HTTP/1.1\" 400 -\n127.0.0.1 - \"GET /api/word/live/references?ids=missing-1 HTTP/1.1\" 400 -\n127.0.0.1 - \"GET /api/word/live/references?ids=../bad HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/word/live/render HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/word/live/render HTTP/1.1\" 400 -\n.\n----------------------------------------------------------------------\nRan 4 tests in 1.194s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_word_export_0132.py",
+    "PASS",
+    "....\n----------------------------------------------------------------------\nRan 4 tests in 0.075s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_word_final_0164.py",
+    "PASS",
+    "....\n----------------------------------------------------------------------\nRan 4 tests in 0.492s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_word_format_0162.py",
+    "PASS",
+    "........\n----------------------------------------------------------------------\nRan 8 tests in 0.865s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_word_live_0160.py",
+    "PASS",
+    "1.1\" 400 -\n127.0.0.1 - \"POST /api/word/live/render HTTP/1.1\" 400 -\n127.0.0.1 - \"GET /api/word/live/references HTTP/1.1\" 403 -\n127.0.0.1 - \"POST /api/word/live/render HTTP/1.1\" 403 -\n127.0.0.1 - \"GET /api/word/live/references HTTP/1.1\" 403 -\n127.0.0.1 - \"POST /api/word/live/render HTTP/1.1\" 403 -\n.....\n----------------------------------------------------------------------\nRan 8 tests in 1.156s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_word_ux_0165.py",
+    "PASS",
+    "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+  ],
+  [
+    "python",
+    "test_workspace_014141.py",
+    "PASS",
+    "....\n----------------------------------------------------------------------\nRan 4 tests in 0.222s\n\nOK\n"
+  ],
+  [
+    "js",
+    "test_all_reference_types_01413.js",
+    "PASS",
+    "All 12 type-specific CSL-JSON extended roundtrips passed\nAll 12 external CSL core-type imports and patent standard fields passed\n"
+  ],
+  [
+    "js",
+    "test_author_editor_01421.js",
+    "PASS",
+    "Author editor v0.14.3: parse, ambiguity, UI wiring, apply/cancel and validation passed\n"
+  ],
+  [
+    "js",
+    "test_author_enrichment_0146.js",
+    "PASS",
+    "author enrichment safety tests passed\n"
+  ],
+  [
+    "js",
+    "test_bibtex_apa_core.js",
+    "PASS",
+    "BibTeX APA core + DOI/direct metadata enrichment: 12 assertions passed\n"
+  ],
+  [
+    "js",
+    "test_bibtex_unicode_01272.js",
+    "PASS",
+    "BibTeX Unicode and accent-insensitive search OK\n"
+  ],
+  [
+    "js",
+    "test_central_templates_0144.js",
+    "PASS",
+    "central templates migration, types, conflicts and UI OK\n"
+  ],
+  [
+    "js",
+    "test_clinical_comparison_0155.js",
+    "PASS",
+    "Schema reactivation UI, independent reviewer comparison, escaping, filters and CSV passed\n"
+  ],
+  [
+    "js",
+    "test_clinical_filters_report_0153.js",
+    "PASS",
+    "Clinical filter, isolated report and escaped HTML checks passed\n"
+  ],
+  [
+    "js",
+    "test_clinical_fix_0154.js",
+    "PASS",
+    "v0.15.9: numeric text scores, archived schema visibility, opt-in and upgrade preservation OK\n"
+  ],
+  [
+    "js",
+    "test_clinical_report_dialog_0159.js",
+    "PASS",
+    "Clinical v0.15.9: 80-group report, constrained panel, scrollable table, accessible exports OK\n"
+  ],
+  [
+    "js",
+    "test_clinical_schema_ui_0152.js",
+    "PASS",
+    "clinical-schema-ui-0152 passed\n"
+  ],
+  [
+    "js",
+    "test_clinical_ui_0150.js",
+    "PASS",
+    "Clinical Evaluation UI integration: routes, schema editor, assessment form, CSV/JSON export OK\n"
+  ],
+  [
+    "js",
+    "test_clinical_ui_0151.js",
+    "PASS",
+    "Clinical nav, bilingual UI, graphical editor, reordering and validation OK\n"
+  ],
+  [
+    "js",
+    "test_clinical_ui_export_0158.js",
+    "PASS",
+    "Clinical v0.15.9: five workspaces, detailed rows, schema union, formula safety, empty export OK\n"
+  ],
+  [
+    "js",
+    "test_closeout_01417.js",
+    "PASS",
+    "0.14.17 ordered custom fields, missing-data rules, and preview formatting passed\n"
+  ],
+  [
+    "js",
+    "test_combination_filter.js",
+    "PASS",
+    "11/11 Combination Group JS assertions passed\n"
+  ],
+  [
+    "js",
+    "test_comprehensive_metadata_ui.js",
+    "PASS",
+    "Comprehensive metadata UI: 10 assertions passed\n"
+  ],
+  [
+    "js",
+    "test_consolidation_01414.js",
+    "PASS",
+    "0.14.17 research log, filters, profile validation and local persistence OK\n"
+  ],
+  [
+    "js",
+    "test_csl_exchange_0147.js",
+    "PASS",
+    "CSL-JSON roundtrips (3 types, ORCID, custom metadata), external CSL-JSON, privacy exclusions, validation OK\n"
+  ],
+  [
+    "js",
+    "test_custom_typed_fields_0143.js",
+    "PASS",
+    "Typed custom fields v0.14.3: parser, input, validation, legacy and filter wiring passed\n"
+  ],
+  [
+    "js",
+    "test_duplicate_review_0149.js",
+    "PASS",
+    "7 REF-05 duplicate review tests passed\n"
+  ],
+  [
+    "js",
+    "test_enrichment_review_ui.js",
+    "PASS",
+    "DOI review and BibTeX quick import: 10 targeted checks passed\n"
+  ],
+  [
+    "js",
+    "test_enrichment_ui.js",
+    "PASS",
+    "Metadata enrichment UI: 7 assertions passed\n"
+  ],
+  [
+    "js",
+    "test_exchange_import_0140.js",
+    "PASS",
+    "RIS and EndNote Tagged parsing: multiple records, Unicode, book chapters, extra fields, limits OK\n"
+  ],
+  [
+    "js",
+    "test_export_milestone_01415.js",
+    "PASS",
+    "0.14.17: CSV/TSV/RIS/BibTeX, group/smart/combination profile scope OK\n0.14.17: actual RIS parser compatibility OK\n"
+  ],
+  [
+    "js",
+    "test_export_preview_0133.js",
+    "PASS",
+    "Editable preview, subtitle, PDF endpoint, export-only quality labels passed\n"
+  ],
+  [
+    "js",
+    "test_export_profile_format_01416.js",
+    "PASS",
+    "0.14.17 formats, legacy fallback, group freshness, empty group and profile execution OK\n"
+  ],
+  [
+    "js",
+    "test_export_scope_01418.js",
+    "PASS",
+    "0.14.20: explicit export scope, no automatic empty-selection expansion OK\n"
+  ],
+  [
+    "js",
+    "test_export_studio_v0130.js",
+    "PASS",
+    "APA journal export: initials, >20 authors, article number, italic volume, DOI, sort, audit OK\n"
+  ],
+  [
+    "js",
+    "test_export_studio_v0131.js",
+    "PASS",
+    "Export v0.13.3: 4 types, DOI-less, fallback, numbering, quality actions OK\n"
+  ],
+  [
+    "js",
+    "test_findings_filter.js",
+    "PASS",
+    "14/14 Findings Filter JS assertions passed\n"
+  ],
+  [
+    "js",
+    "test_findings_pagination.js",
+    "PASS",
+    "8/8 Findings completeness/pagination checks passed\n"
+  ],
+  [
+    "js",
+    "test_fulltext_autostart.js",
+    "PASS",
+    "Library-to-Fulltext single and batch routing: 4 cases OK\n"
+  ],
+  [
+    "js",
+    "test_fulltext_batch.js",
+    "PASS",
+    "Batch fulltext: 5 records, duplicate, no DOI, API error, empty results OK\n"
+  ],
+  [
+    "js",
+    "test_fulltext_fallback_ui.js",
+    "PASS",
+    "Full-text manual fallback UI checks OK\n"
+  ],
+  [
+    "js",
+    "test_fulltext_switch_restore.js",
+    "PASS",
+    "Wechsel A → B → A: gespeicherte PDFs sofort sichtbar, keine neue Anfrage\n"
+  ],
+  [
+    "js",
+    "test_group_removal_014111.js",
+    "PASS",
+    "Gruppenentfernung und SVG-Navigation: bestanden\n"
+  ],
+  [
+    "js",
+    "test_group_sets_01411.js",
+    "PASS",
+    "Group-set navigation, drag/drop, rename, duplication and dependency guards: passed\n"
+  ],
+  [
+    "js",
+    "test_hotfix_01431.js",
+    "PASS",
+    "v0.14.4 filter, APA data refresh and manual draft retention OK\n"
+  ],
+  [
+    "js",
+    "test_i18n_composed_01420.js",
+    "PASS",
+    "Composed DE/EN UI labels regression: 8 cases PASS\n"
+  ],
+  [
+    "js",
+    "test_i18n_contrast_014142.js",
+    "PASS",
+    "0.14.17 translation/contrast regression passed\n"
+  ],
+  [
+    "js",
+    "test_library_fulltext_ui.js",
+    "PASS",
+    "Library-first Full Text Finder navigation: OK\n"
+  ],
+  [
+    "js",
+    "test_library_navigation.js",
+    "PASS",
+    "9/9 library sequence/navigation/sticky toolbar assertions passed\n"
+  ],
+  [
+    "js",
+    "test_library_organization_0142.js",
+    "PASS",
+    "Library organization 0.14.3: syntax, wiring, authors parser passed\n"
+  ],
+  [
+    "js",
+    "test_library_search_clear_01273.js",
+    "PASS",
+    "Library search clear checks passed\n"
+  ],
+  [
+    "js",
+    "test_merge_ui_01410.js",
+    "PASS",
+    "merge UI wiring PASS\n"
+  ],
+  [
+    "js",
+    "test_metadata_existing_doi.js",
+    "PASS",
+    "Existing DOI year enrichment flow OK\n"
+  ],
+  [
+    "js",
+    "test_metadata_selection_1312.js",
+    "PASS",
+    "Metadata selection and provenance UI: OK\n"
+  ],
+  [
+    "js",
+    "test_nbib_exchange_0148.js",
+    "PASS",
+    "PubMed NBIB parser: multi record, wrapped fields, DOI/PMID/PMCID, authors, bounds OK\n"
+  ],
+  [
+    "js",
+    "test_openalex_ui.js",
+    "PASS",
+    "OpenAlex-UI: 4/4 checks OK\n"
+  ],
+  [
+    "js",
+    "test_pdf_preview_ui.js",
+    "PASS",
+    "PDF preview UI checks OK\n"
+  ],
+  [
+    "js",
+    "test_project_reporting_ui_0157.js",
+    "PASS",
+    "Clinical project report: modal, consensus, CSV, escaped HTML: OK\n"
+  ],
+  [
+    "js",
+    "test_projects_ui_0156.js",
+    "PASS",
+    "Project isolation, project selector, consensus controls and comparison CSV: OK\n"
+  ],
+  [
+    "js",
+    "test_reference_types_metadata_0145.js",
+    "PASS",
+    "REF-01 / REF-02: reference types, extended metadata, structured author controls, ORCID check digit and legacy preservation passed\n"
+  ],
+  [
+    "js",
+    "test_reference_workflow_0141.js",
+    "PASS",
+    "v0.14.3 workflow syntax and integration: OK\n"
+  ],
+  [
+    "js",
+    "test_resumption_ui.js",
+    "PASS",
+    "Partial results and resume guards: OK\n"
+  ],
+  [
+    "js",
+    "test_scholar_bibtex.js",
+    "PASS",
+    "Google Scholar BibTeX: 10 assertions passed\n"
+  ],
+  [
+    "js",
+    "test_scholar_identity_icons.js",
+    "PASS",
+    "7 Scholar + SVG tests passed\n"
+  ],
+  [
+    "js",
+    "test_sidebar_collapsible.js",
+    "PASS",
+    "8/8 sidebar assertions passed\n"
+  ],
+  [
+    "js",
+    "test_smart_filter.js",
+    "PASS",
+    "8/8 JS filter checks passed\n"
+  ],
+  [
+    "js",
+    "test_template_conflicts_01442.js",
+    "PASS",
+    "Field conflict explicit-save and legacy preservation OK\n"
+  ],
+  [
+    "js",
+    "test_template_dialog_01441.js",
+    "PASS",
+    "legacy type recovery, ambiguity protection and multiline template entry OK\n"
+  ],
+  [
+    "js",
+    "test_typed_library_filter_01432.js",
+    "PASS",
+    "typed library filters and localized dates OK\n"
+  ],
+  [
+    "js",
+    "test_ui_polish_014121.js",
+    "PASS",
+    "UI polish v0.14.13: group truncation, SVG controls, badge WCAG contrast, responsive width bounds and reset OK\n"
+  ],
+  [
+    "js",
+    "test_ui_preferences_01412.js",
+    "PASS",
+    "UI preferences v0.14.13: defaults, malformed storage, bounds, translations, layout settings OK\n"
+  ],
+  [
+    "js",
+    "test_v0123_library_ui.js",
+    "PASS",
+    ""
+  ],
+  [
+    "js",
+    "test_word_bridge_0160.js",
+    "PASS",
+    "Word 0.16.6 UI/bridge static checks OK\n"
+  ],
+  [
+    "js",
+    "test_workspace_014141.js",
+    "PASS",
+    "SQLite workspace grouping, history UI, dark preview stylesheet OK\n"
+  ]
+]
