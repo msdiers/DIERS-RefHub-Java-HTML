@@ -1,0 +1,4 @@
+DIERS RefHub v0.14.10 – Kontrollierte Zusammenführung bereits vorhandener Referenzen
+Originaldatensätze: SQLite merge_audit (lokal)
+PDFs: attachment_index wird atomar umgehängt
+Nicht enthalten: automatisches Zusammenführen ungeprüfter Importkandidaten; automatischer Undo.

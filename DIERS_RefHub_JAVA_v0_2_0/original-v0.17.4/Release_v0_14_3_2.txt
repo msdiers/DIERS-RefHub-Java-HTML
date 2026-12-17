@@ -1,0 +1,13 @@
+DIERS RefHub v0.14.3.2 – Filtereingaben nach Feldtyp
+
+- Text: freie Teilstringsuche (wie bisher).
+- Datum: Eingabe TT.MM.JJJJ; exakte Suche auf gespeicherte ISO-Werte JJJJ-MM-TT. Ungültige Daten ergeben keine Treffer.
+- Zahl: numerische Eingabe und exakter numerischer Vergleich.
+- Ja/Nein: Auswahl aus Ja, Nein oder alle Werte.
+- Auswahlfeld: zulässige Optionen aus den gespeicherten Referenzdefinitionen.
+- Gleicher Feldname mit widersprüchlichen Typen: Textsuche und Hinweis.
+- Feldwechsel leert den zuvor eingegebenen Wert.
+
+Kompatibilität: Keine Datenbankmigration. Feldtypen liegen wie bisher referenzbezogen in customFieldTypes. Bibliotheksweite Feldvorlagen speichern bisher nur Feldnamen – zentrale Typdefinitionen bleiben eine separate offene Lastenheft-Anforderung.
+
+Nachtests: Datum TT.MM.JJJJ, Ja/Nein und Auswahl, Zahl, Text sowie Feldwechsel; Exportstudio-Regressionsfall aus v0.14.3.1.

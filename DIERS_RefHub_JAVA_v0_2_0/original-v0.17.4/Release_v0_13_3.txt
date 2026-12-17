@@ -1,0 +1,23 @@
+DIERS RefHub v0.13.3 – Export Studio
+
+NEU
+- Optionale Untertitelzeile in der bestehenden DIERS-Word-Vorlage, Myriad Pro, weiß, 12 pt, Absatzabstand 0 pt.
+- Bearbeitbare Zitatenvorschau im Export Studio; Änderungen betreffen nur das Exportdokument, nicht die gespeicherten Referenzen.
+- DOCX- und PDF-Export aus denselben bearbeiteten Zitaten. Word-PDF unter Windows benötigt installiertes Microsoft Word; unter Linux vorhandenes LibreOffice.
+- Interne APA-Qualitätshinweise bleiben im Export Studio, nicht im DOCX/HTML.
+- Bestehende Bibliothek, SQLite, Gruppen, Research Hub und Full Text Finder unverändert.
+
+GRENZEN
+- PDF-Ausgabe unter Windows benötigt Microsoft Word; ohne Word wird eine Fehlermeldung ausgegeben. Der PDF-Weg unter Windows wurde hier nicht live geprüft.
+- Die editierbare Vorschau erhält Text und Kursivsetzung. Sie ist kein vollständig seitengetreuer Word-Editor. Das finale Seitenlayout bestimmt die Word-Vorlage.
+- Kein vollständiger CSL-Zitierprozessor. Bei Konferenzbandbeiträgen bleibt der bibliografische Typ separat zu überprüfen.
+
+TESTS
+- 147 Python-Tests erfolgreich.
+- 28 JavaScript-Testskripte erfolgreich.
+- HTTP-Integration: /api/health (0.13.3), POST /api/export/docx, POST /api/export/pdf erfolgreich unter Linux/LibreOffice.
+- DOCX gerendert und das Untertitellayout visuell überprüft.
+- Kein Windows-Microsoft-Word-COM-Test in der Testumgebung.
+
+DATEIEN
+- Keine Datenbankmigration, keine zusätzlichen Eingaben oder Dateien erforderlich.

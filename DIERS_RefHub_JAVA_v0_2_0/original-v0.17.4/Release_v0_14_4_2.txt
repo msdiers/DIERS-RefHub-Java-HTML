@@ -1,0 +1,10 @@
+DIERS RefHub v0.14.4.2 – Korrektur Feldvorlagen
+
+- Gesundheitsprüfung vergleicht Dienst 0.14.4.2; keine veraltete Aufforderung zum Start von v0.14.3.
+- Konfliktdialog zeigt betroffene Referenzen mit vorhandenem Feldtyp und Wert.
+- Option zur bewussten Speicherung einer neuen Vorlage trotz bestehender Abweichungen; bestehende Referenzdaten bleiben unverändert.
+- Abweichende Bestandsreferenzen werden in der Vorlagenverwaltung sichtbar gekennzeichnet.
+
+Manuell prüfen: 1. Keine falsche Versionswarnung. 2. Konflikt anzeigen, bewusst speichern und prüfen, dass Bestandswerte unverändert bleiben. 3. Neue Referenz nutzt neue Typdefinition.
+
+Vor Versionswechsel SQLite-Sicherung erstellen.

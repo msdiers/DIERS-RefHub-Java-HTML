@@ -1,0 +1,13 @@
+const assert=require('assert'),fs=require('fs'),path=require('path');
+const h=fs.readFileSync(path.join(__dirname,'..','DIERS_RefHub_v0_16_6.html'),'utf8');
+assert(h.includes('/api/metadata/comprehensive?'));
+assert(h.includes('function rhMetadataChoose(index)'));
+assert(h.includes('r.metadataExtra=r.metadataExtra||{}'));
+assert(h.includes('r.metadataRetrievedAt=new Date().toISOString()'));
+assert(h.includes('function rhChangeType(next)'));
+assert(h.includes('let rhEditorDraft={}'));
+assert(h.includes('conferenceLocation'));
+assert(h.includes('isbn'));
+assert(h.includes('Open Library'));
+assert(h.includes('Zusätzliche Quelldaten'));
+console.log('Comprehensive metadata UI: 10 assertions passed');

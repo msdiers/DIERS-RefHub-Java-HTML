@@ -1,0 +1,18 @@
+DIERS RefHub v0.14.5 – Referenztypen und strukturierte Metadaten
+
+REF-01: Die bisher fehlenden Referenztypen Standard und Patent sind auswählbar. Typbezogene Felder (Normnummer, Normungsorganisation, Patentnummer, Land, Anmelder, Anmelde- und Erteilungsdatum, Berichtsnummer, Datensatzversion) ergänzt.
+REF-02: Strukturierte Autorenerfassung mit getrenntem Vor- und Nachnamen, Namenspräfix und Suffix sowie optionaler ORCID mit Prüfzifferprüfung. Die strukturierten Daten werden zusätzlich zum bisherigen Autoren-Text gespeichert; die APA-Annäherung und ältere Exporte bleiben beim bisherigen Format. Eine direkte Textänderung der Autoren verwirft die zuvor erfasste Struktur, um widersprüchliche Datensätze zu vermeiden. Weitere bibliografische Felder ergänzt.
+
+WICHTIG – bekannte Grenzen:
+- Importierte Autorennamen werden NICHT automatisch als sichere Struktur umgedeutet: bestehende Autorentexte bleiben unverändert, Strukturierung erfolgt erst durch bewusste Bearbeitung.
+- REF-02 ist damit noch NICHT vollständig gegen sämtliche Import-/Exportformate geprüft. Alle neu unterstützten Referenztypen brauchen später referenztypspezifische CSL-Regeln; APA-Vorschau ist nur Annäherung.
+- Eine ORCID wird rein syntaktisch samt Prüfziffer validiert; es erfolgt keine Online-Identitätsprüfung.
+- Datums-/Änderungshistorie wird in der SQLite-Speicherschicht gehalten; Detaildarstellung ist noch ein eigener Prüfschritt.
+
+Manuelle Tests:
+1. Neue Norm und Patent anlegen, individuelle bibliografische Felder füllen; speichern, erneut öffnen.
+2. Vorhandene Referenz bearbeiten: Autoren strukturiert öffnen; Präfix, Suffix und gültige ORCID eintragen; speichern, erneut öffnen, Reihenfolge prüfen.
+3. Ungültige ORCID testen: Speichern im Autoreneditor muss verhindert werden.
+4. Vorhandene Referenz ohne strukturierte Autoren öffnen und unverändert speichern. Autoren dürfen sich nicht verändern.
+
+Verwendung: Vor Versionswechsel Backup erstellen und frühere Serverfenster schließen. Keine SQLite-Schemamigration.

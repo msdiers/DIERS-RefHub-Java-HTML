@@ -1,0 +1,776 @@
+[
+  {
+    "file": "test_csl_0161.py",
+    "code": 0,
+    "tests": 11,
+    "output": "\n...........\n----------------------------------------------------------------------\nRan 11 tests in 1.951s\n\nOK\n"
+  },
+  {
+    "file": "test_pdf_identity_v0126.py",
+    "code": 0,
+    "tests": 6,
+    "output": "\n......\n----------------------------------------------------------------------\nRan 6 tests in 0.019s\n\nOK\n"
+  },
+  {
+    "file": "test_workspace_014141.py",
+    "code": 0,
+    "tests": 4,
+    "output": "\n....\n----------------------------------------------------------------------\nRan 4 tests in 0.136s\n\nOK\n"
+  },
+  {
+    "file": "test_pdf_preview_v0125.py",
+    "code": 0,
+    "tests": 7,
+    "output": "\n.......\n----------------------------------------------------------------------\nRan 7 tests in 0.315s\n\nOK\n"
+  },
+  {
+    "file": "test_team_0173.py",
+    "code": 0,
+    "tests": 13,
+    "output": "49da-88da-9de076efd41c/references HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"POST /v1/collections HTTP/1.1\" 201 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/health HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/me HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections/8f53b430-790f-4e4f-b8ac-4633e6a16922/references HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections/91ed59e5-bd2f-49da-88da-9de076efd41c/references HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections/8f53b430-790f-4e4f-b8ac-4633e6a16922/references HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections/91ed59e5-bd2f-49da-88da-9de076efd41c/references HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"DELETE /v1/collections/91ed59e5-bd2f-49da-88da-9de076efd41c/members/af03cb48-8ae2-4760-b2fa-ad52223b2588 HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/health HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/me HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections HTTP/1.1\" 200 -\n.127.0.0.1 - - [07/Dec/2026 14:31:10] \"POST /v1/collections HTTP/1.1\" 201 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"PUT /v1/collections/993b9f6c-f98a-440e-99de-424ddef4b053/references/34ad4fbb-db77-4fa7-91a8-076a436e77a5 HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"PUT /v1/collections/993b9f6c-f98a-440e-99de-424ddef4b053/members/966f7c47-7b7a-4356-ae1d-8e4f37357f6d HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/health HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/me HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections/993b9f6c-f98a-440e-99de-424ddef4b053/references HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections/993b9f6c-f98a-440e-99de-424ddef4b053/references HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"PUT /v1/collections/993b9f6c-f98a-440e-99de-424ddef4b053/members/966f7c47-7b7a-4356-ae1d-8e4f37357f6d HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/health HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/me HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections/993b9f6c-f98a-440e-99de-424ddef4b053/references HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections/993b9f6c-f98a-440e-99de-424ddef4b053/references HTTP/1.1\" 200 -\n.127.0.0.1 - - [07/Dec/2026 14:31:11] \"POST /v1/collections HTTP/1.1\" 201 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/547ddc4b-e79b-4e50-8496-2fbf3d7acafa/references/6b4b1b60-f3de-490b-af5c-30cd9c8f3472 HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/547ddc4b-e79b-4e50-8496-2fbf3d7acafa/members/57868e3f-e03b-4378-a937-9f68cc71965b HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"GET /v1/health HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"GET /v1/me HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"GET /v1/collections HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"GET /v1/collections/547ddc4b-e79b-4e50-8496-2fbf3d7acafa/references HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"GET /v1/collections HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"GET /v1/collections/547ddc4b-e79b-4e50-8496-2fbf3d7acafa/references HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"GET /v1/collections/547ddc4b-e79b-4e50-8496-2fbf3d7acafa/references HTTP/1.1\" 200 -\n.\n----------------------------------------------------------------------\nRan 13 tests in 8.704s\n\nOK\n"
+  },
+  {
+    "file": "test_group_sets_01411.py",
+    "code": 0,
+    "tests": 5,
+    "output": "\n.....\n----------------------------------------------------------------------\nRan 5 tests in 0.203s\n\nOK\n"
+  },
+  {
+    "file": "test_pubmed.py",
+    "code": 0,
+    "tests": 10,
+    "output": "127.0.0.1 - \"GET /api/pubmed/search?term=gait%20AND%20posture HTTP/1.1\" 200 -\n127.0.0.1 - \"GET / HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/pubmed/search?retstart=0 HTTP/1.1\" 400 -\n\n..........\n----------------------------------------------------------------------\nRan 10 tests in 1.080s\n\nOK\n"
+  },
+  {
+    "file": "test_fulltext_closeout_01273.py",
+    "code": 0,
+    "tests": 3,
+    "output": "\n...\n----------------------------------------------------------------------\nRan 3 tests in 0.002s\n\nOK\n"
+  },
+  {
+    "file": "test_clinical_schema_lifecycle_0152.py",
+    "code": 0,
+    "tests": 4,
+    "output": "Sicherung vor Datenbankmigration: /tmp/tmpbvnouovk/Backups/RefHub_before_schema_4_to_7_20261207T143105Z_4a22858a.sqlite3\n\n....\n----------------------------------------------------------------------\nRan 4 tests in 0.247s\n\nOK\n"
+  },
+  {
+    "file": "test_v0123_1_journal_links.py",
+    "code": 0,
+    "tests": 4,
+    "output": "\n....\n----------------------------------------------------------------------\nRan 4 tests in 0.003s\n\nOK\n"
+  },
+  {
+    "file": "test_word_format_0162.py",
+    "code": 0,
+    "tests": 8,
+    "output": "\n........\n----------------------------------------------------------------------\nRan 8 tests in 0.490s\n\nOK\n"
+  },
+  {
+    "file": "test_metadata_enrichment.py",
+    "code": 0,
+    "tests": 7,
+    "output": "\n.......\n----------------------------------------------------------------------\nRan 7 tests in 0.002s\n\nOK\n"
+  },
+  {
+    "file": "test_openalex.py",
+    "code": 0,
+    "tests": 8,
+    "output": "127.0.0.1 - \"GET /api/openalex/search?term=gait&retmax=100 HTTP/1.1\" 200 -\n\n........\n----------------------------------------------------------------------\nRan 8 tests in 0.516s\n\nOK\n"
+  },
+  {
+    "file": "test_export_0133.py",
+    "code": 0,
+    "tests": 4,
+    "output": "\n....\n----------------------------------------------------------------------\nRan 4 tests in 2.054s\n\nOK\n"
+  },
+  {
+    "file": "test_europepmc.py",
+    "code": 0,
+    "tests": 7,
+    "output": "Europe PMC parser error: TypeError('fixture')\n127.0.0.1 - \"GET /api/europepmc/search?term=gait HTTP/1.1\" 500 -\n127.0.0.1 - \"GET /api/europepmc/search?term=gait HTTP/1.1\" 200 -\n127.0.0.1 - \"GET / HTTP/1.1\" 200 -\n\n.......\n----------------------------------------------------------------------\nRan 7 tests in 1.017s\n\nOK\n"
+  },
+  {
+    "file": "test_word_ux_0165.py",
+    "code": 0,
+    "tests": 2,
+    "output": "\n..\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n"
+  },
+  {
+    "file": "test_pdf_server_diagnostics_01261.py",
+    "code": 0,
+    "tests": 7,
+    "output": "\n.......\n----------------------------------------------------------------------\nRan 7 tests in 0.037s\n\nOK\n"
+  },
+  {
+    "file": "test_backup_migrations.py",
+    "code": 0,
+    "tests": 5,
+    "output": "Sicherung vor Datenbankmigration: /tmp/tmp6fpcr5vc/Backups/RefHub_before_schema_2_to_7_20261207T143109Z_d82dcc13.sqlite3\nSicherung vor Datenbankmigration: /tmp/tmpt_bv1xgg/Backups/RefHub_before_schema_2_to_7_20261207T143109Z_6b6c40e0.sqlite3\nSicherung vor Datenbankmigration: /tmp/tmpq96bgx85/Backups/RefHub_before_schema_2_to_7_20261207T143109Z_4c73cf51.sqlite3\n\n.....\n----------------------------------------------------------------------\nRan 5 tests in 0.143s\n\nOK\n"
+  },
+  {
+    "file": "test_team_0170.py",
+    "code": 0,
+    "tests": 5,
+    "output": "2c0/references/bd97c386-ea62-4399-b182-e9f60acecb61 HTTP/1.1\" 400 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"PUT /v1/collections/989af87d-04e6-4590-bc0b-62f503e452c0/references/bd97c386-ea62-4399-b182-e9f60acecb61 HTTP/1.1\" 200 -\n./usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f826efe1e40>\n  for i, one_value in enumerate(values):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f826efe1f30>\n  for i, one_value in enumerate(values):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f826efe2020>\n  for i, one_value in enumerate(values):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f826efe23e0>\n  for i, one_value in enumerate(values):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f826efe22f0>\n  for i, one_value in enumerate(values):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/usr/lib/python3.13/http/client.py:1309: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f826efe2110>\n  for i, one_value in enumerate(values):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/abc718f9-a051-47f6-98fd-8a9b1d3517e1/references/75e7a2e5-b5e4-4c89-b479-ed1422caecff HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/abc718f9-a051-47f6-98fd-8a9b1d3517e1/references/65f126a9-63ed-47a7-a8bb-6f7ace6b7ad8 HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/abc718f9-a051-47f6-98fd-8a9b1d3517e1/references/483477d9-4d2a-40b3-a599-238b8ad3c65c HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/abc718f9-a051-47f6-98fd-8a9b1d3517e1/references/345e8571-8e06-40f6-811d-c4bf65450ba6 HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/abc718f9-a051-47f6-98fd-8a9b1d3517e1/references/b1dffa82-609b-407b-811c-19e9705ca3d6 HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/abc718f9-a051-47f6-98fd-8a9b1d3517e1/references/e3f626d4-38cb-499c-9d93-4cf934ea283e HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/abc718f9-a051-47f6-98fd-8a9b1d3517e1/references/7c12d376-0e86-459a-af31-58ef2b19af3f HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/abc718f9-a051-47f6-98fd-8a9b1d3517e1/references/8807f5fb-1d66-442f-a914-60bf09a68fb6 HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/abc718f9-a051-47f6-98fd-8a9b1d3517e1/references/2b81be3b-f51d-4a2a-be57-1ad3367c8ae8 HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/abc718f9-a051-47f6-98fd-8a9b1d3517e1/references/fb3f05bb-c48c-4bd6-8ae0-046360c6af73 HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/abc718f9-a051-47f6-98fd-8a9b1d3517e1/references/7a19d185-e148-4bee-bebe-a19e1231f778 HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/abc718f9-a051-47f6-98fd-8a9b1d3517e1/references/67a35078-6d3f-4021-8afa-77b74f383444 HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/abc718f9-a051-47f6-98fd-8a9b1d3517e1/references/75e7a2e5-b5e4-4c89-b479-ed1422caecff HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:11] \"PUT /v1/collections/abc718f9-a051-47f6-98fd-8a9b1d3517e1/references/75e7a2e5-b5e4-4c89-b479-ed1422caecff HTTP/1.1\" 409 -\n..\n----------------------------------------------------------------------\nRan 5 tests in 2.705s\n\nOK\n"
+  },
+  {
+    "file": "test_team_0171.py",
+    "code": 0,
+    "tests": 4,
+    "output": "\n..127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/health HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/me HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/health HTTP/1.1\" 200 -\n----------------------------------------\nException occurred during processing of request from ('127.0.0.1', 60830)\nTraceback (most recent call last):\n  File \"/usr/lib/python3.13/socketserver.py\", line 697, in process_request_thread\n    self.finish_request(request, client_address)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/r173/refhub_team.py\", line 326, in finish\n    with context.wrap_socket(request,server_side=True) as secured:\n         ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/ssl.py\", line 455, in wrap_socket\n    return self.sslsocket_class._create(\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<5 lines>...\n        session=session\n        ^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/usr/lib/python3.13/ssl.py\", line 1076, in _create\n    self.do_handshake()\n    ~~~~~~~~~~~~~~~~~^^\n  File \"/usr/lib/python3.13/ssl.py\", line 1372, in do_handshake\n    self._sslobj.do_handshake()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^\nssl.SSLError: [SSL: TLSV1_ALERT_UNKNOWN_CA] tlsv1 alert unknown ca (_ssl.c:1029)\n----------------------------------------\n----------------------------------------\nException occurred during processing of request from ('127.0.0.1', 50390)\nTraceback (most recent call last):\n  File \"/usr/lib/python3.13/socketserver.py\", line 697, in process_request_thread\n    self.finish_request(request, client_address)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/r173/refhub_team.py\", line 326, in finish\n    with context.wrap_socket(request,server_side=True) as secured:\n         ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/ssl.py\", line 455, in wrap_socket\n    return self.sslsocket_class._create(\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<5 lines>...\n        session=session\n        ^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/usr/lib/python3.13/ssl.py\", line 1076, in _create\n    self.do_handshake()\n    ~~~~~~~~~~~~~~~~~^^\n  File \"/usr/lib/python3.13/ssl.py\", line 1372, in do_handshake\n    self._sslobj.do_handshake()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^\nssl.SSLError: [SSL: SSLV3_ALERT_BAD_CERTIFICATE] ssl/tls alert bad certificate (_ssl.c:1029)\n----------------------------------------\n.127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/health HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/me HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/health HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/me HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections/eb721dad-46f2-4904-8da1-6ae6e8a0e14f/references HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections/3979839f-a7cf-47da-be57-c3bf60cc8c2e/references HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/collections/eb721dad-46f2-4904-8da1-6ae6e8a0e14f/references HTTP/1.1\" 404 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/health HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:10] \"GET /v1/me HTTP/1.1\" 401 -\n.\n----------------------------------------------------------------------\nRan 4 tests in 1.203s\n\nOK\n"
+  },
+  {
+    "file": "test_clinical_schema_http_0152.py",
+    "code": 0,
+    "tests": 1,
+    "output": "127.0.0.1 - \"POST /api/evaluation/schemas HTTP/1.1\" 201 -\n127.0.0.1 - \"DELETE /api/evaluation/schemas/067591cb-1cb6-4999-8a08-63d3fc4bf39b HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/evaluation/schemas HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/evaluation/schemas HTTP/1.1\" 201 -\n127.0.0.1 - \"POST /api/evaluation/assessments HTTP/1.1\" 201 -\n127.0.0.1 - \"DELETE /api/evaluation/schemas/8e8332a7-c077-428c-8e83-2c3f4673d708 HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/evaluation/schemas HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/evaluation/assessments HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/evaluation/assessments HTTP/1.1\" 400 -\n127.0.0.1 - \"DELETE /api/evaluation/schemas/8e8332a7-c077-428c-8e83-2c3f4673d708 HTTP/1.1\" 403 -\n127.0.0.1 - \"DELETE /api/evaluation/schemas/not-found HTTP/1.1\" 404 -\n\n.\n----------------------------------------------------------------------\nRan 1 test in 0.560s\n\nOK\n"
+  },
+  {
+    "file": "test_metadata_robust.py",
+    "code": 0,
+    "tests": 5,
+    "output": "\n.....\n----------------------------------------------------------------------\nRan 5 tests in 0.006s\n\nOK\n"
+  },
+  {
+    "file": "test_export_pdf_windows_fix.py",
+    "code": 0,
+    "tests": 1,
+    "output": "\n.\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nOK\n"
+  },
+  {
+    "file": "test_clinical_assessment_delete_0153.py",
+    "code": 0,
+    "tests": 3,
+    "output": "Sicherung vor Datenbankmigration: /tmp/tmpk0tasvxe/Backups/RefHub_before_schema_5_to_7_20261207T143113Z_c640f414.sqlite3\n\n...\n----------------------------------------------------------------------\nRan 3 tests in 0.247s\n\nOK\n"
+  },
+  {
+    "file": "test_closeout_01417.py",
+    "code": 0,
+    "tests": 3,
+    "output": "\n...\n----------------------------------------------------------------------\nRan 3 tests in 0.223s\n\nOK\n"
+  },
+  {
+    "file": "test_merge_01410.py",
+    "code": 0,
+    "tests": 3,
+    "output": "\n...\n----------------------------------------------------------------------\nRan 3 tests in 0.186s\n\nOK\n"
+  },
+  {
+    "file": "test_team_0172.py",
+    "code": 0,
+    "tests": 5,
+    "output": "t the object allocation traceback\n/usr/lib/python3.13/threading.py:1267: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc16fd2e6b0>\n  def _make_invoke_excepthook():\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n127.0.0.1 - - [07/Dec/2026 14:31:14] \"POST /v1/collections HTTP/1.1\" 201 -\n127.0.0.1 - - [07/Dec/2026 14:31:14] \"PUT /v1/collections/acaa9e33-e177-4963-9512-cca7f22fb1d3/references/d666bc22-379e-44be-8b3e-58c86645f3ac HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:14] \"DELETE /v1/collections/acaa9e33-e177-4963-9512-cca7f22fb1d3/members/80eedf9f-c2b5-444d-962c-d208458ecca4 HTTP/1.1\" 403 -\n127.0.0.1 - - [07/Dec/2026 14:31:14] \"PUT /v1/collections/acaa9e33-e177-4963-9512-cca7f22fb1d3/members/80eedf9f-c2b5-444d-962c-d208458ecca4 HTTP/1.1\" 403 -\n127.0.0.1 - - [07/Dec/2026 14:31:14] \"PUT /v1/collections/acaa9e33-e177-4963-9512-cca7f22fb1d3/members/653a7aa5-855e-45f9-b419-b04dad85757f HTTP/1.1\" 400 -\n127.0.0.1 - - [07/Dec/2026 14:31:14] \"PUT /v1/collections/acaa9e33-e177-4963-9512-cca7f22fb1d3/members/1748c025-4682-492c-9983-1a698ef30c24 HTTP/1.1\" 404 -\n127.0.0.1 - - [07/Dec/2026 14:31:14] \"GET /v1/collections/acaa9e33-e177-4963-9512-cca7f22fb1d3/members HTTP/1.1\" 200 -\n.127.0.0.1 - - [07/Dec/2026 14:31:15] \"POST /v1/collections HTTP/1.1\" 201 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"PUT /v1/collections/4c6a2498-5e71-4234-ab48-d8c673a187e4/references/929860bf-8521-405e-92a2-9d455bc37979 HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"PUT /v1/collections/4c6a2498-5e71-4234-ab48-d8c673a187e4/members/7d4c4dbc-ccf4-4d09-93e7-746fd782e10f HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"DELETE /v1/collections/4c6a2498-5e71-4234-ab48-d8c673a187e4/members/7d4c4dbc-ccf4-4d09-93e7-746fd782e10f HTTP/1.1\" 200 -\n.127.0.0.1 - - [07/Dec/2026 14:31:15] \"POST /v1/collections HTTP/1.1\" 201 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"PUT /v1/collections/6d8e3738-3f32-406c-acc6-c68481c4ab11/references/c2b6d849-a36b-4266-aa7c-fe81e5eb2b5b HTTP/1.1\" 200 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"PUT /v1/collections/6d8e3738-3f32-406c-acc6-c68481c4ab11/references/c2b6d849-a36b-4266-aa7c-fe81e5eb2b5b HTTP/1.1\" 400 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"PUT /v1/collections/6d8e3738-3f32-406c-acc6-c68481c4ab11/references/c2b6d849-a36b-4266-aa7c-fe81e5eb2b5b HTTP/1.1\" 400 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"PUT /v1/collections/6d8e3738-3f32-406c-acc6-c68481c4ab11/references/c2b6d849-a36b-4266-aa7c-fe81e5eb2b5b HTTP/1.1\" 400 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"PUT /v1/collections/6d8e3738-3f32-406c-acc6-c68481c4ab11/references/c2b6d849-a36b-4266-aa7c-fe81e5eb2b5b HTTP/1.1\" 400 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"PUT /v1/collections/6d8e3738-3f32-406c-acc6-c68481c4ab11/references/c2b6d849-a36b-4266-aa7c-fe81e5eb2b5b HTTP/1.1\" 400 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"PUT /v1/collections/6d8e3738-3f32-406c-acc6-c68481c4ab11/references/c2b6d849-a36b-4266-aa7c-fe81e5eb2b5b HTTP/1.1\" 400 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"PUT /v1/collections/6d8e3738-3f32-406c-acc6-c68481c4ab11/references/c2b6d849-a36b-4266-aa7c-fe81e5eb2b5b HTTP/1.1\" 400 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"PUT /v1/collections/6d8e3738-3f32-406c-acc6-c68481c4ab11/references/c2b6d849-a36b-4266-aa7c-fe81e5eb2b5b HTTP/1.1\" 400 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"PUT /v1/collections/6d8e3738-3f32-406c-acc6-c68481c4ab11/references/c2b6d849-a36b-4266-aa7c-fe81e5eb2b5b HTTP/1.1\" 400 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"PUT /v1/collections/6d8e3738-3f32-406c-acc6-c68481c4ab11/references/c2b6d849-a36b-4266-aa7c-fe81e5eb2b5b HTTP/1.1\" 400 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"PUT /v1/collections/6d8e3738-3f32-406c-acc6-c68481c4ab11/references/c2b6d849-a36b-4266-aa7c-fe81e5eb2b5b HTTP/1.1\" 400 -\n127.0.0.1 - - [07/Dec/2026 14:31:15] \"GET /v1/collections/6d8e3738-3f32-406c-acc6-c68481c4ab11/references HTTP/1.1\" 200 -\n.\n----------------------------------------------------------------------\nRan 5 tests in 2.900s\n\nOK\n"
+  },
+  {
+    "file": "test_project_reporting_0157.py",
+    "code": 0,
+    "tests": 4,
+    "output": "127.0.0.1 - \"GET /api/evaluation/report HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/evaluation/report?project_id=a995ecd2-6b04-4a8e-a9c9-c50631eaedb1 HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/evaluation/report?project_id=unknown HTTP/1.1\" 400 -\n127.0.0.1 - \"GET /api/evaluation/report HTTP/1.1\" 403 -\n\n....\n----------------------------------------------------------------------\nRan 4 tests in 0.737s\n\nOK\n"
+  },
+  {
+    "file": "test_smart_groups.py",
+    "code": 0,
+    "tests": 4,
+    "output": "127.0.0.1 - \"GET /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"DELETE /api/smart-groups/sg-123 HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/smart-groups HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/smart-groups HTTP/1.1\" 400 -\n127.0.0.1 - \"GET /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\nSicherung vor Datenbankmigration: /tmp/tmpxu350jcp/Backups/RefHub_before_schema_1_to_7_20261207T143115Z_91692a71.sqlite3\n127.0.0.1 - \"GET /api/library HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/save HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/library HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/library HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/smart-groups HTTP/1.1\" 200 -\n\n....\n----------------------------------------------------------------------\nRan 4 tests in 2.242s\n\nOK\n"
+  },
+  {
+    "file": "test_reference_workflow_0141.py",
+    "code": 0,
+    "tests": 1,
+    "output": "\n.\n----------------------------------------------------------------------\nRan 1 test in 0.036s\n\nOK\n"
+  },
+  {
+    "file": "test_local_export_api_01419.py",
+    "code": 0,
+    "tests": 1,
+    "output": "127.0.0.1 - \"POST /api/export-targets/select HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/export-targets?profileId=profile-1234567890-abcd HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/export/target HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/export/target HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/export/target HTTP/1.1\" 403 -\n\n.\n----------------------------------------------------------------------\nRan 1 test in 0.577s\n\nOK\n"
+  },
+  {
+    "file": "test_clinical_reactivation_0155.py",
+    "code": 0,
+    "tests": 2,
+    "output": "127.0.0.1 - \"POST /api/evaluation/schemas/bbc90e3e-3db8-4b56-96a2-7c2b138b4684/reactivate HTTP/1.1\" 403 -\n127.0.0.1 - \"POST /api/evaluation/schemas/bbc90e3e-3db8-4b56-96a2-7c2b138b4684/reactivate HTTP/1.1\" 200 -\n\n..\n----------------------------------------------------------------------\nRan 2 tests in 0.618s\n\nOK\n"
+  },
+  {
+    "file": "test_dnb_thesis_1312.py",
+    "code": 0,
+    "tests": 4,
+    "output": "\n....\n----------------------------------------------------------------------\nRan 4 tests in 0.004s\n\nOK\n"
+  },
+  {
+    "file": "test_author_enrichment_0146.py",
+    "code": 0,
+    "tests": 4,
+    "output": "\n....\n----------------------------------------------------------------------\nRan 4 tests in 0.000s\n\nOK\n"
+  },
+  {
+    "file": "test_local_export_targets_01419.py",
+    "code": 0,
+    "tests": 5,
+    "output": "\n.....\n----------------------------------------------------------------------\nRan 5 tests in 0.158s\n\nOK\n"
+  },
+  {
+    "file": "test_export_cleanup_01332.py",
+    "code": 0,
+    "tests": 2,
+    "output": "[PDF-Aufr\u00e4umen] [Errno 267] Der Verzeichnisname ist ungueltig: '/mnt/data/r173/.refhub-export-work/job_trhxnd1q/RefHub.docx' (Export bleibt g\u00fcltig)\n\n..\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n"
+  },
+  {
+    "file": "test_existing_doi_direct.py",
+    "code": 0,
+    "tests": 3,
+    "output": "\n...\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n"
+  },
+  {
+    "file": "test_export_profile_format_01416.py",
+    "code": 0,
+    "tests": 1,
+    "output": "\n.\n----------------------------------------------------------------------\nRan 1 test in 0.043s\n\nOK\n"
+  },
+  {
+    "file": "test_fulltext.py",
+    "code": 0,
+    "tests": 6,
+    "output": "\n......\n----------------------------------------------------------------------\nRan 6 tests in 10.016s\n\nOK\n"
+  },
+  {
+    "file": "test_clinical_http_0150.py",
+    "code": 0,
+    "tests": 1,
+    "output": "127.0.0.1 - \"GET /api/health HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/evaluation/schemas HTTP/1.1\" 201 -\n127.0.0.1 - \"GET /api/evaluation/schemas HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/evaluation/assessments HTTP/1.1\" 201 -\n127.0.0.1 - \"POST /api/evaluation/assessments HTTP/1.1\" 201 -\n127.0.0.1 - \"GET /api/evaluation/assessments?ref_id=ref-1 HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/evaluation/assessments HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/evaluation/schemas HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/evaluation/schemas HTTP/1.1\" 403 -\n\n.\n----------------------------------------------------------------------\nRan 1 test in 0.554s\n\nOK\n"
+  },
+  {
+    "file": "test_export_pdf_diagnostics_01331.py",
+    "code": 0,
+    "tests": 2,
+    "output": "[PDF-Konvertierung] Schritt=PDF-Konverterprozess starten; Fehler=OSError: [Errno 267] Der Verzeichnisname ist ung\u00fcltig; Arbeitsverzeichnis=/mnt/data/r173/.refhub-export-work/job_exwaetrg\nTraceback (most recent call last):\n  File \"/mnt/data/r173/refhub_pdf_export.py\", line 61, in make_pdf\n    result=subprocess.run(cmd,capture_output=True,text=True,timeout=100,cwd=str(root))\n  File \"/usr/lib/python3.13/unittest/mock.py\", line 1169, in __call__\n    return self._mock_call(*args, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/unittest/mock.py\", line 1173, in _mock_call\n    return self._execute_mock_call(*args, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/unittest/mock.py\", line 1228, in _execute_mock_call\n    raise effect\nOSError: [Errno 267] Der Verzeichnisname ist ung\u00fcltig\n\n\n\n..\n----------------------------------------------------------------------\nRan 2 tests in 0.003s\n\nOK\n"
+  },
+  {
+    "file": "test_regression.py",
+    "code": 0,
+    "tests": 16,
+    "output": "127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/storage/snapshot HTTP/1.1\" 201 -\n127.0.0.1 - \"GET /api/storage/status HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/save HTTP/1.1\" 400 -\n127.0.0.1 - \"GET /api/library HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/library HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/data/info HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/library HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/library HTTP/1.1\" 200 -\nSicherung vor Datenbankmigration: /tmp/tmp3zl0_e2k/Backups/RefHub_before_schema_0_to_7_20261207T143120Z_94d3993d.sqlite3\n127.0.0.1 - \"GET /api/library HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/crossref/10.1234%2Ftest HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/save HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/save HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/library HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/library HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/pdfs/ref-1 HTTP/1.1\" 201 -\n127.0.0.1 - \"POST /api/pdfs/ref-1 HTTP/1.1\" 201 -\n127.0.0.1 - \"GET /api/pdfs/ref-1 HTTP/1.1\" 200 -\n127.0.0.1 - \"DELETE /api/pdfs/ref-1/attachments/b8ed5f4f6a2543899f2594a67bd832da HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/pdfs/ref-1 HTTP/1.1\" 200 -\n127.0.0.1 - \"GET / HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/save HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/save HTTP/1.1\" 200 -\n\n......../mnt/data/r173/refhub_local.py:88: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f07f62b65c0>\n  tables={row[0] for row in previous.execute(\"SELECT name FROM sqlite_master WHERE type='table'\")}\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/mnt/data/r173/refhub_local.py:88: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f07f62b6200>\n  tables={row[0] for row in previous.execute(\"SELECT name FROM sqlite_master WHERE type='table'\")}\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/mnt/data/r173/refhub_local.py:88: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f07f62b4d60>\n  tables={row[0] for row in previous.execute(\"SELECT name FROM sqlite_master WHERE type='table'\")}\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/mnt/data/r173/refhub_local.py:88: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f07f62b64d0>\n  tables={row[0] for row in previous.execute(\"SELECT name FROM sqlite_master WHERE type='table'\")}\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/mnt/data/r173/refhub_local.py:88: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f07f62b6890>\n  tables={row[0] for row in previous.execute(\"SELECT name FROM sqlite_master WHERE type='table'\")}\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/mnt/data/r173/refhub_local.py:88: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f07f62b6a70>\n  tables={row[0] for row in previous.execute(\"SELECT name FROM sqlite_master WHERE type='table'\")}\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n........\n----------------------------------------------------------------------\nRan 16 tests in 8.393s\n\nOK\n"
+  },
+  {
+    "file": "test_projects_consensus_0156.py",
+    "code": 0,
+    "tests": 3,
+    "output": "127.0.0.1 - \"GET /api/evaluation/projects HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/evaluation/projects HTTP/1.1\" 201 -\n127.0.0.1 - \"POST /api/evaluation/projects HTTP/1.1\" 403 -\n\n...\n----------------------------------------------------------------------\nRan 3 tests in 0.663s\n\nOK\n"
+  },
+  {
+    "file": "test_findings_publication_type.py",
+    "code": 0,
+    "tests": 2,
+    "output": "\n..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+  },
+  {
+    "file": "test_pdf_unicode_01272.py",
+    "code": 0,
+    "tests": 5,
+    "output": "\n.....\n----------------------------------------------------------------------\nRan 5 tests in 0.015s\n\nOK\n"
+  },
+  {
+    "file": "test_clinical_evaluation_0150.py",
+    "code": 0,
+    "tests": 7,
+    "output": "Sicherung vor Datenbankmigration: /tmp/tmp07_6etha/Backups/RefHub_before_schema_3_to_7_20261207T143120Z_471d1af0.sqlite3\n\n.......\n----------------------------------------------------------------------\nRan 7 tests in 0.240s\n\nOK\n"
+  },
+  {
+    "file": "test_custom_typed_fields_0143.py",
+    "code": 0,
+    "tests": 1,
+    "output": "\n.\n----------------------------------------------------------------------\nRan 1 test in 0.037s\n\nOK\n"
+  },
+  {
+    "file": "test_library_organization_0142.py",
+    "code": 0,
+    "tests": 2,
+    "output": "\n..\n----------------------------------------------------------------------\nRan 2 tests in 0.032s\n\nOK\n"
+  },
+  {
+    "file": "test_word_export_0132.py",
+    "code": 0,
+    "tests": 4,
+    "output": "\n....\n----------------------------------------------------------------------\nRan 4 tests in 0.021s\n\nOK\n"
+  },
+  {
+    "file": "test_export_com_cleanup_01333.py",
+    "code": 0,
+    "tests": 2,
+    "output": "\n..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+  },
+  {
+    "file": "test_word_final_0164.py",
+    "code": 0,
+    "tests": 4,
+    "output": "\n....\n----------------------------------------------------------------------\nRan 4 tests in 0.422s\n\nOK\n"
+  },
+  {
+    "file": "test_clinical_assessment_http_0153.py",
+    "code": 0,
+    "tests": 1,
+    "output": "127.0.0.1 - \"POST /api/evaluation/schemas HTTP/1.1\" 201 -\n127.0.0.1 - \"POST /api/evaluation/assessments HTTP/1.1\" 201 -\n127.0.0.1 - \"DELETE /api/evaluation/assessments/0debd112-015f-4e6a-aee9-2bd5365642ea HTTP/1.1\" 403 -\n127.0.0.1 - \"GET /api/evaluation/assessments HTTP/1.1\" 200 -\n127.0.0.1 - \"DELETE /api/evaluation/assessments/0debd112-015f-4e6a-aee9-2bd5365642ea HTTP/1.1\" 200 -\n127.0.0.1 - \"DELETE /api/evaluation/assessments/0debd112-015f-4e6a-aee9-2bd5365642ea HTTP/1.1\" 404 -\n127.0.0.1 - \"GET /api/evaluation/assessments HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/evaluation/audit HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/evaluation/audit HTTP/1.1\" 403 -\n\n.\n----------------------------------------------------------------------\nRan 1 test in 0.602s\n\nOK\n"
+  },
+  {
+    "file": "test_v0123_fulltext_sources.py",
+    "code": 0,
+    "tests": 4,
+    "output": "\n....\n----------------------------------------------------------------------\nRan 4 tests in 0.002s\n\nOK\n"
+  },
+  {
+    "file": "test_download_v0124.py",
+    "code": 0,
+    "tests": 7,
+    "output": "\n.......\n----------------------------------------------------------------------\nRan 7 tests in 0.076s\n\nOK\n"
+  },
+  {
+    "file": "test_word_live_0160.py",
+    "code": 0,
+    "tests": 8,
+    "output": "127.0.0.1 - \"GET /api/word/live/references?q=title HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/word/live/render HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/word/live/render HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/word/live/render HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/word/live/render HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/word/live/render HTTP/1.1\" 400 -\n127.0.0.1 - \"GET /api/word/live/references HTTP/1.1\" 403 -\n127.0.0.1 - \"POST /api/word/live/render HTTP/1.1\" 403 -\n127.0.0.1 - \"GET /api/word/live/references HTTP/1.1\" 403 -\n127.0.0.1 - \"POST /api/word/live/render HTTP/1.1\" 403 -\n\n........\n----------------------------------------------------------------------\nRan 8 tests in 0.706s\n\nOK\n"
+  },
+  {
+    "file": "test_style_manager_0166.py",
+    "code": 0,
+    "tests": 9,
+    "output": "127.0.0.1 - \"POST /api/word/styles HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/word/styles HTTP/1.1\" 403 -\n127.0.0.1 - \"POST /api/word/styles HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/word/styles HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/word/styles HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/word/styles HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/word/styles HTTP/1.1\" 200 -\n\n.........\n----------------------------------------------------------------------\nRan 9 tests in 1.313s\n\nOK\n"
+  },
+  {
+    "file": "test_combination_groups.py",
+    "code": 0,
+    "tests": 6,
+    "output": "127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/combination-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/combination-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/combination-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/combination-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/combination-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"DELETE /api/combination-groups/cg-one HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/combination-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/combination-groups HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/combination-groups HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/combination-groups HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/combination-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/combination-groups HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/smart-groups HTTP/1.1\" 200 -\nSicherung vor Datenbankmigration: /tmp/tmpehtb5bk2/Backups/RefHub_before_schema_2_to_7_20261207T143127Z_d7b7cfd2.sqlite3\n127.0.0.1 - \"GET /api/combination-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/combination-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/library HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"GET / HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/health HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/library/initialize HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/smart-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/combination-groups HTTP/1.1\" 200 -\n127.0.0.1 - \"DELETE /api/smart-groups/sg-one HTTP/1.1\" 409 -\n127.0.0.1 - \"GET /api/combination-groups HTTP/1.1\" 200 -\n\n......\n----------------------------------------------------------------------\nRan 6 tests in 3.313s\n\nOK\n"
+  },
+  {
+    "file": "test_word_binding_0163.py",
+    "code": 0,
+    "tests": 4,
+    "output": "127.0.0.1 - \"GET /api/word/live/references HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/word/live/references?ids=bravo-2,alpha-1&libraryId=f34a8bb6f3554b48ba1da3802802cebf HTTP/1.1\" 200 -\n127.0.0.1 - \"POST /api/word/live/render HTTP/1.1\" 200 -\n127.0.0.1 - \"GET /api/word/live/references?libraryId=wrong HTTP/1.1\" 400 -\n127.0.0.1 - \"GET /api/word/live/references?ids=missing-1 HTTP/1.1\" 400 -\n127.0.0.1 - \"GET /api/word/live/references?ids=../bad HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/word/live/render HTTP/1.1\" 400 -\n127.0.0.1 - \"POST /api/word/live/render HTTP/1.1\" 400 -\n\n....\n----------------------------------------------------------------------\nRan 4 tests in 0.897s\n\nOK\n"
+  },
+  {
+    "file": "test_europepmc_resilience.py",
+    "code": 0,
+    "tests": 6,
+    "output": "\n......\n----------------------------------------------------------------------\nRan 6 tests in 0.002s\n\nOK\n"
+  },
+  {
+    "file": "test_comprehensive_metadata_01311.py",
+    "code": 0,
+    "tests": 7,
+    "output": "\n.......\n----------------------------------------------------------------------\nRan 7 tests in 5.040s\n\nOK\n"
+  },
+  {
+    "file": "test_export_scope_01415.py",
+    "code": 0,
+    "tests": 2,
+    "output": "\n..\n----------------------------------------------------------------------\nRan 2 tests in 0.080s\n\nOK\n"
+  },
+  {
+    "file": "test_i18n_composed_01420.js",
+    "code": 0,
+    "tests": null,
+    "output": "Composed DE/EN UI labels regression: 8 cases PASS\n\n"
+  },
+  {
+    "file": "test_bibtex_unicode_01272.js",
+    "code": 0,
+    "tests": null,
+    "output": "BibTeX Unicode and accent-insensitive search OK\n\n"
+  },
+  {
+    "file": "test_enrichment_review_ui.js",
+    "code": 0,
+    "tests": null,
+    "output": "DOI review and BibTeX quick import: 10 targeted checks passed\n\n"
+  },
+  {
+    "file": "test_nbib_exchange_0148.js",
+    "code": 0,
+    "tests": null,
+    "output": "PubMed NBIB parser: multi record, wrapped fields, DOI/PMID/PMCID, authors, bounds OK\n\n"
+  },
+  {
+    "file": "test_reference_workflow_0141.js",
+    "code": 0,
+    "tests": null,
+    "output": "v0.14.3 workflow syntax and integration: OK\n\n"
+  },
+  {
+    "file": "test_i18n_contrast_014142.js",
+    "code": 0,
+    "tests": null,
+    "output": "0.14.17 translation/contrast regression passed\n\n"
+  },
+  {
+    "file": "test_csl_exchange_0147.js",
+    "code": 0,
+    "tests": null,
+    "output": "CSL-JSON roundtrips (3 types, ORCID, custom metadata), external CSL-JSON, privacy exclusions, validation OK\n\n"
+  },
+  {
+    "file": "test_export_studio_v0130.js",
+    "code": 0,
+    "tests": null,
+    "output": "APA journal export: initials, >20 authors, article number, italic volume, DOI, sort, audit OK\n\n"
+  },
+  {
+    "file": "test_template_conflicts_01442.js",
+    "code": 0,
+    "tests": null,
+    "output": "Field conflict explicit-save and legacy preservation OK\n\n"
+  },
+  {
+    "file": "test_comprehensive_metadata_ui.js",
+    "code": 0,
+    "tests": null,
+    "output": "Comprehensive metadata UI: 10 assertions passed\n\n"
+  },
+  {
+    "file": "test_export_profile_format_01416.js",
+    "code": 0,
+    "tests": null,
+    "output": "0.14.17 formats, legacy fallback, group freshness, empty group and profile execution OK\n\n"
+  },
+  {
+    "file": "test_reference_types_metadata_0145.js",
+    "code": 0,
+    "tests": null,
+    "output": "REF-01 / REF-02: reference types, extended metadata, structured author controls, ORCID check digit and legacy preservation passed\n\n"
+  },
+  {
+    "file": "test_hotfix_01431.js",
+    "code": 0,
+    "tests": null,
+    "output": "v0.14.4 filter, APA data refresh and manual draft retention OK\n\n"
+  },
+  {
+    "file": "test_v0123_library_ui.js",
+    "code": 0,
+    "tests": null,
+    "output": "\n"
+  },
+  {
+    "file": "test_openalex_ui.js",
+    "code": 0,
+    "tests": null,
+    "output": "OpenAlex-UI: 4/4 checks OK\n\n"
+  },
+  {
+    "file": "test_export_scope_01418.js",
+    "code": 0,
+    "tests": null,
+    "output": "0.14.20: explicit export scope, no automatic empty-selection expansion OK\n\n"
+  },
+  {
+    "file": "test_project_reporting_ui_0157.js",
+    "code": 0,
+    "tests": null,
+    "output": "Clinical project report: modal, consensus, CSV, escaped HTML: OK\n\n"
+  },
+  {
+    "file": "test_metadata_existing_doi.js",
+    "code": 0,
+    "tests": null,
+    "output": "Existing DOI year enrichment flow OK\n\n"
+  },
+  {
+    "file": "test_merge_ui_01410.js",
+    "code": 0,
+    "tests": null,
+    "output": "merge UI wiring PASS\n\n"
+  },
+  {
+    "file": "test_library_search_clear_01273.js",
+    "code": 0,
+    "tests": null,
+    "output": "Library search clear checks passed\n\n"
+  },
+  {
+    "file": "test_group_removal_014111.js",
+    "code": 0,
+    "tests": null,
+    "output": "Gruppenentfernung und SVG-Navigation: bestanden\n\n"
+  },
+  {
+    "file": "test_closeout_01417.js",
+    "code": 0,
+    "tests": null,
+    "output": "0.14.17 ordered custom fields, missing-data rules, and preview formatting passed\n\n"
+  },
+  {
+    "file": "test_clinical_ui_0150.js",
+    "code": 0,
+    "tests": null,
+    "output": "Clinical Evaluation UI integration: routes, schema editor, assessment form, CSV/JSON export OK\n\n"
+  },
+  {
+    "file": "test_template_dialog_01441.js",
+    "code": 0,
+    "tests": null,
+    "output": "legacy type recovery, ambiguity protection and multiline template entry OK\n\n"
+  },
+  {
+    "file": "test_smart_filter.js",
+    "code": 0,
+    "tests": null,
+    "output": "8/8 JS filter checks passed\n\n"
+  },
+  {
+    "file": "test_clinical_ui_export_0158.js",
+    "code": 0,
+    "tests": null,
+    "output": "Clinical v0.15.9: five workspaces, detailed rows, schema union, formula safety, empty export OK\n\n"
+  },
+  {
+    "file": "test_fulltext_autostart.js",
+    "code": 0,
+    "tests": null,
+    "output": "Library-to-Fulltext single and batch routing: 4 cases OK\n\n"
+  },
+  {
+    "file": "test_library_fulltext_ui.js",
+    "code": 0,
+    "tests": null,
+    "output": "Library-first Full Text Finder navigation: OK\n\n"
+  },
+  {
+    "file": "test_scholar_identity_icons.js",
+    "code": 0,
+    "tests": null,
+    "output": "7 Scholar + SVG tests passed\n\n"
+  },
+  {
+    "file": "test_findings_pagination.js",
+    "code": 0,
+    "tests": null,
+    "output": "8/8 Findings completeness/pagination checks passed\n\n"
+  },
+  {
+    "file": "test_clinical_report_dialog_0159.js",
+    "code": 0,
+    "tests": null,
+    "output": "Clinical v0.15.9: 80-group report, constrained panel, scrollable table, accessible exports OK\n\n"
+  },
+  {
+    "file": "test_group_sets_01411.js",
+    "code": 0,
+    "tests": null,
+    "output": "Group-set navigation, drag/drop, rename, duplication and dependency guards: passed\n\n"
+  },
+  {
+    "file": "test_exchange_import_0140.js",
+    "code": 0,
+    "tests": null,
+    "output": "RIS and EndNote Tagged parsing: multiple records, Unicode, book chapters, extra fields, limits OK\n\n"
+  },
+  {
+    "file": "test_export_preview_0133.js",
+    "code": 0,
+    "tests": null,
+    "output": "Editable preview, subtitle, PDF endpoint, export-only quality labels passed\n\n"
+  },
+  {
+    "file": "test_word_bridge_0160.js",
+    "code": 0,
+    "tests": null,
+    "output": "Word 0.16.6 UI/bridge static checks OK\n\n"
+  },
+  {
+    "file": "test_ui_preferences_01412.js",
+    "code": 0,
+    "tests": null,
+    "output": "UI preferences v0.14.13: defaults, malformed storage, bounds, translations, layout settings OK\n\n"
+  },
+  {
+    "file": "test_export_milestone_01415.js",
+    "code": 0,
+    "tests": null,
+    "output": "0.14.17: CSV/TSV/RIS/BibTeX, group/smart/combination profile scope OK\n0.14.17: actual RIS parser compatibility OK\n\n"
+  },
+  {
+    "file": "test_author_editor_01421.js",
+    "code": 0,
+    "tests": null,
+    "output": "Author editor v0.14.3: parse, ambiguity, UI wiring, apply/cancel and validation passed\n\n"
+  },
+  {
+    "file": "test_clinical_comparison_0155.js",
+    "code": 0,
+    "tests": null,
+    "output": "Schema reactivation UI, independent reviewer comparison, escaping, filters and CSV passed\n\n"
+  },
+  {
+    "file": "test_all_reference_types_01413.js",
+    "code": 0,
+    "tests": null,
+    "output": "All 12 type-specific CSL-JSON extended roundtrips passed\nAll 12 external CSL core-type imports and patent standard fields passed\n\n"
+  },
+  {
+    "file": "test_library_organization_0142.js",
+    "code": 0,
+    "tests": null,
+    "output": "Library organization 0.14.3: syntax, wiring, authors parser passed\n\n"
+  },
+  {
+    "file": "test_clinical_fix_0154.js",
+    "code": 0,
+    "tests": null,
+    "output": "v0.15.9: numeric text scores, archived schema visibility, opt-in and upgrade preservation OK\n\n"
+  },
+  {
+    "file": "test_clinical_filters_report_0153.js",
+    "code": 0,
+    "tests": null,
+    "output": "Clinical filter, isolated report and escaped HTML checks passed\n\n"
+  },
+  {
+    "file": "test_library_navigation.js",
+    "code": 0,
+    "tests": null,
+    "output": "9/9 library sequence/navigation/sticky toolbar assertions passed\n\n"
+  },
+  {
+    "file": "test_central_templates_0144.js",
+    "code": 0,
+    "tests": null,
+    "output": "central templates migration, types, conflicts and UI OK\n\n"
+  },
+  {
+    "file": "test_export_studio_v0131.js",
+    "code": 0,
+    "tests": null,
+    "output": "Export v0.13.3: 4 types, DOI-less, fallback, numbering, quality actions OK\n\n"
+  },
+  {
+    "file": "test_findings_filter.js",
+    "code": 0,
+    "tests": null,
+    "output": "14/14 Findings Filter JS assertions passed\n\n"
+  },
+  {
+    "file": "test_consolidation_01414.js",
+    "code": 0,
+    "tests": null,
+    "output": "0.14.17 research log, filters, profile validation and local persistence OK\n\n"
+  },
+  {
+    "file": "test_pdf_preview_ui.js",
+    "code": 0,
+    "tests": null,
+    "output": "PDF preview UI checks OK\n\n"
+  },
+  {
+    "file": "test_typed_library_filter_01432.js",
+    "code": 0,
+    "tests": null,
+    "output": "typed library filters and localized dates OK\n\n"
+  },
+  {
+    "file": "test_author_enrichment_0146.js",
+    "code": 0,
+    "tests": null,
+    "output": "author enrichment safety tests passed\n\n"
+  },
+  {
+    "file": "test_scholar_bibtex.js",
+    "code": 0,
+    "tests": null,
+    "output": "Google Scholar BibTeX: 10 assertions passed\n\n"
+  },
+  {
+    "file": "test_ui_polish_014121.js",
+    "code": 0,
+    "tests": null,
+    "output": "UI polish v0.14.13: group truncation, SVG controls, badge WCAG contrast, responsive width bounds and reset OK\n\n"
+  },
+  {
+    "file": "test_sidebar_collapsible.js",
+    "code": 0,
+    "tests": null,
+    "output": "8/8 sidebar assertions passed\n\n"
+  },
+  {
+    "file": "test_fulltext_switch_restore.js",
+    "code": 0,
+    "tests": null,
+    "output": "Wechsel A \u2192 B \u2192 A: gespeicherte PDFs sofort sichtbar, keine neue Anfrage\n\n"
+  },
+  {
+    "file": "test_enrichment_ui.js",
+    "code": 0,
+    "tests": null,
+    "output": "Metadata enrichment UI: 7 assertions passed\n\n"
+  },
+  {
+    "file": "test_workspace_014141.js",
+    "code": 0,
+    "tests": null,
+    "output": "SQLite workspace grouping, history UI, dark preview stylesheet OK\n\n"
+  },
+  {
+    "file": "test_clinical_ui_0151.js",
+    "code": 0,
+    "tests": null,
+    "output": "Clinical nav, bilingual UI, graphical editor, reordering and validation OK\n\n"
+  },
+  {
+    "file": "test_combination_filter.js",
+    "code": 0,
+    "tests": null,
+    "output": "11/11 Combination Group JS assertions passed\n\n"
+  },
+  {
+    "file": "test_fulltext_fallback_ui.js",
+    "code": 0,
+    "tests": null,
+    "output": "Full-text manual fallback UI checks OK\n\n"
+  },
+  {
+    "file": "test_duplicate_review_0149.js",
+    "code": 0,
+    "tests": null,
+    "output": "7 REF-05 duplicate review tests passed\n\n"
+  },
+  {
+    "file": "test_bibtex_apa_core.js",
+    "code": 0,
+    "tests": null,
+    "output": "BibTeX APA core + DOI/direct metadata enrichment: 12 assertions passed\n\n"
+  },
+  {
+    "file": "test_fulltext_batch.js",
+    "code": 0,
+    "tests": null,
+    "output": "Batch fulltext: 5 records, duplicate, no DOI, API error, empty results OK\n\n"
+  },
+  {
+    "file": "test_clinical_schema_ui_0152.js",
+    "code": 0,
+    "tests": null,
+    "output": "clinical-schema-ui-0152 passed\n\n"
+  },
+  {
+    "file": "test_custom_typed_fields_0143.js",
+    "code": 0,
+    "tests": null,
+    "output": "Typed custom fields v0.14.3: parser, input, validation, legacy and filter wiring passed\n\n"
+  },
+  {
+    "file": "test_resumption_ui.js",
+    "code": 0,
+    "tests": null,
+    "output": "Partial results and resume guards: OK\n\n"
+  },
+  {
+    "file": "test_metadata_selection_1312.js",
+    "code": 0,
+    "tests": null,
+    "output": "Metadata selection and provenance UI: OK\n\n"
+  },
+  {
+    "file": "test_projects_ui_0156.js",
+    "code": 0,
+    "tests": null,
+    "output": "Project isolation, project selector, consensus controls and comparison CSV: OK\n\n"
+  }
+]

@@ -1,0 +1,7 @@
+DIERS RefHub v0.14.16 – Exportprofile mit Dateiformat und direkter Ausführung
+
+- Gespeicherte Exportprofile enthalten neu ein optionales Dateiformat.
+- Profil ausführen erzeugt direkt einen Export der aktuellen Gruppe/Smart-/Combination-Group.
+- Alte Profile ohne outputFormat bleiben kompatibel (TXT).
+- Keine Änderung am Datenbankschema; Validierung lehnt ungültige Formate ab.
+- Bekannte Grenzen: Ziel-Dateipfade und DOTX-Varianten nicht als Profiloption implementiert; UI-05 Spezialdialoge weiterhin nicht vollständig übersetzt.
