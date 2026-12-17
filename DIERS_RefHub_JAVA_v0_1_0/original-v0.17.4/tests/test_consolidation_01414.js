@@ -1,0 +1,32 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const html=fs.readFileSync(path.join(__dirname,'..','DIERS_RefHub_v0_16_6.html'),'utf8');
+const scripts=[...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)];
+assert(scripts.length>=2);
+const second=scripts.at(-1)[1];
+const part=second.slice(0,second.indexOf('/* Persistent UI settings. */'));
+const map=new Map();const localStorage={getItem:k=>map.get(k)||null,setItem:(k,v)=>map.set(k,String(v))};
+const ctx=vm.createContext({localStorage,Date,JSON,Math,groups:['Clinical Group'],refs:[],checked:new Set(),exportFields:['authors','year'],rhExportMode:'apa',rhExportShowSequence:true,rhExportSubtitle:'Protocol',rhResearchSource:'PubMed',rhResearchLastQuery:'gait AND posture',rhResearchTotal:20,rhResearchItems:[{title:'A'}],rhFindingsFilters:{term:'gait',doiOnly:true},rhResearchComplete:true,rhResearchSearched:true,document:{getElementById:()=>null},notify:()=>{},esc:x=>String(x).replaceAll('<','&lt;').replaceAll('>','&gt;')});
+vm.runInContext(part,ctx);
+assert.equal(vm.runInContext('rhResearchHistory.length',ctx),0);
+vm.runInContext('rhCaptureResearchHistory(true)',ctx);
+assert.equal(vm.runInContext('rhResearchHistory.length',ctx),1);
+assert.equal(JSON.parse(localStorage.getItem('refhub_research_history_v1'))[0].query,'gait AND posture');
+assert.equal(JSON.parse(localStorage.getItem('refhub_research_history_v1'))[0].filters.doiOnly,true);
+assert.equal(JSON.parse(localStorage.getItem('refhub_research_history_v1'))[0].loaded,1);
+const saved=vm.runInContext("rhCreateExportProfile('Clinical APA','apa',true,['authors','year','bad'],'Protocol','group','Clinical Group')",ctx);
+assert.equal(saved.scope,'group');assert.equal(JSON.stringify(saved.fields),'["authors","year"]');
+assert.throws(()=>vm.runInContext("rhCreateExportProfile('','apa',true,[],'','all','')",ctx));
+assert.throws(()=>vm.runInContext("rhCreateExportProfile('X','apa',true,[],'','group','')",ctx));
+vm.runInContext("rhExportProfiles.push(rhCreateExportProfile('First','fields',false,['title'],'','all',''));rhStoreExportProfiles()",ctx);
+assert.equal(JSON.parse(localStorage.getItem('refhub_export_profiles_v1')).length,1);
+assert(vm.runInContext('rhSavedResearchHtml()',ctx).includes('gait AND posture'));
+assert(vm.runInContext('rhExportProfilesHtml()',ctx).includes('First'));
+// Reload-persistence is verified by recreating a clean VM, not by using the existing variable.
+const reload=vm.createContext({localStorage,Date,JSON,Math});vm.runInContext(part,reload);
+assert.equal(vm.runInContext('rhResearchHistory.length',reload),1);
+assert.equal(vm.runInContext('rhExportProfiles.length',reload),1);
+// HTML must escape potentially hostile profile names and search terms.
+vm.runInContext("rhExportProfiles.push({id:'escape',name:'<img src=x>',mode:'apa',scope:'all'})",ctx);
+ctx.esc=x=>String(x).replaceAll('<','&lt;').replaceAll('>','&gt;');
+assert(vm.runInContext('rhExportProfilesHtml()',ctx).includes('&lt;img src=x&gt;'));
+console.log('0.14.17 research log, filters, profile validation and local persistence OK');

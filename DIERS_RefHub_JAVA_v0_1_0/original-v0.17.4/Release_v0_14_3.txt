@@ -1,0 +1,26 @@
+DIERS RefHub v0.14.3 – Typisierte individuelle Felder (Teilumsetzung REF-04)
+
+Neu:
+- Individuelle Felder: Text, Datum (ISO YYYY-MM-DD), Zahl, Ja/Nein, Auswahl.
+- Auswahlmöglichkeiten beim Wechsel zum Typ „Auswahl“ zeilenweise definieren.
+- Eingabeprüfung beim Speichern: ungültige Datums-/Zahlen-/Auswahlwerte werden abgelehnt.
+- Feldtyp und ggf. Auswahlmöglichkeiten bleiben beim erneuten Öffnen je Referenz erhalten.
+- Bibliotheksfilter für Feldname und enthaltenen Feldwert, kombinierbar mit Tags, Lesestatus und Freitextsuche.
+
+Kompatibilität:
+- Bisherige individuelle Felder bleiben Textfelder, vorhandene Werte werden nicht verändert.
+- Feldwerte verbleiben als Strings in customFields, zusätzliche Typdefinition in customFieldTypes.
+- Bestehende SQLite-Tabelle und Schema-Version bleiben unverändert; keine Migration.
+- Feldvorlagen aus v0.14.2 bleiben verwendbar. Eine bibliotheksweite Typdefinition für Feldvorlagen ist noch nicht implementiert.
+- Typisierte Filter nutzen derzeit den einfachen Textvergleich „enthält“ (keine Bereichsfilter).
+- Das Lastenheft REF-04 ist damit verbessert, aber wegen offener Exporte/Template-Typdefinitionen noch nicht vollständig abgenommen.
+
+Manuelle Tests:
+1. Eine alte Referenz mit individuellen Textfeldern öffnen: Werte unverändert.
+2. Fünf Felder ergänzen, je eines pro Typ; beim Auswahlfeld Optionen (z. B. RCT, Kohorte) eingeben.
+3. Ungültige Zahl und ungültiges Datum prüfen: Speichern muss blockiert werden.
+4. Korrekte Werte speichern, RefHub neu starten, Referenz erneut öffnen: Typen und Werte unverändert.
+5. In Meine Bibliothek das gewünschte individuelle Feld und den Feldwert filtern; mit Tag/Lesestatus kombinieren.
+6. Regression: APA-Vorschau, Autorenbearbeitung, DOI-/RIS-Import und PDF-Anhänge stichprobenartig prüfen.
+
+Erforderliche Dateien: Keine. Vor dem Wechsel Datenbank sichern.

@@ -1,0 +1,1 @@
+DIERS RefHub v0.13.0 – Export Studio: APA-7-Journalartikelliste alphabetisch, Livevorschau, Kernfeldprüfung, TXT und formatiertes HTML. Einfache Feldliste bleibt erhalten. Andere Publikationstypen und echte DOCX-Generierung noch nicht implementiert. Kein SQLite-Schemawechsel.

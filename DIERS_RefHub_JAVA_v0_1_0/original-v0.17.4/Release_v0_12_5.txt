@@ -1,0 +1,25 @@
+DIERS RefHub v0.12.5 – PDF-Vorschau vor dem Archivieren
+
+Neu:
+- „PDF-Vorschau“ für direkte PDF-Fundstellen im Full Text Finder.
+- PDF wird über den lokalen RefHub-Dienst geprüft und in einem großen Dialog
+  mit dem PDF-Viewer des Browsers angezeigt. Voraussetzung: PDF-Viewer im Browser aktiv.
+- „Diese PDF übernehmen“ speichert erst nach bewusster Bestätigung.
+- „Nicht übernehmen“/„Schließen“ beendet die Vorschau ohne Bibliotheksänderung.
+- Die geprüften PDF-Bytes werden bei der Bestätigung direkt verwendet; es wird
+  nicht erneut vom Verlag heruntergeladen.
+- Kurzlebiger Arbeitsspeicher-Cache für maximal drei PDFs à 30 MB, 10 Minuten.
+- Bereits existierende direkte Übernahme bleibt als alternative Option erhalten.
+
+Sicherheit und Grenzen:
+- Vorschau wird nur über bereits gefundene, zeitlich begrenzte Fundstellen angeboten.
+- PDF-Typ, Dateigröße und PDF-Endmarkierung werden wie beim Download geprüft.
+- Die Vorschau ist eine visuelle Kontrolle durch den Nutzer, keine automatische
+  bibliografische Identitätsprüfung (DOI/Titel im PDF werden noch nicht verglichen).
+- Eingeschränkte/verweigerte PDF-Zugriffe und Paywalls werden nicht umgangen.
+- Keine Datenbankmigration, keine Änderung des PDF-Indexformats.
+- Eingebettete Vorschau hängt von der PDF-Anzeige des Browsers ab.
+
+Automatisierte Prüfungen:
+- Python-Regressionen und Vorschau-Tests; JavaScript-Regressionen und Syntaxprüfung.
+- Echter Verlags-PDF-Abruf unter Windows muss manuell getestet werden.
