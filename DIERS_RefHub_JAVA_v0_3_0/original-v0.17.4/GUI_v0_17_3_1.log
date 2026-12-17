@@ -1,0 +1,65 @@
+127.0.0.1 - - [07/Dec/2026 14:54:23] "POST /v1/collections HTTP/1.1" 201 -
+127.0.0.1 - - [07/Dec/2026 14:54:23] "PUT /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references/9b47720a-a014-4020-9cdd-a3330e9c77e8 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:23] "PUT /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/members/2f81274d-ae9c-4783-8eb1-319ad1ac1e93 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/me HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/me HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/me HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "PUT /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references/9b47720a-a014-4020-9cdd-a3330e9c77e8 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/me HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "PUT /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references/9b47720a-a014-4020-9cdd-a3330e9c77e8 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "PUT /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references/9b47720a-a014-4020-9cdd-a3330e9c77e8 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/me HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "PUT /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references/9b47720a-a014-4020-9cdd-a3330e9c77e8 HTTP/1.1" 409 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/me HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:24] "GET /v1/collections HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:25] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:25] "GET /v1/collections HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:25] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:25] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/me HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/collections HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/me HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/collections HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "PUT /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references/9b47720a-a014-4020-9cdd-a3330e9c77e8 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/collections HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/me HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/collections HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "DELETE /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references/9b47720a-a014-4020-9cdd-a3330e9c77e8 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/collections HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:54:39] "GET /v1/collections/d469c744-dc36-4fb7-86b9-45ee7e5ae9b4/references HTTP/1.1" 200 -
+GUI dropdown + direct edit button: PASS
+GUI stale edit + automatic conflict dialog + keep server: PASS
+GUI real popdown KeyError reproduced; heartbeat survives: PASS
+GUI heartbeat + offline edit + automatic reconnect: PASS
+GUI confirmed delete: PASS

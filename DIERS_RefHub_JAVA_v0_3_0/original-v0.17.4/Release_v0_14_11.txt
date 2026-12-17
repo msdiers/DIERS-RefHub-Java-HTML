@@ -1,0 +1,4 @@
+DIERS RefHub v0.14.11 – Group Sets und Gruppenorganisation
+Neue Group Sets werden in der bestehenden SQLite-Datenbank im app_state gespeichert. Bestehende Gruppen behalten ihren Namen und ihre Referenzzuordnungen.
+Manuelle Gruppen: Group Sets, Umbenennen (sofern nicht Combination-Quelle), Duplizieren, Löschen; Drag-and-drop für Referenzen und Gruppen. Bestehende Smart-/Combination-Groups bleiben unverändert.
+Windows UI noch nicht manuell getestet.

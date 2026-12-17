@@ -1,0 +1,6 @@
+DIERS RefHub v0.12.5 – Workflow-Korrektur (unveränderte Dienstversion)
+
+Ein Klick auf „Volltext suchen“ in der Bibliothek öffnet den Finder und startet sofort die DOI-Fundstellensuche.
+Das manuelle Öffnen des Full Text Finders startet keine Suche.
+Mehrfachauswahl bleibt ohne Batchsuche; bei fehlender DOI erscheint die bestehende Rückmeldung.
+Keine Änderungen an API, Datenbank oder PDF-Verwaltung.

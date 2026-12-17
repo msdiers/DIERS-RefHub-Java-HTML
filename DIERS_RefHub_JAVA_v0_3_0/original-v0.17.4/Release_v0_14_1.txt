@@ -1,0 +1,7 @@
+DIERS RefHub v0.14.1 – Erweiterte Referenzverwaltung
+
+Neu: Persönliche Notizen, Tags, Lesestatus (Ungelesen/In Bearbeitung/Gelesen), pro Referenz frei definierbare individuelle Felder.
+Die Angaben sind im Referenzeditor direkt erreichbar und werden in der SQLite-Datenbank als Teil der bestehenden data_json gespeichert. Kein Schemawechsel.
+Bibliothekssuche berücksichtigt jetzt Tags, Notizen, individuelle Feldnamen/-werte und Lesestatus. Detailansicht zeigt die Angaben.
+Nicht enthalten: Globale Feldschema-Verwaltung, Batch-Tagging oder PDF-Annotationen.
+Sicherung vor Verwendung empfohlen.

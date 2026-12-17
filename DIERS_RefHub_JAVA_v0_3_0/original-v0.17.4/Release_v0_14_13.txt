@@ -1,0 +1,11 @@
+DIERS RefHub v0.14.13 – Referenztypen- und Metadatenprüfung (01.12.2026)
+
+Basis: v0.14.12.1 (Windows-Oberfläche vom Nutzer akzeptiert).
+Keine neuen bibliografischen Eingabefelder oder Datenbankmigration.
+
+Neu: automatisierte, typübergreifende Roundtrip-Regression für alle zwölf Referenztypen einschließlich typbezogener Metadaten, strukturierter Autoren und ORCID, Eigenformat-Zusatzdaten sowie externe CSL-JSON-Kernfelder.
+
+Achtung: RefHub-interner CSL-JSON-Export nutzt _refhub für verlustfreie Zusatzfelder. Fremde CSL-Tools müssen diese Erweiterung nicht erhalten. Gruppen, PDFs, interne IDs und Rechte sind nicht Teil des Austauschs. Vollständige referenztypspezifische CSL-Zitierformatierung, andere Importwege und UI-Spezialdialogübersetzungen sind nicht Gegenstand dieses Tests.
+
+Nutzer-Tests: Keine zusätzlichen manuellen Tests erforderlich.
+Benötigte Dateien: Nichts erforderlich; Datenbanksicherung vor Versionswechsel empfohlen.

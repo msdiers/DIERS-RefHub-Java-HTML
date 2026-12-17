@@ -1,0 +1,5 @@
+DIERS RefHub v0.12.5 – Anzeige-Hotfix
+
+Fehlalarm in der Versionsprüfung des HTML-Frontends korrigiert: Erwartet nun API-Version 0.12.5 statt 0.12.3. Kein Server-, Datenbank- oder Funktionscode geändert.
+
+Anwendung mit RefHub_starten.bat starten.

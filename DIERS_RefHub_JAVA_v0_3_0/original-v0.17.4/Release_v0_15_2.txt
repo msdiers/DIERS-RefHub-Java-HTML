@@ -1,0 +1,8 @@
+DIERS RefHub v0.15.2 – Klinische Bewertung: Schema-Lebenszyklus und Bewertungsdetails
+
+1. RefHub beenden und SQLite-Datenbank sichern.
+2. ZIP vollständig entpacken; RefHub_starten.bat starten.
+3. Klinische Bewertung -> Bewertungsschemata verwalten: Feldliste einsehen und unbenutzte Schemata löschen.
+4. Bereits verwendete Schemata werden aus Datenschutz-/Integritätsgründen nur archiviert.
+5. Klinische Bewertung: Individuelle Angaben über "Angaben anzeigen" aufklappen.
+6. Siehe Aenderungsliste_v0_15_2.md und Testbericht_v0_15_2.md.
