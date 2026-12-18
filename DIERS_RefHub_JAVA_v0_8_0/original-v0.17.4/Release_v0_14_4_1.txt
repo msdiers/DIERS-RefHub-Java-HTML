@@ -1,0 +1,13 @@
+DIERS RefHub v0.14.4.1 – Feldvorlagen-Korrektur
+
+- Mehrzeiliger Editor für Auswahlwerte statt Browser-prompt.
+- Wiederherstellung eindeutig identifizierbarer Feldtypen aus den vorhandenen Referenzen bei älteren Feldvorlagen.
+- Bei widersprüchlichen Feldtypen keine automatische Umstellung; Hinweis zur manuellen Prüfung.
+- Bestehende Referenzwerte werden nicht verändert.
+
+Manuelle Nachtests:
+1. Bestehende Feldvorlagen kontrollieren.
+2. Auswahlvorlage mit mehreren Zeilen anlegen und an zwei Referenzen nutzen.
+3. Nach Neustart Auswahlwerte und Typ prüfen.
+
+Vor dem Versionswechsel SQLite-Sicherung durchführen.

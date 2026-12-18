@@ -1,0 +1,3 @@
+v0.15.7 – Projektbezogene klinische Auswertungen
+
+Neu: Projektübersicht mit Kennzahlen zu Referenzen, Bewertungen, Bewertervergleichen und Konsensstatus; strukturierter HTML- und CSV-Projektbericht; Kennzeichnung nach Konsens hinzugekommener/entfernter Bewertungen. Read-only SQLite-API /api/evaluation/report. Keine Datenbankschemamigration.

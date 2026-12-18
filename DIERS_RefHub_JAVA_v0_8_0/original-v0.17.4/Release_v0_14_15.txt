@@ -1,0 +1,15 @@
+DIERS RefHub v0.14.15 — Sammelrelease Export & Integration
+Datum: 01.12.2026
+Basis: v0.14.14.2
+
+Neu:
+- CSV/TSV/RIS/BibTeX aus dem Export Studio für die gewählte Referenzmenge. Maschinenlesbare bibliografische Ausgaben sind von den formatierten Publikationslisten getrennt.
+- Exportprofile können die gesamte Bibliothek, normale Gruppen, Smart Groups oder Combination Groups referenzieren. Dynamische Gruppen werden beim nächsten Export neu ausgewertet.
+- SQLite-Validierung der Profile entsprechend erweitert; bestehende Profile bleiben lesbar.
+- RIS-Typimport für Standards, Patente und Preprints ergänzt.
+
+Abgrenzung:
+- Kein vollständig validierter CSL-Prozessor und keine journalabhängige Word-Live-Zitation.
+- Freie Exportstil-Regeln, DOTX-Varianten und Zieldatei-Speicherung der Exportprofile bleiben offen.
+- Keine Änderung am Referenzdatenbankschema; bitte wie üblich vorher Sicherung erstellen.
+- Fiktive Demo-/Bibliotheksdaten werden durch die neuen Formate nicht automatisch verändert.

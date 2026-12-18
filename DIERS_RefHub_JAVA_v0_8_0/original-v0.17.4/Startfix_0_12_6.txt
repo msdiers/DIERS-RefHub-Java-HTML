@@ -1,0 +1,5 @@
+DIERS RefHub v0.12.6 – Startfix (ohne Funktionsänderung)
+Ursache: Die gebündelte PDF-Bibliothek pypdf enthält interne absolute Imports (pypdf.*).
+Korrektur: Der beigefügte refhub_vendor-Ordner wird vor dem Import in sys.path aufgenommen.
+Zusätzlich ist die Versionsanzeige der Startdatei auf 0.12.6 korrigiert.
+Keine Änderung an Datenbank, Bibliothek, PDFs oder Suchfunktion.

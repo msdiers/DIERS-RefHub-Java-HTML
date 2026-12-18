@@ -1,0 +1,860 @@
+test_author_enrichment_0146.py [0]
+test_crossref_structured_author_and_orcid (test_author_enrichment_0146.AuthorMetadataTests.test_crossref_structured_author_and_orcid) ... ok
+test_openalex_requires_structural_crossref_anchor (test_author_enrichment_0146.AuthorMetadataTests.test_openalex_requires_structural_crossref_anchor) ... ok
+test_orcid_checksum (test_author_enrichment_0146.AuthorMetadataTests.test_orcid_checksum) ... ok
+test_organizations_are_not_misclassified (test_author_enrichment_0146.AuthorMetadataTests.test_organizations_are_not_misclassified) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+
+test_backup_migrations.py [0]
+test_backup_failure_blocks_migration (test_backup_migrations.AutomaticMigrationBackups.test_backup_failure_blocks_migration) ... ok
+test_empty_first_install_creates_no_backup (test_backup_migrations.AutomaticMigrationBackups.test_empty_first_install_creates_no_backup) ... ok
+test_migration_creates_verified_unchanged_restore_point (test_backup_migrations.AutomaticMigrationBackups.test_migration_creates_verified_unchanged_restore_point) ... Sicherung vor Datenbankmigration: /tmp/tmph4af205z/Backups/RefHub_before_schema_2_to_7_20261207T124324Z_023dce3f.sqlite3
+ok
+test_no_backup_repeated_for_same_schema (test_backup_migrations.AutomaticMigrationBackups.test_no_backup_repeated_for_same_schema) ... Sicherung vor Datenbankmigration: /tmp/tmpk39cgpfc/Backups/RefHub_before_schema_2_to_7_20261207T124325Z_4845eb3b.sqlite3
+ok
+test_no_pdf_copies_in_migration_backup (test_backup_migrations.AutomaticMigrationBackups.test_no_pdf_copies_in_migration_backup) ... Sicherung vor Datenbankmigration: /tmp/tmpl8d2zdgg/Backups/RefHub_before_schema_2_to_7_20261207T124325Z_afd88d75.sqlite3
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.451s
+
+OK
+
+test_clinical_assessment_delete_0153.py [0]
+test_delete_is_single_atomic_and_audited (test_clinical_assessment_delete_0153.AssessmentDelete0153.test_delete_is_single_atomic_and_audited) ... ok
+test_migration_from_v5_preserves_assessment_and_backup (test_clinical_assessment_delete_0153.AssessmentDelete0153.test_migration_from_v5_preserves_assessment_and_backup) ... Sicherung vor Datenbankmigration: /tmp/tmpa34egust/Backups/RefHub_before_schema_5_to_7_20261207T124325Z_ce511897.sqlite3
+ok
+test_repeated_or_unknown_deletion_does_not_log (test_clinical_assessment_delete_0153.AssessmentDelete0153.test_repeated_or_unknown_deletion_does_not_log) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.535s
+
+OK
+
+test_clinical_assessment_http_0153.py [0]
+test_delete_and_restricted_audit (test_clinical_assessment_http_0153.HttpDelete0153.test_delete_and_restricted_audit) ... 127.0.0.1 - "POST /api/evaluation/schemas HTTP/1.1" 201 -
+127.0.0.1 - "POST /api/evaluation/assessments HTTP/1.1" 201 -
+127.0.0.1 - "DELETE /api/evaluation/assessments/0330249c-1013-469f-9f4f-c78bbb1f5b74 HTTP/1.1" 403 -
+127.0.0.1 - "GET /api/evaluation/assessments HTTP/1.1" 200 -
+127.0.0.1 - "DELETE /api/evaluation/assessments/0330249c-1013-469f-9f4f-c78bbb1f5b74 HTTP/1.1" 200 -
+127.0.0.1 - "DELETE /api/evaluation/assessments/0330249c-1013-469f-9f4f-c78bbb1f5b74 HTTP/1.1" 404 -
+127.0.0.1 - "GET /api/evaluation/assessments HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/evaluation/audit HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/evaluation/audit HTTP/1.1" 403 -
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.218s
+
+OK
+
+test_clinical_evaluation_0150.py [0]
+test_db_migration_and_defaults (test_clinical_evaluation_0150.ClinicalEvaluationTests.test_db_migration_and_defaults) ... ok
+test_existing_database_migration_preserves_references (test_clinical_evaluation_0150.ClinicalEvaluationTests.test_existing_database_migration_preserves_references) ... Sicherung vor Datenbankmigration: /tmp/tmpcvy74p1d/Backups/RefHub_before_schema_3_to_7_20261207T124325Z_b89dd19e.sqlite3
+ok
+test_required_fields_and_no_automatic_inference (test_clinical_evaluation_0150.ClinicalEvaluationTests.test_required_fields_and_no_automatic_inference) ... ok
+test_schema_in_use_protected (test_clinical_evaluation_0150.ClinicalEvaluationTests.test_schema_in_use_protected) ... ok
+test_two_independent_reviews (test_clinical_evaluation_0150.ClinicalEvaluationTests.test_two_independent_reviews) ... ok
+test_types_and_invalid_values (test_clinical_evaluation_0150.ClinicalEvaluationTests.test_types_and_invalid_values) ... ok
+test_unknown_reference_and_fields (test_clinical_evaluation_0150.ClinicalEvaluationTests.test_unknown_reference_and_fields) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.801s
+
+OK
+
+test_clinical_http_0150.py [0]
+test_roundtrip_bad_input_and_origin (test_clinical_http_0150.ClinicalHttpTests.test_roundtrip_bad_input_and_origin) ... 127.0.0.1 - "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/evaluation/schemas HTTP/1.1" 201 -
+127.0.0.1 - "GET /api/evaluation/schemas HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/evaluation/assessments HTTP/1.1" 201 -
+127.0.0.1 - "POST /api/evaluation/assessments HTTP/1.1" 201 -
+127.0.0.1 - "GET /api/evaluation/assessments?ref_id=ref-1 HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/evaluation/assessments HTTP/1.1" 400 -
+127.0.0.1 - "POST /api/evaluation/schemas HTTP/1.1" 400 -
+127.0.0.1 - "POST /api/evaluation/schemas HTTP/1.1" 403 -
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.646s
+
+OK
+
+test_clinical_reactivation_0155.py [0]
+test_http_and_origin_guard (test_clinical_reactivation_0155.ClinicalReactivation0155.test_http_and_origin_guard) ... 127.0.0.1 - "POST /api/evaluation/schemas/fba9caba-79d1-45c3-bd0f-6c653cf06111/reactivate HTTP/1.1" 403 -
+127.0.0.1 - "POST /api/evaluation/schemas/fba9caba-79d1-45c3-bd0f-6c653cf06111/reactivate HTTP/1.1" 200 -
+ok
+test_reactivation_preserves_historical_reviews_and_definition (test_clinical_reactivation_0155.ClinicalReactivation0155.test_reactivation_preserves_historical_reviews_and_definition) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.852s
+
+OK
+
+test_clinical_schema_http_0152.py [0]
+test_delete_unused_and_archive_used_then_reload (test_clinical_schema_http_0152.ClinicalSchemaHttp0152.test_delete_unused_and_archive_used_then_reload) ... 127.0.0.1 - "POST /api/evaluation/schemas HTTP/1.1" 201 -
+127.0.0.1 - "DELETE /api/evaluation/schemas/2e1a35b7-5112-41a4-b4fe-ee3854daae70 HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/evaluation/schemas HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/evaluation/schemas HTTP/1.1" 201 -
+127.0.0.1 - "POST /api/evaluation/assessments HTTP/1.1" 201 -
+127.0.0.1 - "DELETE /api/evaluation/schemas/b4f32117-e8d9-4b43-a56e-6e1125fea4b7 HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/evaluation/schemas HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/evaluation/assessments HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/evaluation/assessments HTTP/1.1" 400 -
+127.0.0.1 - "DELETE /api/evaluation/schemas/b4f32117-e8d9-4b43-a56e-6e1125fea4b7 HTTP/1.1" 403 -
+127.0.0.1 - "DELETE /api/evaluation/schemas/not-found HTTP/1.1" 404 -
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.696s
+
+OK
+
+test_clinical_schema_lifecycle_0152.py [0]
+test_migration_from_v4_preserves_data_and_creates_backup (test_clinical_schema_lifecycle_0152.SchemaLifecycle0152.test_migration_from_v4_preserves_data_and_creates_backup) ... Sicherung vor Datenbankmigration: /tmp/tmp1x1fum2b/Backups/RefHub_before_schema_4_to_7_20261207T124328Z_df125830.sqlite3
+ok
+test_no_automatic_cascade_on_reference (test_clinical_schema_lifecycle_0152.SchemaLifecycle0152.test_no_automatic_cascade_on_reference) ... ok
+test_unused_schema_deleted_completely (test_clinical_schema_lifecycle_0152.SchemaLifecycle0152.test_unused_schema_deleted_completely) ... ok
+test_used_schema_archived_preserves_assessment_and_field_definition (test_clinical_schema_lifecycle_0152.SchemaLifecycle0152.test_used_schema_archived_preserves_assessment_and_field_definition) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.743s
+
+OK
+
+test_closeout_01417.py [0]
+test_bad_dotx_rejected (test_closeout_01417.CloseoutTests.test_bad_dotx_rejected) ... ok
+test_format_profiles_accept_custom_field_order_and_reject_bad (test_closeout_01417.CloseoutTests.test_format_profiles_accept_custom_field_order_and_reject_bad) ... ok
+test_word_custom_template_keeps_existing_content_and_original (test_closeout_01417.CloseoutTests.test_word_custom_template_keeps_existing_content_and_original) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.477s
+
+OK
+
+test_combination_groups.py [0]
+test_create_update_delete_and_sqlite_persistence (test_combination_groups.CombinationTests.test_create_update_delete_and_sqlite_persistence) ... 127.0.0.1 - "POST /api/library/initialize HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/smart-groups HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/combination-groups HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/combination-groups HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/combination-groups HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/combination-groups HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/combination-groups HTTP/1.1" 200 -
+127.0.0.1 - "DELETE /api/combination-groups/cg-one HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/combination-groups HTTP/1.1" 200 -
+ok
+test_invalid_references_duplicates_and_operations (test_combination_groups.CombinationTests.test_invalid_references_duplicates_and_operations) ... 127.0.0.1 - "POST /api/library/initialize HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/smart-groups HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/combination-groups HTTP/1.1" 400 -
+127.0.0.1 - "POST /api/combination-groups HTTP/1.1" 400 -
+127.0.0.1 - "POST /api/combination-groups HTTP/1.1" 400 -
+127.0.0.1 - "POST /api/combination-groups HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/combination-groups HTTP/1.1" 400 -
+ok
+test_migrate_v2_maintains_smart_groups (test_combination_groups.CombinationTests.test_migrate_v2_maintains_smart_groups) ... 127.0.0.1 - "POST /api/library/initialize HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/smart-groups HTTP/1.1" 200 -
+Sicherung vor Datenbankmigration: /tmp/tmpkbl2e3td/Backups/RefHub_before_schema_2_to_7_20261207T124331Z_635cd781.sqlite3
+127.0.0.1 - "GET /api/combination-groups HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/smart-groups HTTP/1.1" 200 -
+ok
+test_preserves_references_and_groups (test_combination_groups.CombinationTests.test_preserves_references_and_groups) ... 127.0.0.1 - "POST /api/library/initialize HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/smart-groups HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/combination-groups HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/smart-groups HTTP/1.1" 200 -
+ok
+test_root_html_and_version (test_combination_groups.CombinationTests.test_root_html_and_version) ... 127.0.0.1 - "POST /api/library/initialize HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/smart-groups HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/health HTTP/1.1" 200 -
+ok
+test_smart_source_cannot_be_deleted_silently (test_combination_groups.CombinationTests.test_smart_source_cannot_be_deleted_silently) ... 127.0.0.1 - "POST /api/library/initialize HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/smart-groups HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/combination-groups HTTP/1.1" 200 -
+127.0.0.1 - "DELETE /api/smart-groups/sg-one HTTP/1.1" 409 -
+127.0.0.1 - "GET /api/combination-groups HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 4.484s
+
+OK
+
+test_comprehensive_metadata_01311.py [0]
+test_book_without_doi_preserves_isbn_candidates_and_book_fields (test_comprehensive_metadata_01311.ComprehensiveMetadataTests.test_book_without_doi_preserves_isbn_candidates_and_book_fields) ... ok
+test_crossref_book_chapter_editors_isbn_pages (test_comprehensive_metadata_01311.ComprehensiveMetadataTests.test_crossref_book_chapter_editors_isbn_pages) ... ok
+test_existing_doi_uses_catalog_too_for_books (test_comprehensive_metadata_01311.ComprehensiveMetadataTests.test_existing_doi_uses_catalog_too_for_books) ... ok
+test_input_guard (test_comprehensive_metadata_01311.ComprehensiveMetadataTests.test_input_guard) ... ok
+test_merges_crossref_and_openalex_when_doi_is_identical (test_comprehensive_metadata_01311.ComprehensiveMetadataTests.test_merges_crossref_and_openalex_when_doi_is_identical) ... ok
+test_thesis_search_without_doi_returns_metadata (test_comprehensive_metadata_01311.ComprehensiveMetadataTests.test_thesis_search_without_doi_returns_metadata) ... ok
+test_wrong_first_author_does_not_match (test_comprehensive_metadata_01311.ComprehensiveMetadataTests.test_wrong_first_author_does_not_match) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.028s
+
+OK
+
+test_csl_0161.py [0]
+test_cluster (test_csl_0161.CSL.test_cluster) ... ok
+test_custom_local_style_and_locale (test_csl_0161.CSL.test_custom_local_style_and_locale) ... ok
+test_date_and_structured_names (test_csl_0161.CSL.test_date_and_structured_names) ... ok
+test_dependency_failure (test_csl_0161.CSL.test_dependency_failure) ... ok
+test_disambiguation (test_csl_0161.CSL.test_disambiguation) ... ok
+test_empty_invalid_missing (test_csl_0161.CSL.test_empty_invalid_missing) ... ok
+test_no_mutation (test_csl_0161.CSL.test_no_mutation) ... ok
+test_occurrence_format (test_csl_0161.CSL.test_occurrence_format) ... ok
+test_order_and_removal (test_csl_0161.CSL.test_order_and_removal) ... ok
+test_styles (test_csl_0161.CSL.test_styles) ... ok
+test_types_and_rich_data (test_csl_0161.CSL.test_types_and_rich_data) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.917s
+
+OK
+
+test_custom_typed_fields_0143.py [0]
+test_typed_custom_data_roundtrip (test_custom_typed_fields_0143.TypedPersistenceTests.test_typed_custom_data_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.091s
+
+OK
+
+test_dnb_thesis_1312.py [0]
+test_parses_dissertation (test_dnb_thesis_1312.DNBTests.test_parses_dissertation) ... ok
+test_thesis_search_adds_dnb_candidate (test_dnb_thesis_1312.DNBTests.test_thesis_search_adds_dnb_candidate) ... ok
+test_unsafe_xml_and_oversize (test_dnb_thesis_1312.DNBTests.test_unsafe_xml_and_oversize) ... ok
+test_wrong_author_is_rejected (test_dnb_thesis_1312.DNBTests.test_wrong_author_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.014s
+
+OK
+
+test_download_v0124.py [0]
+test_download_bound_to_bibliographic_doi_and_dedupe (test_download_v0124.TestDownload.test_download_bound_to_bibliographic_doi_and_dedupe) ... ok
+test_html_not_pdf (test_download_v0124.TestDownload.test_html_not_pdf) ... ok
+test_oversize_rejected (test_download_v0124.TestDownload.test_oversize_rejected) ... ok
+test_private_host_rejected (test_download_v0124.TestDownload.test_private_host_rejected) ... ok
+test_token_required_and_ttl (test_download_v0124.TestDownload.test_token_required_and_ttl) ... ok
+test_truncated_pdf (test_download_v0124.TestDownload.test_truncated_pdf) ... ok
+test_valid_pdf (test_download_v0124.TestDownload.test_valid_pdf) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.113s
+
+OK
+
+test_europepmc.py [0]
+test_http_parser_error_produces_json (test_europepmc.EuropeTests.test_http_parser_error_produces_json) ... Europe PMC parser error: TypeError('fixture')
+127.0.0.1 - "GET /api/europepmc/search?term=gait HTTP/1.1" 500 -
+ok
+test_http_routing (test_europepmc.EuropeTests.test_http_routing) ... 127.0.0.1 - "GET /api/europepmc/search?term=gait HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+ok
+test_limits (test_europepmc.EuropeTests.test_limits) ... ok
+test_missing_identifiers_remain_empty (test_europepmc.EuropeTests.test_missing_identifiers_remain_empty) ... ok
+test_normalize_abstract_review_metadata (test_europepmc.EuropeTests.test_normalize_abstract_review_metadata) ... ok
+test_realistic_journal_info_no_crash (test_europepmc.EuropeTests.test_realistic_journal_info_no_crash) ... ok
+test_search_api_paging_and_query (test_europepmc.EuropeTests.test_search_api_paging_and_query) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.105s
+
+OK
+
+test_europepmc_resilience.py [0]
+test_200_incomplete_retried (test_europepmc_resilience.Resilience.test_200_incomplete_retried) ... ok
+test_cursor_forwarded_exactly (test_europepmc_resilience.Resilience.test_cursor_forwarded_exactly) ... ok
+test_empty_batch_is_error (test_europepmc_resilience.Resilience.test_empty_batch_is_error) ... ok
+test_invalid_json_retried (test_europepmc_resilience.Resilience.test_invalid_json_retried) ... ok
+test_no_retry_for_nontransient_error (test_europepmc_resilience.Resilience.test_no_retry_for_nontransient_error) ... ok
+test_transient_502_then_success (test_europepmc_resilience.Resilience.test_transient_502_then_success) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+OK
+
+test_existing_doi_direct.py [0]
+test_direct_match (test_existing_doi_direct.TestExistingDoi.test_direct_match) ... ok
+test_invalid_doi (test_existing_doi_direct.TestExistingDoi.test_invalid_doi) ... ok
+test_minor_title_difference_is_strong_only_with_year_and_author (test_existing_doi_direct.TestExistingDoi.test_minor_title_difference_is_strong_only_with_year_and_author) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+
+test_export_0133.py [0]
+test_optional_subtitle (test_export_0133.Export133.test_optional_subtitle) ... ok
+test_pdf_conversion (test_export_0133.Export133.test_pdf_conversion) ... ok
+test_subtitle_and_formatting (test_export_0133.Export133.test_subtitle_and_formatting) ... ok
+test_subtitle_validated (test_export_0133.Export133.test_subtitle_validated) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 5.039s
+
+OK
+
+test_export_cleanup_01332.py [0]
+test_cleanup_error_does_not_discard_successful_pdf (test_export_cleanup_01332.PDFCleanupTests.test_cleanup_error_does_not_discard_successful_pdf) ... [PDF-Aufräumen] [Errno 267] Der Verzeichnisname ist ungueltig: '/tmp/ref166/.refhub-export-work/job_ges3k5h2/RefHub.docx' (Export bleibt gültig)
+ok
+test_prefers_local_workdir (test_export_cleanup_01332.PDFCleanupTests.test_prefers_local_workdir) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.005s
+
+OK
+
+test_export_com_cleanup_01333.py [0]
+test_python_checks_pdf_bytes_independently (test_export_com_cleanup_01333.WordComCleanupTests.test_python_checks_pdf_bytes_independently) ... ok
+test_word_close_quit_covered_by_independent_catches (test_export_com_cleanup_01333.WordComCleanupTests.test_word_close_quit_covered_by_independent_catches) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.024s
+
+OK
+
+test_export_pdf_diagnostics_01331.py [0]
+/tmp/ref166/tests/test_export_pdf_diagnostics_01331.py:9: SyntaxWarning: invalid escape sequence '\['
+  with self.assertRaisesRegex(Exception,'PDF-Konvertierung \[PDF-Konverterprozess starten\].*267'):
+test_absolute_paths (test_export_pdf_diagnostics_01331.ConverterDiagnosticTests.test_absolute_paths) ... ok
+test_invalid_working_directory_reports_stage (test_export_pdf_diagnostics_01331.ConverterDiagnosticTests.test_invalid_working_directory_reports_stage) ... [PDF-Konvertierung] Schritt=PDF-Konverterprozess starten; Fehler=OSError: [Errno 267] Der Verzeichnisname ist ungültig; Arbeitsverzeichnis=/tmp/ref166/.refhub-export-work/job_b6mulbfy
+Traceback (most recent call last):
+  File "/tmp/ref166/refhub_pdf_export.py", line 61, in make_pdf
+    result=subprocess.run(cmd,capture_output=True,text=True,timeout=100,cwd=str(root))
+  File "/usr/lib/python3.13/unittest/mock.py", line 1169, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/unittest/mock.py", line 1173, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/unittest/mock.py", line 1228, in _execute_mock_call
+    raise effect
+OSError: [Errno 267] Der Verzeichnisname ist ungültig
+
+
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.006s
+
+OK
+
+test_export_pdf_windows_fix.py [0]
+test_windows_command_uses_explicit_paths_and_valid_cwd (test_export_pdf_windows_fix.WindowsPdfInvocationTests.test_windows_command_uses_explicit_paths_and_valid_cwd) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.022s
+
+OK
+
+test_export_profile_format_01416.py [0]
+test_valid_old_and_new (test_export_profile_format_01416.FormatStorage.test_valid_old_and_new) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.135s
+
+OK
+
+test_export_scope_01415.py [0]
+test_invalid_missing_source_does_not_replace_profiles (test_export_scope_01415.ExportScopeTest.test_invalid_missing_source_does_not_replace_profiles) ... ok
+test_smart_and_combination_roundtrip (test_export_scope_01415.ExportScopeTest.test_smart_and_combination_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.215s
+
+OK
+
+test_findings_publication_type.py [0]
+test_article_mapping (test_findings_publication_type.PublicationTypeTests.test_article_mapping) ... ok
+test_review_mapping (test_findings_publication_type.PublicationTypeTests.test_review_mapping) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
+
+test_fulltext.py [0]
+test_candidates_and_dedup (test_fulltext.FullTextTests.test_candidates_and_dedup) ... ok
+test_no_locations (test_fulltext.FullTextTests.test_no_locations) ... ok
+test_reject_invalid_doi_without_network (test_fulltext.FullTextTests.test_reject_invalid_doi_without_network) ... ok
+test_skip_insecure_and_credentials (test_fulltext.FullTextTests.test_skip_insecure_and_credentials) ... ok
+test_ui_connected (test_fulltext.FullTextTests.test_ui_connected) ... ok
+test_unexpected_data (test_fulltext.FullTextTests.test_unexpected_data) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 10.282s
+
+OK
+
+test_fulltext_closeout_01273.py [0]
+test_doi_page_is_included_as_fallback_publisher (test_fulltext_closeout_01273.CloseoutTests.test_doi_page_is_included_as_fallback_publisher) ... ok
+test_external_download_server_on_explicit_article_page (test_fulltext_closeout_01273.CloseoutTests.test_external_download_server_on_explicit_article_page) ... ok
+test_non_https_external_destination_discarded (test_fulltext_closeout_01273.CloseoutTests.test_non_https_external_destination_discarded) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.003s
+
+OK
+
+test_group_sets_01411.py [0]
+test_conflicting_membership_rejected (test_group_sets_01411.GroupSetTests.test_conflicting_membership_rejected) ... ok
+test_legacy_client_without_sets_preserves_group_sets (test_group_sets_01411.GroupSetTests.test_legacy_client_without_sets_preserves_group_sets) ... ok
+test_reorganization_keeps_reference_bytes (test_group_sets_01411.GroupSetTests.test_reorganization_keeps_reference_bytes) ... ok
+test_roundtrip_and_legacy_group_membership (test_group_sets_01411.GroupSetTests.test_roundtrip_and_legacy_group_membership) ... ok
+test_unknown_group_rejected (test_group_sets_01411.GroupSetTests.test_unknown_group_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.503s
+
+OK
+
+test_library_organization_0142.py [0]
+test_bad_templates_rejected (test_library_organization_0142.LibraryTemplates.test_bad_templates_rejected) ... ok
+test_roundtrip_templates_and_stable_reference (test_library_organization_0142.LibraryTemplates.test_roundtrip_templates_and_stable_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.088s
+
+OK
+
+test_local_export_api_01419.py [0]
+test_folder_selection_and_export_via_http (test_local_export_api_01419.LocalExportApi.test_folder_selection_and_export_via_http) ... 127.0.0.1 - "POST /api/export-targets/select HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/export-targets?profileId=profile-1234567890-abcd HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/export/target HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/export/target HTTP/1.1" 400 -
+127.0.0.1 - "POST /api/export/target HTTP/1.1" 403 -
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.745s
+
+OK
+
+test_local_export_targets_01419.py [0]
+test_browser_supplied_path_cannot_override_selected_folder (test_local_export_targets_01419.LocalExportTargets.test_browser_supplied_path_cannot_override_selected_folder) ... ok
+test_deleted_destination_fails_without_losing_profile (test_local_export_targets_01419.LocalExportTargets.test_deleted_destination_fails_without_losing_profile) ... ok
+test_folder_is_sqlite_persisted_and_files_not_overwritten (test_local_export_targets_01419.LocalExportTargets.test_folder_is_sqlite_persisted_and_files_not_overwritten) ... ok
+test_legacy_profile_without_folder_keeps_browser_export (test_local_export_targets_01419.LocalExportTargets.test_legacy_profile_without_folder_keeps_browser_export) ... ok
+test_reject_other_profile_or_format (test_local_export_targets_01419.LocalExportTargets.test_reject_other_profile_or_format) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.455s
+
+OK
+
+test_merge_01410.py [0]
+test_merge_preserves_attachments_notes_group_and_audit (test_merge_01410.MergeTest.test_merge_preserves_attachments_notes_group_and_audit) ... ok
+test_missing_choice_rejected_and_rollback (test_merge_01410.MergeTest.test_missing_choice_rejected_and_rollback) ... ok
+test_stale_state_rejected_without_changes (test_merge_01410.MergeTest.test_stale_state_rejected_without_changes) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.308s
+
+OK
+
+test_metadata_enrichment.py [0]
+test_conflicting_dois_require_review (test_metadata_enrichment.MetadataEnrichmentTests.test_conflicting_dois_require_review) ... ok
+test_consistent_identifier_is_automatic (test_metadata_enrichment.MetadataEnrichmentTests.test_consistent_identifier_is_automatic) ... ok
+test_input_validation (test_metadata_enrichment.MetadataEnrichmentTests.test_input_validation) ... ok
+test_provider_failure_still_reports_other (test_metadata_enrichment.MetadataEnrichmentTests.test_provider_failure_still_reports_other) ... ok
+test_weak_match_requires_review (test_metadata_enrichment.MetadataEnrichmentTests.test_weak_match_requires_review) ... ok
+test_wrong_author_not_accepted (test_metadata_enrichment.MetadataEnrichmentTests.test_wrong_author_not_accepted) ... ok
+test_wrong_year_not_accepted (test_metadata_enrichment.MetadataEnrichmentTests.test_wrong_year_not_accepted) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.005s
+
+OK
+
+test_metadata_robust.py [0]
+test_kiaulehn_found_after_first_five (test_metadata_robust.MetadataRobustTests.test_kiaulehn_found_after_first_five) ... ok
+test_rejection_is_explained (test_metadata_robust.MetadataRobustTests.test_rejection_is_explained) ... ok
+test_second_query_on_unrelated_first_round (test_metadata_robust.MetadataRobustTests.test_second_query_on_unrelated_first_round) ... ok
+test_small_title_variation_is_manual_only (test_metadata_robust.MetadataRobustTests.test_small_title_variation_is_manual_only) ... ok
+test_wrong_author_remains_blocked (test_metadata_robust.MetadataRobustTests.test_wrong_author_remains_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.009s
+
+OK
+
+test_openalex.py [0]
+test_http_endpoint_smoke (test_openalex.OpenAlexTests.test_http_endpoint_smoke) ... 127.0.0.1 - "GET /api/openalex/search?term=gait&retmax=100 HTTP/1.1" 200 -
+ok
+test_http_normalization (test_openalex.OpenAlexTests.test_http_normalization) ... ok
+test_incomplete_upstream (test_openalex.OpenAlexTests.test_incomplete_upstream) ... ok
+test_invalid_parameters (test_openalex.OpenAlexTests.test_invalid_parameters) ... ok
+test_normalization (test_openalex.OpenAlexTests.test_normalization) ... ok
+test_pagination_and_search_response (test_openalex.OpenAlexTests.test_pagination_and_search_response) ... ok
+test_type_mapping (test_openalex.OpenAlexTests.test_type_mapping) ... ok
+test_without_doi_and_abstract (test_openalex.OpenAlexTests.test_without_doi_and_abstract) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.527s
+
+OK
+
+test_pdf_identity_v0126.py [0]
+test_malformed_pdf_is_not_false_match (test_pdf_identity_v0126.Identity.test_malformed_pdf_is_not_false_match) ... ok
+test_match (test_pdf_identity_v0126.Identity.test_match) ... ok
+test_scanned_or_unreadable_pdf_is_unverified (test_pdf_identity_v0126.Identity.test_scanned_or_unreadable_pdf_is_unverified) ... ok
+test_ui_status_display_and_preview_not_attached (test_pdf_identity_v0126.Identity.test_ui_status_display_and_preview_not_attached) ... ok
+test_vendored_parser_license (test_pdf_identity_v0126.Identity.test_vendored_parser_license) ... ok
+test_wrong_article_warns (test_pdf_identity_v0126.Identity.test_wrong_article_warns) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.025s
+
+OK
+
+test_pdf_preview_v0125.py [0]
+test_broken_pdf_prevents_preview_and_save (test_pdf_preview_v0125.PDFPreviewTests.test_broken_pdf_prevents_preview_and_save) ... ok
+test_expired_preview_cannot_confirm (test_pdf_preview_v0125.PDFPreviewTests.test_expired_preview_cannot_confirm) ... ok
+test_incorrect_reference_doi_prevents_preview (test_pdf_preview_v0125.PDFPreviewTests.test_incorrect_reference_doi_prevents_preview) ... ok
+test_other_reference_cannot_confirm_preview (test_pdf_preview_v0125.PDFPreviewTests.test_other_reference_cannot_confirm_preview) ... ok
+test_preview_does_not_save_and_confirm_reuses_bytes (test_pdf_preview_v0125.PDFPreviewTests.test_preview_does_not_save_and_confirm_reuses_bytes) ... ok
+test_reopen_same_preview_reuses_bytes (test_pdf_preview_v0125.PDFPreviewTests.test_reopen_same_preview_reuses_bytes) ... ok
+test_ui_preview_and_version (test_pdf_preview_v0125.PDFPreviewTests.test_ui_preview_and_version) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.742s
+
+OK
+
+test_pdf_server_diagnostics_01261.py [0]
+test_complete_pdf_even_if_content_type_generic (test_pdf_server_diagnostics_01261.TestRealisticPublisherReplies.test_complete_pdf_even_if_content_type_generic) ... ok
+test_figure_pdf_suppressed_from_journal_article_links (test_pdf_server_diagnostics_01261.TestRealisticPublisherReplies.test_figure_pdf_suppressed_from_journal_article_links) ... ok
+test_html_response_explicit_diagnostic (test_pdf_server_diagnostics_01261.TestRealisticPublisherReplies.test_html_response_explicit_diagnostic) ... ok
+test_non_pdf_not_accepted (test_pdf_server_diagnostics_01261.TestRealisticPublisherReplies.test_non_pdf_not_accepted) ... ok
+test_truncated_rejected (test_pdf_server_diagnostics_01261.TestRealisticPublisherReplies.test_truncated_rejected) ... ok
+test_valid_long_padding (test_pdf_server_diagnostics_01261.TestRealisticPublisherReplies.test_valid_long_padding) ... ok
+test_wrong_content_length_rejected (test_pdf_server_diagnostics_01261.TestRealisticPublisherReplies.test_wrong_content_length_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.073s
+
+OK
+
+test_pdf_unicode_01272.py [0]
+test_bundled_root_path_same_app (test_pdf_unicode_01272.PDFLinkUnicodeTests.test_bundled_root_path_same_app) ... ok
+test_html_rejection_and_pdf_validation_unchanged (test_pdf_unicode_01272.PDFLinkUnicodeTests.test_html_rejection_and_pdf_validation_unchanged) ... ok
+test_ijomeh_extensionless_pdf_link (test_pdf_unicode_01272.PDFLinkUnicodeTests.test_ijomeh_extensionless_pdf_link) ... ok
+test_pdf_figure_still_excluded (test_pdf_unicode_01272.PDFLinkUnicodeTests.test_pdf_figure_still_excluded) ... ok
+test_ssl_is_not_disabled_and_invalid_extra_bundle_rejected (test_pdf_unicode_01272.PDFLinkUnicodeTests.test_ssl_is_not_disabled_and_invalid_extra_bundle_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.030s
+
+OK
+
+test_project_reporting_0157.py [0]
+test_counts_projects_consensus_scoping (test_project_reporting_0157.ProjectReportingTest.test_counts_projects_consensus_scoping) ... ok
+test_http_and_origin (test_project_reporting_0157.ProjectReportingTest.test_http_and_origin) ... 127.0.0.1 - "GET /api/evaluation/report HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/evaluation/report?project_id=d8dc81c0-5565-4234-a400-ac044d955de2 HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/evaluation/report?project_id=unknown HTTP/1.1" 400 -
+127.0.0.1 - "GET /api/evaluation/report HTTP/1.1" 403 -
+ok
+test_individual_reporting_values_and_dates (test_project_reporting_0157.ProjectReportingTest.test_individual_reporting_values_and_dates) ... ok
+test_legacy_and_empty (test_project_reporting_0157.ProjectReportingTest.test_legacy_and_empty) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.459s
+
+OK
+
+test_projects_consensus_0156.py [0]
+test_http_project_api (test_projects_consensus_0156.ProjectConsensus.test_http_project_api) ... 127.0.0.1 - "GET /api/evaluation/projects HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/evaluation/projects HTTP/1.1" 201 -
+127.0.0.1 - "POST /api/evaluation/projects HTTP/1.1" 403 -
+ok
+test_legacy_and_invalid_project (test_projects_consensus_0156.ProjectConsensus.test_legacy_and_invalid_project) ... ok
+test_project_boundary_and_consensus_history (test_projects_consensus_0156.ProjectConsensus.test_project_boundary_and_consensus_history) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.785s
+
+OK
+
+test_pubmed.py [0]
+test_batch_size_100_accepted (test_pubmed.PubmedExpandedPageTests.test_batch_size_100_accepted) ... ok
+test_invalid_batch_sizes (test_pubmed.PubmedExpandedPageTests.test_invalid_batch_sizes) ... ok
+test_http_route_and_html (test_pubmed.PubmedHttpTests.test_http_route_and_html) ... 127.0.0.1 - "GET /api/pubmed/search?term=gait%20AND%20posture HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+ok
+test_reject_invalid_query_without_network (test_pubmed.PubmedHttpTests.test_reject_invalid_query_without_network) ... 127.0.0.1 - "GET /api/pubmed/search?retstart=0 HTTP/1.1" 400 -
+ok
+test_empty_result_skips_efetch (test_pubmed.PubmedTests.test_empty_result_skips_efetch) ... ok
+test_invalid_search_rejected (test_pubmed.PubmedTests.test_invalid_search_rejected) ... ok
+test_no_fake_metadata (test_pubmed.PubmedTests.test_no_fake_metadata) ... ok
+test_parse_xml_metadata_and_abstract (test_pubmed.PubmedTests.test_parse_xml_metadata_and_abstract) ... ok
+test_search_roundtrip_offline_mock (test_pubmed.PubmedTests.test_search_roundtrip_offline_mock) ... ok
+test_xml_missing_doi_retains_pmid (test_pubmed.PubmedTests.test_xml_missing_doi_retains_pmid) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.075s
+
+OK
+
+test_reference_workflow_0141.py [0]
+test_workflow_fields_survive_save_reload_without_schema_migration (test_reference_workflow_0141.WorkflowDataTests.test_workflow_fields_survive_save_reload_without_schema_migration) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.146s
+
+OK
+
+test_regression.py [0]
+test_backup_does_not_embed_pdf_files (test_regression.RefHubRegression.test_backup_does_not_embed_pdf_files) ... 127.0.0.1 - "POST /api/library/initialize HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/storage/snapshot HTTP/1.1" 201 -
+127.0.0.1 - "GET /api/storage/status HTTP/1.1" 200 -
+ok
+test_duplicate_sequence_is_rejected_without_data_loss (test_regression.RefHubRegression.test_duplicate_sequence_is_rejected_without_data_loss) ... 127.0.0.1 - "POST /api/library/initialize HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/library/save HTTP/1.1" 400 -
+127.0.0.1 - "GET /api/library HTTP/1.1" 200 -
+ok
+test_fixed_user_data_location (test_regression.RefHubRegression.test_fixed_user_data_location) ... 127.0.0.1 - "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/data/info HTTP/1.1" 200 -
+ok
+test_initialization_and_reload (test_regression.RefHubRegression.test_initialization_and_reload) ... 127.0.0.1 - "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/library/initialize HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/library HTTP/1.1" 200 -
+ok
+test_legacy_database_migration_does_not_lose_data (test_regression.RefHubRegression.test_legacy_database_migration_does_not_lose_data) ... Sicherung vor Datenbankmigration: /tmp/tmphfw9b6ct/Backups/RefHub_before_schema_0_to_7_20261207T124353Z_346c57b9.sqlite3
+127.0.0.1 - "GET /api/library HTTP/1.1" 200 -
+ok
+test_legacy_db_invalid_rejected_without_creating_destination (test_regression.RefHubRegression.test_legacy_db_invalid_rejected_without_creating_destination) ... ok
+test_metadata_proxy_response_handling (test_regression.RefHubRegression.test_metadata_proxy_response_handling) ... 127.0.0.1 - "GET /api/crossref/10.1234%2Ftest HTTP/1.1" 200 -
+ok
+test_migrate_db_pdf_and_legacy_index_once (test_regression.RefHubRegression.test_migrate_db_pdf_and_legacy_index_once) ... ok
+test_migration_closes_all_sqlite_connections_before_rename (test_regression.RefHubRegression.test_migration_closes_all_sqlite_connections_before_rename) ... /usr/lib/python3.13/pathlib/_local.py:277: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f9c9d892200>
+  @property
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/pathlib/_local.py:277: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f9c9d8923e0>
+  @property
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/pathlib/_local.py:277: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f9c9d890b80>
+  @property
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/pathlib/_local.py:277: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f9c9d892110>
+  @property
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/pathlib/_local.py:277: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f9c9d8924d0>
+  @property
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/pathlib/_local.py:277: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f9c9d892890>
+  @property
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_one_record_change_and_delete (test_regression.RefHubRegression.test_one_record_change_and_delete) ... 127.0.0.1 - "POST /api/library/initialize HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/library/save HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/library/save HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/library HTTP/1.1" 200 -
+ok
+test_pdf_multiple_attachments_and_restart (test_regression.RefHubRegression.test_pdf_multiple_attachments_and_restart) ... 127.0.0.1 - "POST /api/library/initialize HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/pdfs/ref-1 HTTP/1.1" 201 -
+127.0.0.1 - "POST /api/pdfs/ref-1 HTTP/1.1" 201 -
+127.0.0.1 - "GET /api/pdfs/ref-1 HTTP/1.1" 200 -
+127.0.0.1 - "DELETE /api/pdfs/ref-1/attachments/d72f60c760554938bb11ff0053ba1df3 HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/pdfs/ref-1 HTTP/1.1" 200 -
+ok
+test_recover_interrupted_migration_identical_pdfs (test_regression.RefHubRegression.test_recover_interrupted_migration_identical_pdfs) ... ok
+test_reject_conflicting_pdfs_without_creating_database (test_regression.RefHubRegression.test_reject_conflicting_pdfs_without_creating_database) ... ok
+test_reopening_shared_database_does_not_repeat_migration (test_regression.RefHubRegression.test_reopening_shared_database_does_not_repeat_migration) ... ok
+test_ui_version_and_no_demo_change (test_regression.RefHubRegression.test_ui_version_and_no_demo_change) ... 127.0.0.1 - "GET / HTTP/1.1" 200 -
+ok
+test_unmodified_references_are_not_rewritten (test_regression.RefHubRegression.test_unmodified_references_are_not_rewritten) ... 127.0.0.1 - "POST /api/library/initialize HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/library/save HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/library/save HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 9.698s
+
+OK
+
+test_smart_groups.py [0]
+test_create_restart_edit_delete (test_smart_groups.SmartGroupTests.test_create_restart_edit_delete) ... 127.0.0.1 - "GET /api/smart-groups HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/smart-groups HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/smart-groups HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/smart-groups HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/smart-groups HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/smart-groups HTTP/1.1" 200 -
+127.0.0.1 - "DELETE /api/smart-groups/sg-123 HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/smart-groups HTTP/1.1" 200 -
+ok
+test_invalid_rules_and_duplicates_rejected (test_smart_groups.SmartGroupTests.test_invalid_rules_and_duplicates_rejected) ... 127.0.0.1 - "POST /api/smart-groups HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/smart-groups HTTP/1.1" 400 -
+127.0.0.1 - "POST /api/smart-groups HTTP/1.1" 400 -
+127.0.0.1 - "GET /api/smart-groups HTTP/1.1" 200 -
+ok
+test_legacy_v1_migration_without_erasing_library (test_smart_groups.SmartGroupTests.test_legacy_v1_migration_without_erasing_library) ... 127.0.0.1 - "POST /api/library/initialize HTTP/1.1" 200 -
+Sicherung vor Datenbankmigration: /tmp/tmp135duz9t/Backups/RefHub_before_schema_1_to_7_20261207T124352Z_54a6d68d.sqlite3
+127.0.0.1 - "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/smart-groups HTTP/1.1" 200 -
+ok
+test_manual_groups_unchanged_by_smart_groups (test_smart_groups.SmartGroupTests.test_manual_groups_unchanged_by_smart_groups) ... 127.0.0.1 - "POST /api/library/initialize HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/smart-groups HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/library/save HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/smart-groups HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.166s
+
+OK
+
+test_style_manager_0166.py [0]
+test_cycle (test_style_manager_0166.StyleManager.test_cycle) ... ok
+test_download (test_style_manager_0166.StyleManager.test_download) ... ok
+test_http_list_import_and_remove (test_style_manager_0166.StyleManager.test_http_list_import_and_remove) ... 127.0.0.1 - "POST /api/word/styles HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/word/styles HTTP/1.1" 403 -
+127.0.0.1 - "POST /api/word/styles HTTP/1.1" 400 -
+127.0.0.1 - "POST /api/word/styles HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/word/styles HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/word/styles HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/word/styles HTTP/1.1" 200 -
+ok
+test_install_hide_render_restore (test_style_manager_0166.StyleManager.test_install_hide_render_restore) ... ok
+test_parent (test_style_manager_0166.StyleManager.test_parent) ... ok
+test_parse_rejection (test_style_manager_0166.StyleManager.test_parse_rejection) ... ok
+test_path_rejection (test_style_manager_0166.StyleManager.test_path_rejection) ... ok
+test_search_cache_and_filter (test_style_manager_0166.StyleManager.test_search_cache_and_filter) ... ok
+test_ui_contract (test_style_manager_0166.StyleManager.test_ui_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.024s
+
+OK
+
+test_v0123_1_journal_links.py [0]
+test_explicit_external_publisher_download_link (test_v0123_1_journal_links.JournalLinkTests.test_explicit_external_publisher_download_link) ... ok
+test_irrelevant_anchor_rejected (test_v0123_1_journal_links.JournalLinkTests.test_irrelevant_anchor_rejected) ... ok
+test_ojs_visible_pdf_link_without_pdf_extension (test_v0123_1_journal_links.JournalLinkTests.test_ojs_visible_pdf_link_without_pdf_extension) ... ok
+test_visible_pdf_link_and_metadata_deduplicate (test_v0123_1_journal_links.JournalLinkTests.test_visible_pdf_link_and_metadata_deduplicate) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.005s
+
+OK
+
+test_v0123_fulltext_sources.py [0]
+test_crossref_pdf_and_dedupe (test_v0123_fulltext_sources.Sources.test_crossref_pdf_and_dedupe) ... ok
+test_html_meta_pdf_parser (test_v0123_fulltext_sources.Sources.test_html_meta_pdf_parser) ... ok
+test_openalex_failure_does_not_hide_crossref_results (test_v0123_fulltext_sources.Sources.test_openalex_failure_does_not_hide_crossref_results) ... ok
+test_unsafe_uris_filtered (test_v0123_fulltext_sources.Sources.test_unsafe_uris_filtered) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.003s
+
+OK
+
+test_word_binding_0163.py [0]
+test_binding_persistent_distinct_and_no_schema_change (test_word_binding_0163.Binding.test_binding_persistent_distinct_and_no_schema_change) ... ok
+test_client_static_guards (test_word_binding_0163.Binding.test_client_static_guards) ... ok
+test_edit_copy_remove_all (test_word_binding_0163.Binding.test_edit_copy_remove_all) ... ok
+test_http_bound_search_render_and_mismatch (test_word_binding_0163.Binding.test_http_bound_search_render_and_mismatch) ... 127.0.0.1 - "GET /api/word/live/references HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/word/live/references?ids=bravo-2,alpha-1&libraryId=b0b7f983f65c4cad9e8fc160e8046936 HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/word/live/render HTTP/1.1" 200 -
+127.0.0.1 - "GET /api/word/live/references?libraryId=wrong HTTP/1.1" 400 -
+127.0.0.1 - "GET /api/word/live/references?ids=missing-1 HTTP/1.1" 400 -
+127.0.0.1 - "GET /api/word/live/references?ids=../bad HTTP/1.1" 400 -
+127.0.0.1 - "POST /api/word/live/render HTTP/1.1" 400 -
+127.0.0.1 - "POST /api/word/live/render HTTP/1.1" 400 -
+ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.782s
+
+OK
+
+test_word_export_0132.py [0]
+test_fallback_label (test_word_export_0132.WordExportTests.test_fallback_label) ... ok
+test_html_escape_and_unicode (test_word_export_0132.WordExportTests.test_html_escape_and_unicode) ... ok
+test_reject_bad_data (test_word_export_0132.WordExportTests.test_reject_bad_data) ... ok
+test_template_preserves_headers_and_publist (test_word_export_0132.WordExportTests.test_template_preserves_headers_and_publist) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.062s
+
+OK
+
+test_word_final_0164.py [0]
+test_install_checks_before_registry (test_word_final_0164.FinalWord.test_install_checks_before_registry) ... ok
+test_metadata_refresh_and_reinsert (test_word_final_0164.FinalWord.test_metadata_refresh_and_reinsert) ... ok
+test_preview_read_only_static (test_word_final_0164.FinalWord.test_preview_read_only_static) ... ok
+test_ribbon (test_word_final_0164.FinalWord.test_ribbon) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.502s
+
+OK
+
+test_word_format_0162.py [0]
+test_actual_rich_styles (test_word_format_0162.WordFormats.test_actual_rich_styles) ... ok
+test_empty (test_word_format_0162.WordFormats.test_empty) ... ok
+test_fail_unsupported (test_word_format_0162.WordFormats.test_fail_unsupported) ... ok
+test_format_nested_and_unicode (test_word_format_0162.WordFormats.test_format_nested_and_unicode) ... ok
+test_installer_static_contract (test_word_format_0162.WordFormats.test_installer_static_contract) ... ok
+test_quoted_and_link (test_word_format_0162.WordFormats.test_quoted_and_link) ... ok
+test_removed_source_and_metadata_unchanged (test_word_format_0162.WordFormats.test_removed_source_and_metadata_unchanged) ... ok
+test_ribbon_xml_and_callbacks_static (test_word_format_0162.WordFormats.test_ribbon_xml_and_callbacks_static) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.114s
+
+OK
+
+test_word_live_0160.py [0]
+test_author_year_sort (test_word_live_0160.WordLiveTests.test_author_year_sort) ... ok
+test_bad_ids_and_style (test_word_live_0160.WordLiveTests.test_bad_ids_and_style) ... ok
+test_duplicate_and_remove (test_word_live_0160.WordLiveTests.test_duplicate_and_remove) ... ok
+test_http_and_origin_restriction (test_word_live_0160.WordLiveTests.test_http_and_origin_restriction) ... 127.0.0.1 - "GET /api/word/live/references?q=title HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/word/live/render HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/word/live/render HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/word/live/render HTTP/1.1" 400 -
+127.0.0.1 - "POST /api/word/live/render HTTP/1.1" 400 -
+127.0.0.1 - "POST /api/word/live/render HTTP/1.1" 400 -
+127.0.0.1 - "GET /api/word/live/references HTTP/1.1" 403 -
+127.0.0.1 - "POST /api/word/live/render HTTP/1.1" 403 -
+127.0.0.1 - "GET /api/word/live/references HTTP/1.1" 403 -
+127.0.0.1 - "POST /api/word/live/render HTTP/1.1" 403 -
+ok
+test_missing_ref_fails_closed (test_word_live_0160.WordLiveTests.test_missing_ref_fails_closed) ... ok
+test_no_citations (test_word_live_0160.WordLiveTests.test_no_citations) ... ok
+test_search_and_limits (test_word_live_0160.WordLiveTests.test_search_and_limits) ... ok
+test_style_and_data_update (test_word_live_0160.WordLiveTests.test_style_and_data_update) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.754s
+
+OK
+
+test_word_ux_0165.py [0]
+test_icon_contract (test_word_ux_0165.WordUX.test_icon_contract) ... ok
+test_preview_events_and_isolation (test_word_ux_0165.WordUX.test_preview_events_and_isolation) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
+
+test_workspace_014141.py [0]
+test_initial_and_profiles (test_workspace_014141.WorkspaceStorage.test_initial_and_profiles) ... ok
+test_prevent_duplicate_ids (test_workspace_014141.WorkspaceStorage.test_prevent_duplicate_ids) ... ok
+test_reject_invalid_without_changes (test_workspace_014141.WorkspaceStorage.test_reject_invalid_without_changes) ... ok
+test_research_runs_persist (test_workspace_014141.WorkspaceStorage.test_research_runs_persist) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.466s
+
+OK
