@@ -1,0 +1,11 @@
+DIERS RefHub v0.14.12.1 – Responsive UI und Dark-Mode-Korrekturen
+
+- Lesestatus/PDF-Badges mit eigenem Vorder-/Hintergrund-Kontrast in Dark Mode.
+- Group-Set-Verwaltung: skalierbares Ordner-SVG statt Textglyph.
+- Gruppennamen: einzeilig, Ellipse, vollständiger Name als Browser-Tooltip, fixe Menübreite.
+- Mehr Einstellungsspielraum: Navigation 180–450 px, Details 260–650 px, Zoom 80–150 %.
+- Automatische Begrenzung der Breiten bei kleinen Browserfenstern; Reset.
+
+Keine SQLite-Schemaänderung; keine neuen Benutzerdateien erforderlich.
+Vor Versionswechsel SQLite-Bibliothek sichern und ältere Server schließen.
+Noch offen: vollständige Übersetzung sämtlicher Spezialdialoge (UI-05).

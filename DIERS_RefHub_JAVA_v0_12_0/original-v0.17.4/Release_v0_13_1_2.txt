@@ -1,0 +1,9 @@
+DIERS RefHub v0.13.2 – Transparente Metadatenübernahme und DNB-Katalog
+
+Neu:
+- Feldweise Vorschau mit bisherigem und neuem Wert plus Quelle; Häkchen zur Auswahl.
+- Herkunfts-/Änderungsverlauf in den Referenzdetails; Speicherung ohne Datenbankmigration.
+- DNB-SRU-Recherche für Hochschulschriften ohne DOI (MARC21 XML).
+- Vorhandene Angaben werden nicht überschrieben; widersprüchliche DOI blockiert die Übernahme.
+
+Grenzen: Katalogtreffer können fehlen; Liveabruf am Windows-Arbeitsplatz noch nicht validiert.

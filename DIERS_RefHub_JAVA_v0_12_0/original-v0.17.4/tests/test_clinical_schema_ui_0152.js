@@ -1,0 +1,16 @@
+const fs=require('fs'),assert=require('assert'),vm=require('vm'),path=require('path');
+const html=fs.readFileSync(path.resolve(__dirname,'../DIERS_RefHub_v0_16_6.html'),'utf8');
+const section=html.slice(html.indexOf('/* v0.16.6 — localized clinical appraisal'));
+assert(section.includes('function rhEvalDeleteSchema')||section.includes('async function rhEvalDeleteSchema'));
+const ctx={rhUiPrefs:{language:'de'},window:{},rhEvalSchemas:[],rhEvalAssessments:[],refs:[],rhEvalFilter:{schema:'',status:'',inclusion:'',search:''},esc:(s)=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),console};
+vm.createContext(ctx);
+vm.runInContext(section.replace(/<\/script>\s*<\/body><\/html>\s*$/, ''),ctx);
+const fields=[{key:'own_question',label:'Meine Frage',type:'text',required:true},{key:'score',label:'Score',type:'number',required:false},{key:'check',label:'Check',type:'boolean',required:false}];
+const a={id:'a1',schema_id:'s1',values:{own_question:'Text <script>\nZeile 2',score:4.5,check:false}};
+const schema={id:'s1',name:'Custom',fields,archived:false};
+const markup=vm.runInContext('rhEvalDetailsMarkup('+JSON.stringify(a)+','+JSON.stringify(schema)+')',ctx);
+assert(markup.includes('Meine Frage'));assert(markup.includes('4.5'));assert(markup.includes('Nein'));
+assert(!markup.includes('<script>'));assert(markup.includes('&lt;script&gt;'));
+assert.strictEqual(vm.runInContext("rhEvalT('Archive schema')",ctx),'Schema archivieren');
+ctx.rhUiPrefs.language='en';assert.strictEqual(vm.runInContext("rhEvalT('Delete schema')",ctx),'Delete schema');
+console.log('clinical-schema-ui-0152 passed');

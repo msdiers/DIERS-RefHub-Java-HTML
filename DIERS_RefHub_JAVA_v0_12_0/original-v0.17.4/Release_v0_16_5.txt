@@ -1,0 +1,3 @@
+DIERS RefHub v0.16.5 – UX-Abschlusskandidat.
+Eigene Ribbon-Piktogramme, großzügigere Gruppen und automatische Stilvorschau.
+Siehe Testbericht und Word-Anleitung.

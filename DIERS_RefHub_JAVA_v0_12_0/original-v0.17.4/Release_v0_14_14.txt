@@ -1,0 +1,2 @@
+DIERS RefHub v0.14.14 – Konsolidierung
+Rechercheprotokoll (Quelle, Suchstring, Datum, Filter, Trefferzahl, erneut starten, JSON-Export) und benannte Exportprofile (alle Referenzen oder aktuelle Gruppenmitglieder; bestehende Publikationslisten unverändert). UI-Übersetzungslexikon erweitert. Profile/Protokolle sind browserlokal, nicht zentral in SQLite oder Teamserver. Keine vollständige UI-05-Abnahme behauptet.

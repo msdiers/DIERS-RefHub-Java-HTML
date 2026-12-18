@@ -1,0 +1,31 @@
+const fs=require('fs'),assert=require('assert'),vm=require('vm'),path=require('path');
+const html=fs.readFileSync(path.join(__dirname,'..','DIERS_RefHub_v0_16_6.html'),'utf8');
+const script=html.split('<script>')[2].split('</script>')[0];
+const section=script.slice(script.indexOf('/* v0.16.6 — localized clinical appraisal'));
+assert(section.includes('function rhEvalSchemaEditor(custom)'));
+assert(section.includes('function rhEvalSyncSchemaFields()'));
+const nav=html.indexOf('data-view="evaluation"'), groups=html.indexOf('class="sidehead rh-side-heading"');
+assert(nav>0 && nav<groups,'Clinical Evaluation must be main navigation above groups');
+assert(!html.substring(groups,html.indexOf('KOLLABORATION')).includes('data-view="evaluation"'),'Evaluation duplicated below groups');
+let dialogs=[], notifications=[];
+const ctx={ rhUiPrefs:{language:'de'},window:{},rhEvalSchemas:[],rhEvalAssessments:[],refs:[],rhEvalFilter:{schema:'',status:'',inclusion:'',search:''},
+ modal:html=>dialogs.push(html),notify:x=>notifications.push(x),closeModal:()=>{},esc:x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;'),
+ document:{getElementById:id=>({value:'Test',textContent:'',innerHTML:'',querySelectorAll:()=>[]}),querySelectorAll:()=>[]},setTimeout:()=>{},URL:{},Blob:function(){}};
+vm.createContext(ctx);
+vm.runInContext(section,ctx);
+assert.strictEqual(vm.runInContext("rhEvalT('Clinical Evaluation')",ctx),'Klinische Bewertung');
+assert.strictEqual(vm.runInContext("rhEvalT('Include')",ctx),'Einschließen');
+assert(vm.runInContext('rhEvalMarkup()',ctx).includes('Neue Bewertung'));
+vm.runInContext('rhEvalSchemaEditor(true)',ctx);
+assert(dialogs.at(-1).includes('Feld hinzufügen'),'Graphical editor should expose field actions');
+assert(dialogs.at(-1).includes('Bewertungsschema erstellen'));
+assert(vm.runInContext('rhEvalSchemaDraft.length',ctx)===1);
+assert.throws(()=>vm.runInContext("rhEvalValidateDraft([{key:'x',label:'X',type:'text',options:[]},{key:'x',label:'Y',type:'text',options:[]}])",ctx),/Doppelter/);
+assert.throws(()=>vm.runInContext("rhEvalValidateDraft([{key:'choice',label:'Choice',type:'choice',options:[]}])",ctx),/Auswahlfelder/);
+vm.runInContext("rhEvalSchemaDraft=[{key:'a',label:'A',type:'text',required:true,options:[]},{key:'b',label:'B',type:'number',required:false,options:[]}]",ctx);
+vm.runInContext('rhEvalShiftField(0,1)',ctx);
+assert.strictEqual(vm.runInContext('rhEvalSchemaDraft[0].key',ctx),'b');
+vm.runInContext("rhUiPrefs.language='en'",ctx);
+assert.strictEqual(vm.runInContext("rhEvalT('Clinical Evaluation')",ctx),'Clinical Evaluation');
+assert(vm.runInContext('rhEvalMarkup()',ctx).includes('New assessment'));
+console.log('Clinical nav, bilingual UI, graphical editor, reordering and validation OK');
