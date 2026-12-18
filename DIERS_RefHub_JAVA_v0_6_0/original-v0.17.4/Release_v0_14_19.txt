@@ -1,0 +1,1 @@
+v0.14.20 – Persistenter lokaler Zielordner pro Exportprofil; natives Windows-Verzeichnisauswahlfenster; verlustfreier, überschreibgeschützter lokaler Dateiexport.

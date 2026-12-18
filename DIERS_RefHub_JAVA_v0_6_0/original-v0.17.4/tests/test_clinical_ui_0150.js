@@ -1,0 +1,10 @@
+const fs=require('fs'),assert=require('assert'),path=require('path');
+const html=fs.readFileSync(path.join(__dirname,'..','DIERS_RefHub_v0_16_6.html'),'utf8');
+const script=html.split('<script>').slice(1).map(x=>x.split('</script>')[0]).join('\n');
+assert(html.includes('data-view="evaluation"'));
+assert(script.includes("view==='evaluation'"));
+for(const fn of ['rhEvalMarkup','rhEvalRefresh','rhEvalSaveSchema','rhEvalSaveForm','rhEvalExport','rhEvalOpenNew','rhEvalFiltered'])assert(script.includes('function '+fn+'(')||script.includes('async function '+fn+'('),fn);
+assert(script.includes('/api/evaluation/schemas'));
+assert(script.includes('/api/evaluation/assessments'));
+assert(script.includes('source:a.source'));
+console.log('Clinical Evaluation UI integration: routes, schema editor, assessment form, CSV/JSON export OK');

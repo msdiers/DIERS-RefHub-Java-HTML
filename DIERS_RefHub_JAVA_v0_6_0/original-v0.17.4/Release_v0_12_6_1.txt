@@ -1,0 +1,8 @@
+DIERS RefHub v0.12.6.1 – gezielte Korrektur PDF-Vorschau
+- PDF mit bis zu 64 KB Nachlauf nach %%EOF korrekt akzeptieren; weiterhin unvollständige PDFs ablehnen
+- HTML-/Anmelde-/Zugriffssperrseiten ausdrücklich als Nicht-PDF kennzeichnen
+- Abweichende Content-Length als unvollständigen Abruf diagnostizieren
+- PMC-Bild-/Abbildungs-PDFs (*.f1.pdf usw.) nicht als Artikelvolltext einstufen
+- Datenbank, gespeicherte PDFs und PDF-Identitätsprüfung unverändert
+
+Hinweis: Manche Anbieter liefern dem lokalen Server trotz funktionierendem Browserlink eine HTML-/Zugriffssperrseite. Eine solche Fundstelle bleibt manuell im Browser nutzbar, lässt sich aber nicht automatisiert als PDF übernehmen. Externe PMC-Links konnten in dieser Umgebung nicht live abgerufen werden.

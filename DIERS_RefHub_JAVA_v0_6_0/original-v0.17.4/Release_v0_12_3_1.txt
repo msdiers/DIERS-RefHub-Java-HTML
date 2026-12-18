@@ -1,0 +1,1 @@
+v0.12.5: Korrektur Verlags-PDF-Erkennung. Analysiert auf der über Crossref/OpenAlex bekannten Artikelseite neben citation_pdf_url auch explizite PDF-Links, z.B. OJS-Galley-Links ohne .pdf-Dateiendung. Keine automatischen PDF-Downloads; keine Änderungen an Bibliotheksdaten.

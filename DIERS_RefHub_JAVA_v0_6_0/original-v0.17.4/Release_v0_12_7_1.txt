@@ -1,0 +1,1 @@
+v0.12.7.1: Korrektur der Ergebnisnavigation der Stapelsuche. Resultate und Fehler pro Referenz erhalten; Vorschau vor Referenzwechsel geschützt. Downloadblockaden einzelner Anbieter bleiben bestehen (Browser-Fallback). Keine Datenmigration.

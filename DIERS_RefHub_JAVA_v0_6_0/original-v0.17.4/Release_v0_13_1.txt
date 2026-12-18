@@ -1,0 +1,8 @@
+DIERS RefHub v0.13.1.1.1 – Export Studio mehrere Referenztypen
+
+- APA-7-Arbeitsausgabe für Journal Article, Book, Book Section, Thesis.
+- Unbekannte/noch nicht formatierte Typen: sichtbare, gekennzeichnete Ersatzdarstellung.
+- Alle ausgewählten Referenzen werden berücksichtigt, auch ohne DOI.
+- RefHub-Laufnummer optional am Ende; Feldliste verwendet dieselbe Nummer.
+- Typabhängige Hinweise und direkte Aktionen für Metadatensuche und Referenzbearbeitung in Datenqualität.
+- Keine SQLite-Migration. DOCX/CSL noch nicht implementiert.

@@ -1,0 +1,14 @@
+[PDF-Konvertierung] Schritt=PDF-Konverterprozess starten; Fehler=OSError: [Errno 267] Der Verzeichnisname ist ungültig; Arbeitsverzeichnis=/mnt/data/r172/.refhub-export-work/job_zx2maixk
+Traceback (most recent call last):
+  File "/mnt/data/r172/refhub_pdf_export.py", line 61, in make_pdf
+    result=subprocess.run(cmd,capture_output=True,text=True,timeout=100,cwd=str(root))
+  File "/usr/lib/python3.13/unittest/mock.py", line 1169, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/unittest/mock.py", line 1173, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/unittest/mock.py", line 1228, in _execute_mock_call
+    raise effect
+OSError: [Errno 267] Der Verzeichnisname ist ungültig
+
