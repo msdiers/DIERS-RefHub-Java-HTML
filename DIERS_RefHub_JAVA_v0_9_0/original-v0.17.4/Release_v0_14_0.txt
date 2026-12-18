@@ -1,0 +1,19 @@
+DIERS RefHub v0.14.0 – RIS / EndNote-Import
+
+Neu:
+- Unter "Weitere Importoptionen": RIS (.ris), EndNote Tagged (.enw/.txt), EndNote XML (.xml).
+- Vorschau auf Titel, Autoren, Jahr, DOI, Typ und Dublettenstatus; importiert nur eindeutig neue Datensätze.
+- Typabhängige bibliografische Feldzuordnung inkl. Bücher/Buchkapitel/Thesis.
+- Nicht zugeordnete Originalfelder als zusätzliche Quelldaten pro Referenz erhalten.
+- Unicode/Sonderzeichen aus den Quelldateien beibehalten.
+
+Grenzen:
+- Proprietäre EndNote-Datenbank .enl wird nicht direkt eingelesen: zuerst in EndNote RIS oder XML exportieren.
+- EndNote-Gruppenzuordnungen und PDF-Anhänge werden nicht mit übernommen.
+- Unklare Dubletten werden zurückgestellt und nicht automatisch importiert.
+- Keine automatische Online-Metadatenanreicherung beim Dateimport; "Fehlende Metadaten suchen" nach Import verwenden.
+- EndNote XML wird in der Browseroberfläche geparst; keine zusätzlichen Pakete notwendig.
+
+Daten:
+- Bestehende SQLite-Bibliothek bleibt im bisherigen Benutzerverzeichnis. Keine Migration.
+- Vor größeren Importen bitte eine Datenbanksicherung erstellen.

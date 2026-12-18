@@ -1,0 +1,5 @@
+DIERS RefHub v0.14.11.1 – Gruppenzuordnung entfernen und SVG-Icons
+
+In einer geöffneten manuellen Gruppe können markierte Referenzen über „Aus Gruppe entfernen“ aus der aktuellen Gruppe entfernt werden. Andere Gruppenzugehörigkeiten und Referenzdaten bleiben erhalten. Eine Bestätigung ist erforderlich. Die Gruppen- und Group-Set-Symbole werden als skalierbare SVG statt Textglyphen dargestellt.
+
+Tests: 170 Python, 46 JavaScript einschließlich gezielter Gruppenentfernung. Grafische Windows-Prüfung offen.

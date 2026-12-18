@@ -1,0 +1,20 @@
+DIERS RefHub v0.14.3.1 – Korrektur Feldwertfilter und Export Studio
+
+Behoben:
+1. Bibliothek > Eigenes Feld > "Wert enthält …": Eingaben aktualisieren jetzt die Ergebnisliste. Der Ereignishandler wird sicher nach dem HTML-Aufbau registriert (anstatt fehleranfällig als Inline-HTML-Attribut).
+2. Export Studio: Die APA-Dokumentvorschau wird neu aufgebaut, wenn sich die bibliografische Ausgabe einer ausgewählten Referenz ändert (z. B. Autorenkorrektur in der Bibliothek). Ein Neustart ist nicht notwendig. Manuelle Änderungen in der editierbaren Vorschau bleiben erhalten, solange sich die zugrunde liegenden Zitationsdaten nicht verändern. Ändern sich die Quelldaten, wird die Vorschau aus den aktuellen bibliografischen Daten erzeugt; zuvor manuell angepasster Vorschautext wird dabei zurückgesetzt.
+
+Automatische Prüfungen (in Entwicklungsumgebung):
+- Python: 158 Tests bestanden (pytest; zusätzlich 4 subtests).
+- JavaScript: 34 von 34 Testskripten bestanden.
+- Neue gezielte Regression: Feldwertvergleich, Neuaufbau der APA-Vorschau bei Autorenänderung sowie Erhalt manueller Vorschauänderungen bei unveränderten Referenzen.
+- Keine echte Windows-GUI-Abnahme durchgeführt.
+
+Manuelle Nachtests:
+A. Zwei Referenzen mit eigenem Feld 'Studiendesign' und den Werten 'Kohorte' bzw. 'RCT' anlegen/öffnen; nach Studiendesign filtern, 'kohorte' in 'Wert enthält …' eingeben -> nur Kohorte; dann 'RCT' -> nur RCT; Eingabe löschen -> beide.
+B. Referenz im Export Studio anzeigen; Autoren in Bibliothek bearbeiten und speichern; zurück zum Export Studio -> Vorschau zeigt aktuelle Autoren ohne RefHub-Neustart. DOCX-/PDF-Export bei Bedarf stichprobenartig kontrollieren.
+C. Optional: Vorschau manuell bearbeiten und ohne Referenzänderung erneut anzeigen -> Anpassung bleibt. Nach Referenzänderung wird der Vorschauentwurf aus den aktualisierten Quelldaten aufgebaut.
+
+Daten/Dateien:
+- Keine zusätzlichen Dateien erforderlich, keine SQLite-Schemamigration.
+- Vor dem Versionswechsel bitte wie gewohnt die SQLite-Bibliothek sichern und bestehende RefHub-Prozesse schließen.

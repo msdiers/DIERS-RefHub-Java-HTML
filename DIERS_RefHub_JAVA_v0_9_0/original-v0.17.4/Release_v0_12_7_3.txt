@@ -1,0 +1,7 @@
+DIERS RefHub v0.12.7.3 – Stabilisierung Full Text Finder
+- Explizite HTTPS-PDF-Verlagslinks von externen Downloadhosts erfassen.
+- DOI-Resolver als zusätzlicher, begrenzter Ausgangspunkt für Verlagsseiten.
+- Bibliothekssuchbegriff über X mit einem Klick entfernen.
+- Bestehende PDF-Vorschau, manuelle Übernahme und Browser-Fallback beibehalten.
+- Keine Datenbankmigration; keine automatische Übernahme bei HTML/403/SSL-Fehlern.
+- Achtung: Verlagsseitensperren können weiterhin Downloads verhindern.

@@ -1,0 +1,25 @@
+DIERS RefHub v0.14.4 – Zentrale Feldvorlagen
+============================================
+- Bibliotheksweite Felddefinitionen: Name, Feldtyp und Auswahloptionen.
+- Unterstützte Typen: Text, Datum, Zahl, Ja/Nein und Auswahl.
+- Vorhandene Namensvorlagen werden kompatibel als Textvorlagen geladen.
+- Beim Hinzufügen einer Vorlage werden Typ und Auswahlwerte übernommen.
+- Änderungen an Vorlagen mit unvereinbaren Bestandswerten werden verweigert;
+  bisherige Referenzen und Werte werden nicht automatisch geändert.
+- Vorlagen können weiterhin gelöscht werden; Referenzwerte bleiben erhalten.
+- Die Feldfilter bleiben typgerecht, einschließlich Datum TT.MM.JJJJ.
+- Individuelle Felder erscheinen NICHT in bibliografischen Publikationslisten
+  (fachliche Änderung gegenüber Lastenheft v1.0).
+- Keine Änderung des SQLite-Schemas.
+
+Automatisierte Tests (27.11.2026): 158/158 Python; 36/36 JavaScript.
+Windows-Oberfläche und Word-/PDF-Export: nicht manuell geprüft.
+
+Manuelle Prüfung:
+1. Bestehende Feldvorlagen und Referenzwerte nach Neustart kontrollieren.
+2. Vorlage „Studiendesign“ als Auswahl mit RCT, Kohorte, Fallstudie erstellen.
+3. Vorlage bei zwei Referenzen verwenden; identischen Typ und gleiche Auswahlwerte prüfen.
+4. Werte speichern, neu starten, Feldfilter mit dieser Vorlage ausprobieren.
+5. Ändern einer Vorlage auf inkompatible Werte versuchen: Warnung statt Datenänderung.
+6. Feldvorlage löschen: bestehender Referenzwert bleibt erhalten.
+7. Stichprobe: Autoren-Editor, APA-Vorschau, Export Studio, vorhandene PDF-Anhänge.

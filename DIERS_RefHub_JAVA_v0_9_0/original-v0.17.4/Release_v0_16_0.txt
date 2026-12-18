@@ -1,0 +1,2 @@
+DIERS RefHub v0.16.0 – Word-Desktop-Integrationskandidat
+Basis: eingefrorenes v0.15.9. Vollständiges Release mit schreibgeschützter Word-Referenz-API, Content-Control-/COM-Bridge und zwei Voransichtsstilen. Kein vollwertiges Add-in und keine CSL-Engine. Details: Word_Integration/README_WORD_v0_16_0.md.

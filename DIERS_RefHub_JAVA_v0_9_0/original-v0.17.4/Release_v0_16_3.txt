@@ -1,0 +1,4 @@
+DIERS RefHub v0.16.3 – Word-Automatisierung und Dokumentpersistenz
+Basis v0.16.2, Windows-Abnahme bestanden. Schema 7 unverändert.
+Neue Windows-Abnahme erforderlich; Add-in erneut installieren.
+Siehe README_START.txt, Testbericht_v0_16_3.md, Aenderungsliste_v0_16_3.md.

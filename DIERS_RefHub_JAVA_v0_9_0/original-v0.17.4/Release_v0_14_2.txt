@@ -1,0 +1,7 @@
+DIERS RefHub v0.14.2 – Bibliotheksorganisation
+- Tag- und Lesestatusfilter in Bibliothek und Gruppenansichten; Auswahl berücksichtigt alle aktuell gefilterten Referenzen.
+- Bibliotheksweit definierbare individuelle Feldvorlagen, persistent in SQLite app_state und unabhängig von einzelnen Referenzwerten.
+- Mehrfachbearbeitung des Lesestatus und Hinzufügen/Entfernen von Tags für ausgewählte Referenzen.
+- Autorenfeld: Vereinheitlichung als Nachname, Vorname; Reihenfolge editierbar; keine automatische ORCID-Vergabe oder vollständige normierte Autoren-Datenbank.
+- Bestehende Laufnummern, Referenz-IDs, Notizen, PDF-Verknüpfungen, Exporte bleiben unangetastet.
+Keine Datenbank-Schemaänderung (PRAGMA user_version bleibt 3). Vor Update Sicherung empfohlen.
