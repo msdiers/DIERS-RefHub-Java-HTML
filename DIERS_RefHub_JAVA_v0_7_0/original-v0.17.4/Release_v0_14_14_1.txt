@@ -1,0 +1,1 @@
+DIERS RefHub v0.14.14.2: SQLite-Rechercheprotokolle/Exportprofile, kompakte Suchhistorie, Exportvorschau-Kontrast, zweisprachiger Exportbereich. Vor Umstellung Datenbanksicherung erstellen.

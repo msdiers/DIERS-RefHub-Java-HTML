@@ -1,0 +1,27 @@
+DIERS RefHub v0.14.6 – Strukturierte Autoren aus Metadaten
+
+NEU
+- Crossref-Metadaten liefern getrennte Vornamen/Nachnamen und validierte ORCID als auswählbare Ergänzung.
+- OpenAlex-ORCID wird ergänzend auf exakt identifizierte Crossref-Autoren übertragen; ohne sichere Namensübereinstimmung erfolgt keine Übernahme.
+- Die Funktion „Fehlende Metadaten suchen“ zeigt für geeignete Kandidaten eine eigene, standardmäßig abgewählte Option „Strukturierte Autorennamen übernehmen“.
+- Bestehende Autorenlisten werden in Text und Reihenfolge abgeglichen; vorhandene strukturierte Autorenangaben bleiben unverändert.
+- Provenienz und Übernahme werden im Metadaten-Änderungsverlauf protokolliert.
+
+GRENZEN
+- Keine nachträgliche automatische Korrektur bereits vorhandener Strukturangaben.
+- Namenspräfixe und Suffixe werden nicht aus unsicheren Textformen geraten.
+- Externe Providerantworten variieren; nicht jeder Treffer enthält ORCID oder nutzbare Personennamen.
+- Ohne sichere Zuordnung keine strukturierte Übernahme; klassische Metadaten können separat übernommen werden.
+
+TESTS
+- 162 Python-Unit-Tests bestanden.
+- 40 JavaScript-Testskripte bestanden.
+- JavaScript-Kompilierung und ZIP-Integrität werden separat geprüft.
+- Keine Live-Abfrage externer Metadatendienste und kein Windows-Oberflächentest in dieser Umgebung.
+
+MANUELLER TEST
+1. Einen Artikel mit bestätigter DOI und vorhandener Autorenliste wählen; „Fehlende Metadaten suchen“ öffnen und den passenden Crossref-Treffer prüfen. Wenn verfügbar, separate Option für strukturierte Autoren aktivieren, übernehmen und anschließend Autorenbearbeitung erneut öffnen.
+2. Bereits strukturierte Autoren oder klar abweichende Autorenliste aufrufen: Vorhandene Daten dürfen nicht überschrieben werden.
+3. Einen Treffer ohne ORCID prüfen: Die Namensstruktur darf trotzdem ohne erfundene ORCID übernommen werden.
+
+Vor Versionswechsel SQLite-Datensicherung anlegen. Keine Datenbankmigration nötig.

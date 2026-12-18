@@ -1,0 +1,20 @@
+DIERS RefHub v0.14.17 – großer Abschluss-Entwicklungsschritt (Bibliotheks-Milestone)
+Datum: 01.12.2026
+Basis: v0.14.16
+
+NEU / GEÄNDERT
+1. Feldlisten-Editor: Metadaten und individuelle Referenzfelder frei anordnen; Trennzeichen, Datensatzumbrüche, Leerfeldregeln, Autorenoptionen, Laufnummer und Sortierung einstellen. Live-Vorschau und TXT-Ausgabe verwenden diese Regeln.
+2. Exportprofile speichern neue Feldregeln, Sortierung, gewünschte Word-Vorlage und optionalen Ausgabedateinamen. Alte Profile ohne diese Angaben bleiben kompatibel.
+3. Eigene Word-DOTX importieren und für DOCX/PDF verwenden. Für Vorlagen mit bestehendem Dokumentinhalt wird die eindeutige Einfügemarke REFHUB_REFERENCES benötigt. Originalvorlagen werden nicht überschrieben; eigene Vorlagen werden im lokalen Anwenderdatenordner hinterlegt.
+4. Formatierten HTML-Inhalt in die Zwischenablage kopieren (wenn der Browser die Rich-Clipboard-API erlaubt).
+5. Exportdateiname kann im gespeicherten Profil festgelegt werden; der Browser lädt an seinen konfigurierten Downloadort herunter.
+6. Weitere DE/EN-Beschriftungen für neue Funktionen.
+
+START / DATEN
+- Bisherigen lokalen RefHub-Dienst schließen.
+- Vorher SQLite-Backup erstellen. Eigene DOTX-Vorlagen künftig zusätzlich im Unterordner WordTemplates des RefHub-Anwenderdatenordners sichern.
+- Neues Paket in einen neuen Ordner entpacken und RefHub_starten.bat ausführen (Python 3 erforderlich).
+- Bibliothek bleibt unter %%LOCALAPPDATA%%\DIERS RefHub und wird NICHT mit ZIP-Dateien überschrieben.
+
+WICHTIG
+Diese Version ist ein größerer, getesteter Entwicklungsschritt, aber noch KEINE vollständige Abnahme ALLER lokalen MUSS-Kriterien. Eine abschließende vollständige Windows-/Word-Prüfung sowie verbliebene Pflichten (u.a. Ausgabezielpfad, unvollständig verifizierte Übersetzungen) stehen ausdrücklich offen. Siehe Testbericht.

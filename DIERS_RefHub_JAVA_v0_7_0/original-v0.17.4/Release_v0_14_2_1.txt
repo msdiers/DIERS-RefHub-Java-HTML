@@ -1,0 +1,10 @@
+DIERS RefHub v0.14.2.1 – Autorenverwaltung (gezielte Korrektur)
+- Bisherigen Prompt durch strukturierten, in das Referenzformular eingebetteten Editor ersetzt.
+- Getrennte Felder für Nachname und Vorname(n); Autoren ergänzen, entfernen, per Pfeilen umsortieren.
+- Mit „Autoren übernehmen“ werden Änderungen ins bestehende Autorenfeld übernommen und die APA-Vorschau aktualisiert.
+- „Abbrechen“ verwirft die Änderungen im Autoreneditor. Ungespeicherte andere Referenzfelder bleiben erhalten.
+- Namen ohne Komma werden nur bei genau zwei Namensbestandteilen heuristisch aufgeteilt; mehrteilige Namen werden nicht automatisch aufgeteilt. Zuordnung manuell prüfen.
+- Die Schreibweise wird nach dem Übernehmen als „Nachname, Vorname; ...“ gespeichert. Keine automatische Personenidentifikation, ORCID-Zuordnung oder Ergänzung unbekannter Vornamen.
+- Autoreneditor muss vor dem Speichern des Referenzformulars übernommen oder abgebrochen werden.
+- SQLite-Schema, PDF-Verknüpfungen, Import-/Exportformate, Referenz-IDs unverändert.
+- Vor Versionswechsel Datenbanksicherung empfohlen.

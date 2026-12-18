@@ -1,0 +1,7 @@
+DIERS RefHub v0.13.1.1 – Comprehensive Metadata
+- Suchfunktion für alle verfügbaren bibliografischen Informationen unabhängig von APA 7 oder DOI
+- DOI: Crossref/OpenAlex; Titel: Crossref/OpenAlex, bei Buchtypen Open Library
+- Abgleich vor Übernahme; vorhandene Felder werden nicht überschrieben
+- Quelldaten der Anbieter zusätzlich im Referenzeintrag gespeichert (Metadatenquelle/Datum)
+- Neue sichtbare Felder für Buchkapitel, Konferenzbeiträge und Abschlussarbeiten
+- Keine Datenbankmigration; externe Zugriffe im Windows-Netz nicht live geprüft

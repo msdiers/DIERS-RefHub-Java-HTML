@@ -1,0 +1,1 @@
+DIERS RefHub v0.14.18: Übersetzung und Kontrast, expliziter Exportumfang; 180 Python + 56 JavaScript Tests erfolgreich. Windows-Abnahme ausstehend.

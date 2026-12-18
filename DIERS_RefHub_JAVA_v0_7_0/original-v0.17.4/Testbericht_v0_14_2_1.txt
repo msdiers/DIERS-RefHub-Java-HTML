@@ -1,0 +1,9 @@
+DIERS RefHub v0.14.2.1 – Testbericht
+Automatisch ausgeführt in Linux / Python 3.13 / Node.js 22:
+- Python unittest discover: 157/157 bestanden
+- JavaScript-Skripte: 32/32 bestanden (inkl. neuem test_author_editor_01421.js)
+- JavaScript-Syntax des eingebetteten Anwendungsskripts: bestanden
+- Spezifischer Test: Autorenparser, mehrteilige Namen, Struktur-UI, Übernehmen, Abbrechen, fehlender Nachname: bestanden
+- Keine produktive Datenbank verändert (Testdatenordner separat)
+Nicht ausgeführt: manueller Windows-Oberflächentest, Word/PDF-Export unter Windows, reale Referenzbestandsmigration.
+Manuelle Abnahme: 1) Referenz öffnen; 2) Autoren strukturiert bearbeiten; 3) Vor-/Nachname ändern, Reihenfolge verschieben, übernehmen; 4) APA-Vorschau prüfen; 5) Referenz speichern und erneut öffnen; 6) weitere Metadaten und Anhänge auf Erhalt prüfen.

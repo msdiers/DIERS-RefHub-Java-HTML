@@ -1,0 +1,13 @@
+DIERS RefHub v0.13.3 – Export-Korrektur (27.11.2026)
+
+1) Word-Untertitel: Der erzwungene Zeilenabstand in der Kopfzeile wurde korrigiert.
+   Titel und Untertitel werden in der DIERS-Kopfzeile vollständig dargestellt.
+2) Windows-PDF-Export: PowerShell erhält absolute DOCX-/PDF-Pfade und ein
+   vorhandenes temporäres Arbeitsverzeichnis. STA-Modus für Word COM.
+3) Interne Hinweise wie „APA-ähnlich; Typ prüfen“ bleiben aus DOCX/PDF entfernt;
+   die typabhängigen Qualitätshinweise bleiben im Export Studio.
+
+Regressionen: 148 Python-Tests + 28 JavaScript-Testskripte bestanden.
+Die Windows-Word-Konvertierung konnte nur simuliert, nicht unter Windows
+mit installiertem Microsoft Word ausgeführt werden.
+Keine Datenbankänderung. Vorhandene Bibliothek und PDFs bleiben erhalten.
