@@ -1,0 +1,12 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const html=fs.readFileSync(path.join(__dirname,'..','DIERS_RefHub_v0_16_6.html'),'utf8');
+const src=html.slice(html.indexOf('/* v0.14.3: file-based RIS'),html.indexOf('function rhImportMenu(){'));
+assert(src.includes('function rhExchangeRis')&&src.includes('function rhExchangeXml'));
+const ctx={rhNormalizeDoi:s=>String(s||'').replace(/^https?:\/\/doi.org\//,'').trim(),rhNormalizeRecord:x=>x,refs:[],console};vm.createContext(ctx);vm.runInContext(src,ctx);
+const ris=`TY  - JOUR\nTI  - Reliability of spinal assessment\nAU  - Żurawski, Arkadiusz\nAU  - Śliwiński, Zbigniew\nPY  - 2024\nJO  - Clinical Biomechanics\nVL  - 12\nSP  - 45\nEP  - 53\nDO  - 10.1234/test\nKW  - spine\nKW  - motion\nX1  - original-extra\nER  - \nTY  - CHAP\nTI  - Surface topography\nAU  - Merolli, A.\nT2  - Surface Topography and Spinal Deformity VI\nA2  - Alberti, A.\nSP  - 110\nEP  - 115\nPB  - Gustav Fischer\nER  -`;
+const parsed=ctx.rhExchangeParse(ris,'ris');assert.equal(parsed.length,2);assert.equal(parsed[0].authors,'Żurawski, Arkadiusz; Śliwiński, Zbigniew');assert.equal(parsed[0].pages,'45-53');assert.equal(parsed[0].doi,'10.1234/test');assert.equal(parsed[0].keywords,'spine; motion');assert.equal(parsed[0].metadataExtra.RIS.X1[0],'original-extra');assert.equal(parsed[1].type,'Book Section');assert.equal(parsed[1].bookTitle,'Surface Topography and Spinal Deformity VI');
+const tagged=`%0 Journal Article\n%A Huthwelker, J.\n%T Reference values\n%D 2024\n%J Example Journal\n%R 10.2345/demo\n%K gait\n%0 Book\n%A Brinckmann, P.\n%T Orthopädische Biomechanik\n%D 2000\n%I Georg Thieme Verlag\n%@ 9781234567897`;
+const en=ctx.rhExchangeParse(tagged,'tagged');assert.equal(en.length,2);assert.equal(en[0].doi,'10.2345/demo');assert.equal(en[1].isbn,'9781234567897');assert.equal(en[1].type,'Book');
+assert.throws(()=>ctx.rhExchangeParse('INVALID','ris'),/Keine Publikationen/);
+assert.throws(()=>ctx.rhExchangeParse('x'.repeat(5_000_001),'ris'),/5 MB/);
+console.log('RIS and EndNote Tagged parsing: multiple records, Unicode, book chapters, extra fields, limits OK');

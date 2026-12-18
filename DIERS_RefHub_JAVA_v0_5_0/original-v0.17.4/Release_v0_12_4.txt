@@ -1,0 +1,23 @@
+DIERS RefHub v0.12.5 – PDF-Übernahme und ResearchGate-Browserrecherche
+
+Neu:
+- Fundstellen vom Typ PDF besitzen eine Schaltfläche „PDF herunterladen und zuordnen“.
+- Der lokale Server lädt die Datei nur nach ausdrücklichem Klick herunter.
+- Prüfung: HTTPS, öffentliche Hostadresse auch bei Weiterleitungen, maximal 30 MB,
+  PDF-Signatur und PDF-Endmarkierung (%%EOF); HTML-/Anmeldeseiten werden verworfen.
+- Fundstellen-Tokens sind 30 Minuten gültig und an die DOI gebunden.
+- Speichern über den bestehenden PDF-Index und die bestehenden Dateinamensregeln.
+- Identische PDF-Dateien werden innerhalb derselben Referenz nicht mehrfach gespeichert.
+- ResearchGate-Suche im angemeldeten Standardbrowser über DOI oder Titel.
+- Nicht blockierende Statusmeldungen statt normaler Benachrichtigungs-alerts.
+
+Grenzen:
+- Kein automatisierter Zugriff auf ResearchGate, keine Anmeldedaten/Cookies.
+- Keine Umgehung von Paywalls; externe Seiten können Downloads verweigern.
+- Keine wissenschaftliche PDF-Inhaltsprüfung gegen Titel/DOI; die PDF-Datei wird
+  strukturell nur oberflächlich geprüft. Inhalt vor Verwendung kontrollieren.
+- Keine Gruppen-/Batch-Downloads.
+- Downloadlinks sind 30 Minuten nach der Fundstellensuche gültig.
+- Keine Änderung am Datenbankschema.
+
+Automatisierte Tests: 100 Python-Unit-/Regressionstests und 16 JavaScript-Testskripte bestanden.

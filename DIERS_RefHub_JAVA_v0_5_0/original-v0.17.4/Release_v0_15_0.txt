@@ -1,0 +1,6 @@
+DIERS RefHub v0.15.0 – Klinische Literaturbewertung
+Basis v0.14.20
+Start: RefHub_starten.bat
+Testbericht: Testbericht_v0_15_0.md
+Änderungen: Aenderungsliste_v0_15_0.md
+Vor Versionswechsel lokale SQLite-Datenbank sichern.

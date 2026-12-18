@@ -1,0 +1,10 @@
+DIERS RefHub v0.12.7.3 — PDF-Abruf und Unicode
+
+- PDF-Links ohne .pdf-Endung auf Verlagsseiten (z. B. /pdf-91015-35590) werden erkannt.
+- Ein externer PDF-Download-Host wird nur aus einem expliziten Verlagsseitenlink übernommen und muss eine öffentliche HTTPS-Adresse haben.
+- TLS-Zertifikatsprüfung bleibt aktiv. Windows-Truststore und optional REFHUB_CA_BUNDLE (PEM) nutzbar; konkrete SSL-Fehler werden erläutert.
+- BibTeX-LaTeX-Akzente werden in Unicode-Namen umgewandelt (z. B. Żurawski, Śliwiński).
+- HTTP-403- und HTML-Fallback bleiben unverändert; kein Umgehen von Zugangssperren.
+- Kein Datenbankschemawechsel. Bereits gespeicherte Namen werden nicht automatisch verändert.
+
+Manueller Test: Verlags-PDF-Erkennung; SSL-Fundstellen; BibTeX mit polnischen Zeichen; alter PDF-Vorschau- und Importweg.

@@ -1,0 +1,24 @@
+DIERS RefHub v0.14.9 – Strukturierter Referenzaustausch
+=======================================================
+Neue Funktionen:
+* CSL-JSON-Export ausgewählter oder aller Referenzen über Bibliothek > Export.
+* CSL-JSON-Import mit Vorschau, Dublettenkontrolle und expliziter Übernahme.
+* Datentreue RefHub zu RefHub mithilfe der zusätzlichen _refhub-Informationen.
+* RIS-/EndNote-Tagged-Import: strukturierte Autorennamen bei eindeutigem Kommaformat.
+
+Abgrenzung:
+* Keine Veränderung des Export Studios für formatierte Publikationslisten.
+* Keine PDF-Dateien, Gruppenzuordnungen, Freigaberechte oder alten lokalen IDs im Export.
+* Persönliche Notizen und benutzerdefinierte Felder können in der Datei enthalten sein.
+* CSL-JSON aus Fremdsystemen hat nur die Felder, die das Austauschformat enthält.
+* Keine automatische Dublettenzusammenführung; unklare Fälle werden zurückgestellt.
+
+Prüfung:
+* 162/162 Python-Tests erfolgreich.
+* 41/41 JavaScript-Testskripte erfolgreich, inkl. 3 Roundtrips.
+* JS-Syntax und lokaler HTTP-Healthcheck erfolgreich.
+* Grafischer Chromium-Test konnte wegen administrativer Browsersperre nicht laufen.
+* Manuelle Windows-UI-Abnahme daher nicht behauptet.
+
+Benötigte Dateien: Keine zusätzliche Produktivdatenbank oder Anhänge.
+Vor Versionswechsel SQLite-Datenbank sichern.

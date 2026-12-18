@@ -1,0 +1,13 @@
+..127.0.0.1 - "POST /api/word/styles HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/word/styles HTTP/1.1" 403 -
+127.0.0.1 - "POST /api/word/styles HTTP/1.1" 400 -
+127.0.0.1 - "POST /api/word/styles HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/word/styles HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/word/styles HTTP/1.1" 200 -
+127.0.0.1 - "POST /api/word/styles HTTP/1.1" 200 -
+.......
+----------------------------------------------------------------------
+Ran 9 tests in 2.038s
+
+OK
+Mitgelieferte Test-CSL-Datei: {'id': 'custom-1cb96e8f7418dfe93e8ef5b1ec770825', 'title': 'RefHub Teststil (APA-basiert)'}

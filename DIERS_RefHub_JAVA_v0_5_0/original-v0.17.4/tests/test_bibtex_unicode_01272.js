@@ -1,0 +1,15 @@
+const assert=require('assert'),fs=require('fs'),vm=require('vm'),path=require('path');
+const html=fs.readFileSync(path.join(__dirname,'..','DIERS_RefHub_v0_16_6.html'),'utf8');
+const src=html.split('<script>')[1].split('</script>')[0];
+const beg=src.indexOf('function rhFoldSearch('),end=src.indexOf('\nfunction rhBibEntries(',beg);
+assert(beg>=0&&end>beg);
+const c={};vm.createContext(c);vm.runInContext(src.slice(beg,end),c);
+assert.strictEqual(c.rhBibClean(String.raw`\.Zurawski`),'Żurawski');
+assert.strictEqual(c.rhBibClean(String.raw`\'Sliwi\'nski`),'Śliwiński');
+assert.strictEqual(c.rhBibClean(String.raw`Zmy\'slna`),'Zmyślna');
+assert.strictEqual(c.rhBibClean(String.raw`Pogo\.zelska`),'Pogożelska');
+assert.strictEqual(c.rhBibClean(String.raw`B\k{e}dzi\'nski`),'Będziński');
+assert.strictEqual(c.rhBibClean('Михайлов'),'Михайлов');
+assert.strictEqual(c.rhFoldSearch('Żurawski Łódź'),'zurawski lodz');
+assert.strictEqual(c.rhFoldSearch('Śliwiński'),'sliwinski');
+console.log('BibTeX Unicode and accent-insensitive search OK');
