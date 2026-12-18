@@ -1,0 +1,8 @@
+DIERS RefHub v0.12.6.2 – Browser-Fallback für PDF-Abrufe
+
+- An jeder PDF-Fundstelle: "Im Browser öffnen" und "Heruntergeladene PDF hinzufügen".
+- Bei HTTP 403 / HTML statt PDF: kontextbezogene Upload-Möglichkeit im Finder.
+- Lokaler Upload verwendet den bestehenden /api/pdfs/<refid>-Endpunkt und den PDF-Dateiindex.
+- Keine automatische Umgehung von Anmeldungen, Paywalls oder Downloadbeschränkungen.
+- Keine Datenbankmigration; lokale Dateien und Bibliothek bleiben bestehen.
+- Hinweise: Browser-Download erfolgt manuell; Bibliografische Identitätsprüfung durch den automatischen Download gilt nicht für manuell gewählte Dateien.

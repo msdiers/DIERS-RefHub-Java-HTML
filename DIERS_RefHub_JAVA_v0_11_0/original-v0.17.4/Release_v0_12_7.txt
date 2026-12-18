@@ -1,0 +1,7 @@
+DIERS RefHub v0.12.7 – Stapelsuche (Phase A)
+
+- Mehrfachauswahl startet sequenzielle Fundstellensuche
+- Fortschritt und Status je Referenz, Fehler blockieren nicht
+- Schon vorhandene PDFs bzw. DOI-lose Titel werden separat ausgewiesen
+- Ergebnisse je Referenz zur Einzelprüfung öffnen
+- Noch KEINE Sammelübernahme, keine Datenbankmigration

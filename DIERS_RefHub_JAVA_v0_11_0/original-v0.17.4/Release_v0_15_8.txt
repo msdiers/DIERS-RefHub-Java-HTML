@@ -1,0 +1,6 @@
+DIERS RefHub 0.15.8 – Clinical Evaluation
+- Fünf aufgabenorientierte Arbeitsbereiche für klinische Bewertungen
+- Projektbericht: zusätzliche Detail-CSV je Einzelbewertung und bisherige Übersichts-CSV
+- Erstellungszeitpunkte der Bewertungen im Projektbericht
+- Keine Änderung am SQLite-Schema; EVA-01 bis EVA-04 systematisch abgeglichen
+Automatische Tests: 212 Python, 66 JavaScript. Windows-Abnahme noch offen.

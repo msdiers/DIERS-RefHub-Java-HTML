@@ -1,0 +1,22 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const html=fs.readFileSync(path.resolve(__dirname,'../DIERS_RefHub_v0_16_6.html'),'utf8');
+const js=html.split('<script>')[2].split('</script>')[0];
+const section=js.slice(js.indexOf('/* v0.16.6 — localized clinical appraisal'));
+let modalHTML='',classAdded=false,notifications=[];
+const ctx={console,window:{},rhUiPrefs:{language:'de'},rhEvalFilter:{project:'p'},rhEvalSchemas:[],rhEvalAssessments:[],rhEvalProjects:[],rhEvalConsensuses:[],refs:[],setTimeout(){},notify(s){notifications.push(s)},modal(h){modalHTML=h},esc:s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),document:{querySelector(sel){assert.equal(sel,'#modalroot .modal');return {classList:{add(c){assert.equal(c,'rh-clinical-report-modal');classAdded=true}}}},getElementById(){return null},body:{appendChild(){}},createElement(){return {click(){},remove(){}}}},Blob:function(){},URL:{createObjectURL(){return 'blob:x'},revokeObjectURL(){}}};
+vm.createContext(ctx);vm.runInContext(section,ctx);
+ctx.rhEvalRequest=async()=>({summary:{references:24,assessment_groups:30,assessments:60,comparable_groups:20,consensus_pending:5,consensus_documented:12,consensus_needs_review:1},groups:Array.from({length:80},(_,i)=>({project_name:'project',reference_title:'Article '+i,schema_name:'Clinical',assessment_count:2,reviewer_count:2,differing_fields:['method_quality'],consensus:null,comparison_ready:true,assessments:[]}))});
+(async()=>{
+ await vm.runInContext('rhEvalProjectReport()',ctx);
+ assert.equal(notifications.length,0,notifications.join('; '));
+ assert(classAdded,'report dialog must get viewport-constrained class');
+ assert(modalHTML.includes('rh-clinical-report-table')&&modalHTML.includes('rh-clinical-report-actions'));
+ assert.equal((modalHTML.match(/<tr>/g)||[]).length,81,'all 80 groups rendered');
+ assert(modalHTML.includes('rhEvalProjectReportDetailsCSV()'),'detail export action preserved');
+ assert(modalHTML.includes('rhEvalProjectReportCSV()'),'summary export action preserved');
+ assert(modalHTML.includes('rhEvalProjectReportHTML()'),'HTML export action preserved');
+ assert(html.includes('max-height:calc(100dvh - 16px)'),'viewport bound');
+ assert(html.includes('.rh-clinical-report-table{flex:1 1 auto;min-height:48px'),'independent scrolling table');
+ assert(html.includes('.rh-clinical-report-actions{flex:0 0 auto'),'persistent action panel');
+ console.log('Clinical v0.15.9: 80-group report, constrained panel, scrollable table, accessible exports OK');
+})().catch(err=>{console.error(err);process.exit(1)});
