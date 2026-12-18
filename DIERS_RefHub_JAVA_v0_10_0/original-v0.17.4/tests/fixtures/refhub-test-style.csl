@@ -1,0 +1,2059 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:style xmlns:ns0="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" demote-non-dropping-particle="never" page-range-format="expanded">
+  <ns0:info>
+    <ns0:title>RefHub Teststil (APA-basiert)</ns0:title>
+    <ns0:title-short>APA</ns0:title-short>
+    <ns0:id>http://example.invalid/styles/refhub-test-style</ns0:id>
+    <ns0:link href="http://example.invalid/styles/refhub-test-style" rel="self" />
+    <ns0:link href="http://www.zotero.org/styles/apa-6th-edition" rel="template" />
+    <ns0:link href="https://apastyle.apa.org/style-grammar-guidelines/references/examples" rel="documentation" />
+    <ns0:author>
+      <ns0:name>Brenton M. Wiernik</ns0:name>
+      <ns0:email>zotero@wiernik.org</ns0:email>
+    </ns0:author>
+    <ns0:category citation-format="author-date" />
+    <ns0:category field="psychology" />
+    <ns0:category field="generic-base" />
+    <ns0:updated>2025-01-22T13:45:37-05:00</ns0:updated>
+    <ns0:rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</ns0:rights>
+  </ns0:info>
+  <ns0:locale xml:lang="en">
+    <ns0:terms>
+      <ns0:term name="editortranslator" form="short">
+        <ns0:single>ed. &amp; trans.</ns0:single>
+        <ns0:multiple>eds. &amp; trans.</ns0:multiple>
+      </ns0:term>
+      <ns0:term name="editor-translator" form="short">
+        <ns0:single>ed. &amp; trans.</ns0:single>
+        <ns0:multiple>eds. &amp; trans.</ns0:multiple>
+      </ns0:term>
+      <ns0:term name="translator" form="short">trans.</ns0:term>
+      <ns0:term name="interviewer" form="short">
+        <ns0:single>interviewer</ns0:single>
+        <ns0:multiple>interviewers</ns0:multiple>
+      </ns0:term>
+      <ns0:term name="collection-editor" form="short">
+        <ns0:single>ed.</ns0:single>
+        <ns0:multiple>eds.</ns0:multiple>
+      </ns0:term>
+      <ns0:term name="performer" form="verb">recorded by</ns0:term>
+      <ns0:term name="circa" form="short">ca.</ns0:term>
+      <ns0:term name="bc"> B.C.E.</ns0:term>
+      <ns0:term name="ad"> C.E.</ns0:term>
+      <ns0:term name="issue" form="long">
+        <ns0:single>issue</ns0:single>
+        <ns0:multiple>issues</ns0:multiple>
+      </ns0:term>
+      <ns0:term name="software">computer software</ns0:term>
+      <ns0:term name="at" form="long">before the</ns0:term>
+      <ns0:term name="collection">archival collection</ns0:term>
+      <ns0:term name="post">online post</ns0:term>
+      <ns0:term name="at" form="long">before the</ns0:term>
+      <ns0:term name="hearing" form="verb">testimony of</ns0:term>
+      <ns0:term name="review-of" form="long">review of the</ns0:term>
+      <ns0:term name="review-of" form="short">review of</ns0:term>
+    </ns0:terms>
+  </ns0:locale>
+  <ns0:locale xml:lang="da">
+    <ns0:terms>
+      <ns0:term name="et-al">et al.</ns0:term>
+    </ns0:terms>
+  </ns0:locale>
+  <ns0:locale xml:lang="de">
+    <ns0:terms>
+      <ns0:term name="et-al">et al.</ns0:term>
+    </ns0:terms>
+  </ns0:locale>
+  <ns0:locale xml:lang="es">
+    <ns0:terms>
+      <ns0:term name="from">de</ns0:term>
+    </ns0:terms>
+  </ns0:locale>
+  <ns0:locale xml:lang="fr">
+    <ns0:terms>
+      <ns0:term name="editor" form="short">
+        <ns0:single>éd.</ns0:single>
+        <ns0:multiple>éds.</ns0:multiple>
+      </ns0:term>
+    </ns0:terms>
+  </ns0:locale>
+  <ns0:locale xml:lang="nb">
+    <ns0:terms>
+      <ns0:term name="et-al">et al.</ns0:term>
+    </ns0:terms>
+  </ns0:locale>
+  <ns0:locale xml:lang="nl">
+    <ns0:terms>
+      <ns0:term name="et-al">et al.</ns0:term>
+    </ns0:terms>
+  </ns0:locale>
+  <ns0:locale xml:lang="nn">
+    <ns0:terms>
+      <ns0:term name="et-al">et al.</ns0:term>
+    </ns0:terms>
+  </ns0:locale>
+  <ns0:locale xml:lang="ro">
+    <ns0:terms>
+      <ns0:term name="et-al">et al.</ns0:term>
+    </ns0:terms>
+  </ns0:locale>
+  
+  
+  
+  
+  
+  
+  <ns0:macro name="author-bib">
+    <ns0:group delimiter=" ">
+      <ns0:names variable="composer" delimiter=", &amp; ">
+        <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+        <ns0:substitute>
+          <ns0:names variable="author" />
+          
+          <ns0:names variable="illustrator" />
+          
+          <ns0:choose>
+            <ns0:if type="broadcast">
+              <ns0:names variable="script-writer director">
+                
+                <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+                <ns0:label form="long" prefix=" (" suffix=")" text-case="title" />
+              </ns0:names>
+            </ns0:if>
+          </ns0:choose>
+          <ns0:names variable="director">
+            
+            <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+            <ns0:label form="long" prefix=" (" suffix=")" text-case="title" />
+          </ns0:names>
+          
+          <ns0:names variable="guest host">
+            <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+            <ns0:label form="long" prefix=" (" suffix=")" text-case="title" />
+          </ns0:names>
+          <ns0:names variable="producer">
+            
+            <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+            <ns0:label form="long" prefix=" (" suffix=")" text-case="title" />
+          </ns0:names>
+          <ns0:choose>
+            <ns0:if variable="container-title">
+              <ns0:choose>
+                <ns0:if type="book classic collection entry entry-dictionary entry-encyclopedia" match="any">
+                  
+                  <ns0:choose>
+                    <ns0:if variable="title">
+                      <ns0:group delimiter=" ">
+                        <ns0:text macro="title" />
+                        <ns0:text macro="parenthetical" />
+                      </ns0:group>
+                    </ns0:if>
+                    <ns0:else>
+                      <ns0:text macro="title-and-descriptions" />
+                    </ns0:else>
+                  </ns0:choose>
+                </ns0:if>
+              </ns0:choose>
+            </ns0:if>
+          </ns0:choose>
+          <ns0:names variable="executive-producer">
+            <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+            <ns0:label form="long" prefix=" (" suffix=")" text-case="title" />
+          </ns0:names>
+          <ns0:names variable="series-creator">
+            <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+            <ns0:label form="long" prefix=" (" suffix=")" text-case="title" />
+          </ns0:names>
+          <ns0:names variable="editor-translator">
+            <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+            <ns0:label form="short" prefix=" (" suffix=")" text-case="title" />
+          </ns0:names>
+          
+          <ns0:names variable="editor">
+            <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+            <ns0:label form="short" prefix=" (" suffix=")" text-case="title" />
+          </ns0:names>
+          <ns0:names variable="editorial-director">
+            <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+            <ns0:label form="short" prefix=" (" suffix=")" text-case="title" />
+          </ns0:names>
+          <ns0:names variable="compiler">
+            <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+            <ns0:label form="long" prefix=" (" suffix=")" text-case="title" />
+          </ns0:names>
+          <ns0:choose>
+            <ns0:if type="event performance speech" match="any">
+              <ns0:names variable="chair">
+                <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+                <ns0:label form="long" prefix=" (" suffix=")" text-case="title" />
+              </ns0:names>
+              <ns0:names variable="organizer">
+                <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+                <ns0:label form="long" prefix=" (" suffix=")" text-case="title" />
+              </ns0:names>
+            </ns0:if>
+          </ns0:choose>
+          <ns0:names variable="curator">
+            <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+            <ns0:label form="long" prefix=" (" suffix=")" text-case="title" />
+          </ns0:names>
+          <ns0:names variable="collection-editor">
+            <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+            <ns0:label form="short" prefix=" (" suffix=")" text-case="title" />
+          </ns0:names>
+          <ns0:choose>
+            <ns0:if variable="title">
+              
+              <ns0:group delimiter=" ">
+                <ns0:text macro="title" />
+                <ns0:text macro="parenthetical" />
+              </ns0:group>
+            </ns0:if>
+            <ns0:else>
+              
+              <ns0:text macro="title-and-descriptions" />
+            </ns0:else>
+          </ns0:choose>
+        </ns0:substitute>
+      </ns0:names>
+      <ns0:choose>
+        
+        <ns0:if type="book classic collection" match="any">
+          <ns0:names variable="contributor" prefix="(" suffix=")">
+            <ns0:label form="verb" suffix=" " />
+            <ns0:name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always" />
+          </ns0:names>
+        </ns0:if>
+      </ns0:choose>
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="author-intext">
+    <ns0:choose>
+      <ns0:if type="bill hearing legal_case legislation regulation treaty" match="any">
+        <ns0:text macro="title-intext" />
+      </ns0:if>
+      <ns0:else-if type="interview personal_communication" match="any">
+        <ns0:choose>
+          
+          <ns0:if variable="archive container-title DOI publisher URL" match="none">
+            <ns0:group delimiter=", ">
+              <ns0:names variable="author">
+                <ns0:name and="symbol" delimiter=", " initialize-with=". " />
+                <ns0:substitute>
+                  <ns0:text macro="title-intext" />
+                </ns0:substitute>
+              </ns0:names>
+              <ns0:text term="personal-communication" />
+            </ns0:group>
+          </ns0:if>
+          <ns0:else>
+            <ns0:names variable="author" delimiter=", ">
+              <ns0:name form="short" and="symbol" delimiter=", " initialize-with=". " />
+              <ns0:substitute>
+                <ns0:text macro="title-intext" />
+              </ns0:substitute>
+            </ns0:names>
+          </ns0:else>
+        </ns0:choose>
+      </ns0:else-if>
+      <ns0:else>
+        <ns0:names variable="composer" delimiter=" &amp; ">
+          <ns0:name form="short" and="symbol" delimiter=", " initialize-with=". " />
+          <ns0:substitute>
+            <ns0:names variable="author" />
+            <ns0:names variable="illustrator" />
+            
+            <ns0:choose>
+              <ns0:if type="broadcast">
+                <ns0:names variable="script-writer director" />
+              </ns0:if>
+            </ns0:choose>
+            <ns0:names variable="director" />
+            
+            <ns0:names variable="guest host" />
+            <ns0:names variable="producer" />
+            <ns0:choose>
+              <ns0:if variable="container-title">
+                <ns0:choose>
+                  <ns0:if type="book classic collection entry entry-dictionary entry-encyclopedia" match="any">
+                    <ns0:text macro="title-intext" />
+                  </ns0:if>
+                </ns0:choose>
+              </ns0:if>
+            </ns0:choose>
+            <ns0:names variable="executive-producer" />
+            <ns0:names variable="series-creator" />
+            <ns0:names variable="editor" />
+            <ns0:names variable="editorial-director" />
+            <ns0:names variable="compiler" />
+            <ns0:choose>
+              <ns0:if type="event performance speech" match="any">
+                <ns0:names variable="chair" />
+                <ns0:names variable="organizer" />
+              </ns0:if>
+            </ns0:choose>
+            <ns0:names variable="curator" />
+            <ns0:text macro="title-intext" />
+          </ns0:substitute>
+        </ns0:names>
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="author-sort">
+    <ns0:choose>
+      <ns0:if type="bill hearing legal_case legislation regulation treaty" match="any">
+        <ns0:text macro="title-legal" />
+      </ns0:if>
+      <ns0:else>
+        <ns0:text macro="author-bib" />
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="date-bib">
+    <ns0:group delimiter=" " prefix="(" suffix=")">
+      <ns0:choose>
+        <ns0:if is-uncertain-date="issued">
+          <ns0:text term="circa" form="short" />
+        </ns0:if>
+      </ns0:choose>
+      <ns0:group>
+        <ns0:choose>
+          <ns0:if variable="issued">
+            <ns0:group delimiter=", ">
+              <ns0:group>
+                <ns0:date variable="issued" date-parts="year" form="numeric" />
+                <ns0:text variable="year-suffix" />
+              </ns0:group>
+              <ns0:choose>
+                <ns0:if type="article-magazine article-newspaper broadcast collection document event interview motion_picture pamphlet performance personal_communication post post-weblog song speech webpage" match="any">
+                  
+                  <ns0:date variable="issued">
+                    <ns0:date-part name="month" />
+                    <ns0:date-part name="day" prefix=" " />
+                  </ns0:date>
+                </ns0:if>
+                <ns0:else-if type="paper-conference">
+                  
+                  <ns0:choose>
+                    <ns0:if variable="collection-editor compiler editor editorial-director issue page volume" match="none">
+                      <ns0:date variable="issued">
+                        <ns0:date-part name="month" />
+                        <ns0:date-part name="day" prefix=" " />
+                      </ns0:date>
+                    </ns0:if>
+                  </ns0:choose>
+                </ns0:else-if>
+                
+              </ns0:choose>
+            </ns0:group>
+          </ns0:if>
+          <ns0:else-if variable="status">
+            <ns0:group>
+              
+              <ns0:text variable="status" text-case="lowercase" />
+              <ns0:text variable="year-suffix" prefix="-" />
+            </ns0:group>
+          </ns0:else-if>
+          <ns0:else>
+            <ns0:text term="no date" form="short" />
+            <ns0:text variable="year-suffix" prefix="-" />
+          </ns0:else>
+        </ns0:choose>
+      </ns0:group>
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="date-sort">
+    
+    <ns0:choose>
+      <ns0:if type="article article-journal book chapter entry entry-dictionary entry-encyclopedia dataset figure graphic manuscript map musical_score patent report review review-book thesis" match="any">
+        <ns0:date variable="issued" date-parts="year" form="numeric" />
+      </ns0:if>
+      <ns0:else-if type="paper-conference">
+        
+        <ns0:choose>
+          <ns0:if variable="collection-editor compiler editor editorial-director issue page volume" match="any">
+            <ns0:date variable="issued" date-parts="year" form="numeric" />
+          </ns0:if>
+          <ns0:else>
+            <ns0:date variable="issued">
+              <ns0:date-part name="year" form="long" />
+              <ns0:date-part name="month" form="numeric-leading-zeros" />
+              <ns0:date-part name="day" form="numeric-leading-zeros" />
+            </ns0:date>
+          </ns0:else>
+        </ns0:choose>
+      </ns0:else-if>
+      <ns0:else>
+        <ns0:date variable="issued">
+          <ns0:date-part name="year" form="long" />
+          <ns0:date-part name="month" form="numeric-leading-zeros" />
+          <ns0:date-part name="day" form="numeric-leading-zeros" />
+        </ns0:date>
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="date-sort-group">
+    
+    <ns0:choose>
+      <ns0:if variable="issued">
+        <ns0:text value="1" />
+      </ns0:if>
+      <ns0:else-if variable="status">
+        <ns0:text value="2" />
+      </ns0:else-if>
+      <ns0:else>
+        <ns0:text value="0" />
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="date-intext">
+    <ns0:choose>
+      <ns0:if variable="issued">
+        <ns0:group delimiter="/">
+          <ns0:group delimiter=" ">
+            <ns0:choose>
+              <ns0:if is-uncertain-date="original-date">
+                <ns0:text term="circa" form="short" />
+              </ns0:if>
+            </ns0:choose>
+            <ns0:date variable="original-date">
+              <ns0:date-part name="year" />
+            </ns0:date>
+          </ns0:group>
+          <ns0:group delimiter=" ">
+            <ns0:choose>
+              <ns0:if is-uncertain-date="issued">
+                <ns0:text term="circa" form="short" />
+              </ns0:if>
+            </ns0:choose>
+            <ns0:group>
+              <ns0:choose>
+                <ns0:if type="interview personal_communication" match="any">
+                  <ns0:choose>
+                    <ns0:if variable="archive container-title DOI publisher URL" match="none">
+                      
+                      <ns0:date variable="issued" form="text" />
+                    </ns0:if>
+                    <ns0:else>
+                      <ns0:date variable="issued">
+                        <ns0:date-part name="year" />
+                      </ns0:date>
+                    </ns0:else>
+                  </ns0:choose>
+                </ns0:if>
+                <ns0:else>
+                  <ns0:date variable="issued">
+                    <ns0:date-part name="year" />
+                  </ns0:date>
+                </ns0:else>
+              </ns0:choose>
+              <ns0:text variable="year-suffix" />
+            </ns0:group>
+          </ns0:group>
+        </ns0:group>
+      </ns0:if>
+      <ns0:else-if variable="status">
+        
+        <ns0:text variable="status" text-case="lowercase" />
+        <ns0:text variable="year-suffix" prefix="-" />
+      </ns0:else-if>
+      <ns0:else>
+        <ns0:text term="no date" form="short" />
+        <ns0:text variable="year-suffix" prefix="-" />
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  
+  <ns0:macro name="title-and-descriptions">
+    <ns0:choose>
+      <ns0:if variable="title">
+        <ns0:group delimiter=" ">
+          <ns0:text macro="title" />
+          <ns0:text macro="parenthetical" />
+          <ns0:text macro="bracketed" />
+        </ns0:group>
+      </ns0:if>
+      <ns0:else>
+        <ns0:choose>
+          <ns0:if type="bill report" match="any">
+            
+            
+            <ns0:text macro="number" />
+            <ns0:text macro="bracketed" />
+            <ns0:text macro="parenthetical" />
+          </ns0:if>
+          <ns0:else>
+            <ns0:group delimiter=" ">
+              <ns0:text macro="bracketed" />
+              <ns0:text macro="parenthetical" />
+            </ns0:group>
+          </ns0:else>
+        </ns0:choose>
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="title">
+    <ns0:choose>
+      <ns0:if type="post webpage" match="any">
+        
+        <ns0:text macro="title-plus-part-title" font-style="italic" />
+      </ns0:if>
+      
+      <ns0:else-if type="article-journal article-magazine article-newspaper periodical post-weblog review review-book" match="any">
+        <ns0:text macro="periodical-title" />
+      </ns0:else-if>
+      <ns0:else-if type="paper-conference">
+        
+        <ns0:choose>
+          <ns0:if variable="collection-editor compiler editor editorial-director" match="any">
+            <ns0:text macro="booklike-title" />
+          </ns0:if>
+          <ns0:else>
+            <ns0:text macro="periodical-title" />
+          </ns0:else>
+        </ns0:choose>
+      </ns0:else-if>
+      <ns0:else>
+        <ns0:text macro="booklike-title" />
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="periodical-title">
+    
+    <ns0:choose>
+      <ns0:if variable="container-title" match="any">
+        <ns0:text macro="title-plus-part-title" />
+      </ns0:if>
+      <ns0:else>
+        
+        <ns0:text macro="title-plus-part-title" font-style="italic" />
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="booklike-title">
+    
+    <ns0:choose>
+      <ns0:if variable="container-title" match="any">
+        <ns0:text variable="title" />
+      </ns0:if>
+      <ns0:else>
+        
+        <ns0:text macro="title-plus-volume-title" font-style="italic" />
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="title-plus-part-title">
+    <ns0:choose>
+      <ns0:if variable="reviewed-author reviewed-genre reviewed-title" type="review review-book" match="any">
+        
+        <ns0:choose>
+          <ns0:if variable="reviewed-title" match="none" />
+          <ns0:else>
+            <ns0:group delimiter=": ">
+              <ns0:text variable="title" />
+              <ns0:text macro="part-title" />
+            </ns0:group>
+          </ns0:else>
+        </ns0:choose>
+      </ns0:if>
+      <ns0:else>
+        <ns0:group delimiter=": ">
+          <ns0:text variable="title" />
+          <ns0:text macro="part-title" />
+        </ns0:group>
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="part-title">
+    <ns0:group delimiter=". ">
+      <ns0:group delimiter=" ">
+        <ns0:label variable="part-number" form="short" text-case="capitalize-first" />
+        <ns0:text variable="part-number" />
+      </ns0:group>
+      <ns0:text variable="part-title" text-case="capitalize-first" />
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="title-plus-volume-title">
+    <ns0:group delimiter=": ">
+      <ns0:text variable="title" />
+      <ns0:text macro="volume-title" />
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="volume-title">
+    <ns0:group delimiter=": ">
+      <ns0:choose>
+        <ns0:if variable="volume-title">
+          <ns0:group delimiter=" ">
+            <ns0:group delimiter=". ">
+              <ns0:group delimiter=" ">
+                <ns0:label variable="volume" form="short" text-case="capitalize-first" />
+                <ns0:text variable="volume" />
+              </ns0:group>
+              <ns0:text variable="volume-title" />
+            </ns0:group>
+          </ns0:group>
+        </ns0:if>
+        <ns0:else-if is-numeric="volume" match="none">
+          <ns0:group delimiter=" ">
+            <ns0:label variable="volume" form="short" text-case="capitalize-first" />
+            <ns0:text variable="volume" />
+          </ns0:group>
+        </ns0:else-if>
+      </ns0:choose>
+      
+      <ns0:text macro="part-title" />
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="title-intext">
+    <ns0:choose>
+      <ns0:if type="bill report">
+        
+        
+        <ns0:choose>
+          <ns0:if variable="title">
+            <ns0:text variable="title" form="short" text-case="title" />
+          </ns0:if>
+          <ns0:else>
+            <ns0:group delimiter=" ">
+              <ns0:text variable="genre" />
+              <ns0:group delimiter=" ">
+                <ns0:choose>
+                  <ns0:if variable="chapter-number container-title" match="none">
+                    <ns0:label variable="number" form="short" text-case="capitalize-first" />
+                  </ns0:if>
+                </ns0:choose>
+                <ns0:text variable="number" />
+              </ns0:group>
+            </ns0:group>
+          </ns0:else>
+        </ns0:choose>
+      </ns0:if>
+      <ns0:else>
+        <ns0:choose>
+          <ns0:if variable="title" match="none">
+            <ns0:text macro="bracketed-intext" />
+          </ns0:if>
+          <ns0:else-if type="hearing">
+            
+            <ns0:text variable="title" form="short" font-style="italic" text-case="title" />
+          </ns0:else-if>
+          <ns0:else-if type="legal_case" match="any">
+            
+            <ns0:text variable="title" font-style="italic" />
+          </ns0:else-if>
+          <ns0:else-if type="legislation regulation treaty" match="any">
+            
+            <ns0:text variable="title" form="short" text-case="title" />
+          </ns0:else-if>
+          <ns0:else-if type="post webpage" match="any">
+            
+            <ns0:text variable="title" form="short" font-style="italic" text-case="title" />
+          </ns0:else-if>
+          <ns0:else-if variable="container-title" match="any">
+            
+            <ns0:text variable="title" form="short" quotes="true" text-case="title" />
+          </ns0:else-if>
+          <ns0:else>
+            <ns0:text variable="title" form="short" font-style="italic" text-case="title" />
+          </ns0:else>
+        </ns0:choose>
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="parenthetical">
+    
+    <ns0:group prefix="(" suffix=")">
+      <ns0:choose>
+        <ns0:if type="patent">
+          
+          <ns0:group delimiter=" ">
+            <ns0:text variable="authority" form="short" />
+            <ns0:choose>
+              <ns0:if variable="genre">
+                <ns0:text variable="genre" text-case="capitalize-first" />
+              </ns0:if>
+              <ns0:else>
+                <ns0:text term="patent" text-case="capitalize-first" />
+              </ns0:else>
+            </ns0:choose>
+            <ns0:group delimiter=" ">
+              <ns0:label variable="number" form="short" text-case="capitalize-first" />
+              <ns0:text variable="number" />
+            </ns0:group>
+          </ns0:group>
+        </ns0:if>
+        <ns0:else-if type="post webpage" match="any">
+          
+          <ns0:group delimiter="; ">
+            <ns0:text macro="secondary-contributors" />
+            <ns0:text macro="database-location" />
+            <ns0:text macro="number" />
+            <ns0:text macro="locators-booklike" />
+          </ns0:group>
+        </ns0:else-if>
+        <ns0:else-if type="report" match="any">
+          <ns0:choose>
+            <ns0:if variable="title" match="none">
+              
+              <ns0:group delimiter="; ">
+                <ns0:text macro="secondary-contributors" />
+                <ns0:text macro="database-location" />
+                <ns0:text macro="locators-booklike" />
+              </ns0:group>
+            </ns0:if>
+            
+            <ns0:else-if variable="container-title">
+              <ns0:text macro="secondary-contributors" />
+            </ns0:else-if>
+            <ns0:else>
+              <ns0:group delimiter="; ">
+                <ns0:text macro="secondary-contributors" />
+                <ns0:text macro="database-location" />
+                <ns0:text macro="number" />
+                <ns0:text macro="locators-booklike" />
+              </ns0:group>
+            </ns0:else>
+          </ns0:choose>
+        </ns0:else-if>
+        <ns0:else-if variable="container-title">
+          <ns0:group delimiter="; ">
+            <ns0:text macro="secondary-contributors" />
+            <ns0:choose>
+              <ns0:if type="broadcast graphic map motion_picture song" match="any">
+                
+                <ns0:text macro="number" />
+              </ns0:if>
+            </ns0:choose>
+          </ns0:group>
+        </ns0:else-if>
+        <ns0:else>
+          <ns0:group delimiter="; ">
+            <ns0:text macro="secondary-contributors" />
+            <ns0:text macro="database-location" />
+            <ns0:text macro="number" />
+            <ns0:text macro="locators-booklike" />
+          </ns0:group>
+        </ns0:else>
+      </ns0:choose>
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="parenthetical-container">
+    <ns0:choose>
+      <ns0:if variable="container-title" match="any">
+        <ns0:group prefix="(" suffix=")">
+          <ns0:group delimiter="; ">
+            <ns0:text macro="database-location" />
+            <ns0:choose>
+              <ns0:if type="broadcast graphic map motion_picture song" match="none">
+                
+                <ns0:text macro="number" />
+              </ns0:if>
+            </ns0:choose>
+            <ns0:text macro="locators-booklike" />
+          </ns0:group>
+        </ns0:group>
+      </ns0:if>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="bracketed">
+    
+    
+    <ns0:group prefix="[" suffix="]">
+      <ns0:choose>
+        <ns0:if variable="reviewed-author reviewed-genre reviewed-title" type="review review-book" match="any">
+          <ns0:text macro="reviewed-item" />
+        </ns0:if>
+        <ns0:else-if type="thesis">
+          
+          <ns0:group delimiter="; ">
+            <ns0:choose>
+              <ns0:if variable="number" match="none">
+                <ns0:group delimiter=", ">
+                  <ns0:text variable="genre" text-case="capitalize-first" />
+                  <ns0:choose>
+                    <ns0:if variable="archive DOI URL" match="any">
+                      
+                      <ns0:text variable="publisher" />
+                    </ns0:if>
+                  </ns0:choose>
+                </ns0:group>
+              </ns0:if>
+            </ns0:choose>
+            <ns0:text variable="medium" text-case="capitalize-first" />
+          </ns0:group>
+        </ns0:else-if>
+        <ns0:else-if variable="interviewer" type="interview" match="any">
+          
+          <ns0:choose>
+            <ns0:if variable="title">
+              <ns0:text macro="format" />
+            </ns0:if>
+            <ns0:else-if variable="genre">
+              <ns0:group delimiter="; ">
+                <ns0:group delimiter=" ">
+                  <ns0:text variable="genre" text-case="capitalize-first" />
+                  <ns0:group delimiter=" ">
+                    <ns0:text term="container-author" form="verb" />
+                    <ns0:names variable="interviewer">
+                      <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+                    </ns0:names>
+                  </ns0:group>
+                </ns0:group>
+              </ns0:group>
+            </ns0:else-if>
+            <ns0:else-if variable="interviewer">
+              <ns0:group delimiter="; ">
+                <ns0:names variable="interviewer">
+                  <ns0:label form="verb" suffix=" " text-case="capitalize-first" />
+                  <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+                </ns0:names>
+                <ns0:text variable="medium" text-case="capitalize-first" />
+              </ns0:group>
+            </ns0:else-if>
+            <ns0:else>
+              <ns0:text macro="format" />
+            </ns0:else>
+          </ns0:choose>
+        </ns0:else-if>
+        <ns0:else-if type="personal_communication">
+          
+          <ns0:choose>
+            <ns0:if variable="recipient">
+              <ns0:group delimiter="; ">
+                <ns0:group delimiter=" ">
+                  <ns0:choose>
+                    <ns0:if variable="number" match="none">
+                      <ns0:choose>
+                        <ns0:if variable="genre">
+                          <ns0:text variable="genre" text-case="capitalize-first" />
+                        </ns0:if>
+                        <ns0:else-if variable="medium">
+                          <ns0:text variable="medium" text-case="capitalize-first" />
+                        </ns0:else-if>
+                        <ns0:else>
+                          <ns0:text term="letter" text-case="capitalize-first" />
+                        </ns0:else>
+                      </ns0:choose>
+                    </ns0:if>
+                    <ns0:else>
+                      <ns0:choose>
+                        <ns0:if variable="medium">
+                          <ns0:text variable="medium" text-case="capitalize-first" />
+                        </ns0:if>
+                        <ns0:else>
+                          <ns0:text term="letter" text-case="capitalize-first" />
+                        </ns0:else>
+                      </ns0:choose>
+                    </ns0:else>
+                  </ns0:choose>
+                  <ns0:names variable="recipient" delimiter=", ">
+                    <ns0:label form="verb" suffix=" " />
+                    <ns0:name and="symbol" delimiter=", " />
+                  </ns0:names>
+                </ns0:group>
+                <ns0:choose>
+                  <ns0:if variable="genre" match="any">
+                    <ns0:choose>
+                      <ns0:if variable="number" match="none">
+                        <ns0:text variable="medium" text-case="capitalize-first" />
+                      </ns0:if>
+                    </ns0:choose>
+                  </ns0:if>
+                </ns0:choose>
+              </ns0:group>
+            </ns0:if>
+            <ns0:else>
+              <ns0:text macro="format" />
+            </ns0:else>
+          </ns0:choose>
+        </ns0:else-if>
+        <ns0:else-if variable="composer" type="song" match="all">
+          
+          <ns0:group delimiter="; ">
+            <ns0:choose>
+              <ns0:if variable="number" match="none">
+                <ns0:group delimiter=" ">
+                  <ns0:choose>
+                    <ns0:if variable="genre">
+                      <ns0:text variable="genre" text-case="capitalize-first" />
+                      <ns0:group delimiter=" ">
+                        <ns0:text term="performer" form="verb" />
+                        <ns0:names variable="author">
+                          <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+                          <ns0:substitute>
+                            <ns0:names variable="performer" />
+                          </ns0:substitute>
+                        </ns0:names>
+                      </ns0:group>
+                    </ns0:if>
+                    <ns0:else-if variable="medium">
+                      <ns0:text variable="medium" text-case="capitalize-first" />
+                      <ns0:group delimiter=" ">
+                        <ns0:text term="performer" form="verb" />
+                        <ns0:names variable="author">
+                          <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+                          <ns0:substitute>
+                            <ns0:names variable="performer" />
+                          </ns0:substitute>
+                        </ns0:names>
+                      </ns0:group>
+                    </ns0:else-if>
+                    <ns0:else>
+                      <ns0:text term="performer" form="verb" text-case="capitalize-first" />
+                      <ns0:names variable="author">
+                        <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+                        <ns0:substitute>
+                          <ns0:names variable="performer" />
+                        </ns0:substitute>
+                      </ns0:names>
+                    </ns0:else>
+                  </ns0:choose>
+                </ns0:group>
+              </ns0:if>
+              <ns0:else>
+                <ns0:group delimiter=" ">
+                  <ns0:choose>
+                    <ns0:if variable="medium">
+                      <ns0:text variable="medium" text-case="capitalize-first" />
+                      <ns0:group delimiter=" ">
+                        <ns0:text term="performer" form="verb" />
+                        <ns0:names variable="author">
+                          <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+                          <ns0:substitute>
+                            <ns0:names variable="performer" />
+                          </ns0:substitute>
+                        </ns0:names>
+                      </ns0:group>
+                    </ns0:if>
+                    <ns0:else>
+                      <ns0:text term="performer" form="verb" text-case="capitalize-first" />
+                      <ns0:names variable="author">
+                        <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+                        <ns0:substitute>
+                          <ns0:names variable="performer" />
+                        </ns0:substitute>
+                      </ns0:names>
+                    </ns0:else>
+                  </ns0:choose>
+                </ns0:group>
+              </ns0:else>
+            </ns0:choose>
+            <ns0:choose>
+              <ns0:if variable="genre" match="any">
+                <ns0:choose>
+                  <ns0:if variable="number" match="none">
+                    <ns0:text variable="medium" text-case="capitalize-first" />
+                  </ns0:if>
+                </ns0:choose>
+              </ns0:if>
+            </ns0:choose>
+          </ns0:group>
+        </ns0:else-if>
+        <ns0:else-if variable="container-title" match="none">
+          
+          <ns0:text macro="format" />
+        </ns0:else-if>
+        <ns0:else>
+          
+          <ns0:choose>
+            <ns0:if type="event paper-conference performance speech" match="any">
+              <ns0:choose>
+                <ns0:if variable="collection-editor compiler editor editorial-director issue page volume" match="any">
+                  <ns0:text macro="format" />
+                </ns0:if>
+              </ns0:choose>
+            </ns0:if>
+            <ns0:else-if type="document report software standard" match="none">
+              <ns0:text macro="format" />
+            </ns0:else-if>
+          </ns0:choose>
+        </ns0:else>
+      </ns0:choose>
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="bracketed-intext">
+    <ns0:group prefix="[" suffix="]">
+      <ns0:choose>
+        <ns0:if variable="reviewed-title" match="any">
+          <ns0:group delimiter=" ">
+            <ns0:text term="review-of" text-case="capitalize-first" />
+            <ns0:text macro="reviewed-title-intext" />
+          </ns0:group>
+        </ns0:if>
+        <ns0:else-if variable="interviewer" type="interview" match="any">
+          <ns0:names variable="interviewer">
+            <ns0:label form="verb" suffix=" " text-case="capitalize-first" />
+            <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+            <ns0:substitute>
+              <ns0:text macro="format-intext" />
+            </ns0:substitute>
+          </ns0:names>
+        </ns0:else-if>
+        <ns0:else-if type="personal_communication">
+          
+          <ns0:choose>
+            <ns0:if variable="recipient">
+              <ns0:group delimiter=" ">
+                <ns0:choose>
+                  <ns0:if variable="number" match="none">
+                    <ns0:text variable="genre" text-case="capitalize-first" />
+                  </ns0:if>
+                  <ns0:else>
+                    <ns0:text term="letter" text-case="capitalize-first" />
+                  </ns0:else>
+                </ns0:choose>
+                <ns0:names variable="recipient" delimiter=", ">
+                  <ns0:label form="verb" suffix=" " />
+                  <ns0:name and="symbol" delimiter=", " />
+                </ns0:names>
+              </ns0:group>
+            </ns0:if>
+            <ns0:else>
+              <ns0:text macro="format-intext" />
+            </ns0:else>
+          </ns0:choose>
+        </ns0:else-if>
+        <ns0:else>
+          <ns0:text macro="format-intext" />
+        </ns0:else>
+      </ns0:choose>
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="reviewed-item">
+    
+    <ns0:group delimiter="; ">
+      <ns0:group delimiter=", ">
+        <ns0:group delimiter=" ">
+          <ns0:choose>
+            <ns0:if variable="reviewed-genre">
+              <ns0:group delimiter=" ">
+                <ns0:text term="review-of" form="long" text-case="capitalize-first" />
+                <ns0:text variable="reviewed-genre" text-case="lowercase" />
+              </ns0:group>
+            </ns0:if>
+            
+            <ns0:else-if variable="number" match="none">
+              <ns0:choose>
+                <ns0:if variable="genre">
+                  <ns0:text variable="genre" text-case="capitalize-first" />
+                </ns0:if>
+                <ns0:else-if variable="medium">
+                  <ns0:text variable="medium" text-case="capitalize-first" />
+                </ns0:else-if>
+                <ns0:else-if type="review-book">
+                  <ns0:group delimiter=" ">
+                    <ns0:text term="review-of" form="long" text-case="capitalize-first" />
+                    <ns0:text term="book" form="long" text-case="lowercase" />
+                  </ns0:group>
+                </ns0:else-if>
+                <ns0:else>
+                  <ns0:text term="review-of" form="short" text-case="capitalize-first" />
+                </ns0:else>
+              </ns0:choose>
+            </ns0:else-if>
+            <ns0:else>
+              <ns0:choose>
+                <ns0:if variable="medium">
+                  <ns0:text variable="medium" text-case="capitalize-first" />
+                </ns0:if>
+                <ns0:else-if type="review-book">
+                  <ns0:group delimiter=" ">
+                    <ns0:text term="review-of" form="long" text-case="capitalize-first" />
+                    <ns0:text term="book" form="long" text-case="lowercase" />
+                  </ns0:group>
+                </ns0:else-if>
+                <ns0:else>
+                  <ns0:text term="review-of" form="short" text-case="capitalize-first" />
+                </ns0:else>
+              </ns0:choose>
+            </ns0:else>
+          </ns0:choose>
+          <ns0:text macro="reviewed-title" />
+        </ns0:group>
+        <ns0:names variable="reviewed-author">
+          <ns0:label form="verb-short" suffix=" " />
+          <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+        </ns0:names>
+      </ns0:group>
+      <ns0:choose>
+        <ns0:if variable="genre" match="any">
+          <ns0:choose>
+            <ns0:if variable="number" match="none">
+              <ns0:text variable="medium" text-case="capitalize-first" />
+            </ns0:if>
+          </ns0:choose>
+        </ns0:if>
+      </ns0:choose>
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="bracketed-container">
+    <ns0:group prefix="[" suffix="]">
+      <ns0:choose>
+        <ns0:if type="event paper-conference performance speech" match="any">
+          
+          <ns0:choose>
+            <ns0:if variable="collection-editor compiler editor editorial-director issue page volume" match="none">
+              <ns0:text macro="format" />
+            </ns0:if>
+          </ns0:choose>
+        </ns0:if>
+        <ns0:else-if type="software" match="all">
+          
+          <ns0:text macro="format" />
+        </ns0:else-if>
+        <ns0:else-if type="document report standard">
+          
+          <ns0:text macro="format" />
+        </ns0:else-if>
+      </ns0:choose>
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="secondary-contributors">
+    <ns0:choose>
+      <ns0:if type="article-journal article-magazine article-newspaper periodical post-weblog review review-book" match="any">
+        <ns0:text macro="secondary-contributors-periodical" />
+      </ns0:if>
+      <ns0:else-if type="paper-conference">
+        <ns0:choose>
+          <ns0:if variable="collection-editor compiler editor editorial-director" match="any">
+            <ns0:text macro="secondary-contributors-booklike" />
+          </ns0:if>
+          <ns0:else>
+            <ns0:text macro="secondary-contributors-periodical" />
+          </ns0:else>
+        </ns0:choose>
+      </ns0:else-if>
+      <ns0:else>
+        <ns0:text macro="secondary-contributors-booklike" />
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="secondary-contributors-periodical">
+    <ns0:group delimiter="; ">
+      <ns0:choose>
+        <ns0:if variable="title">
+          <ns0:names variable="interviewer" delimiter="; ">
+            <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+            <ns0:label form="short" prefix=", " text-case="title" />
+          </ns0:names>
+        </ns0:if>
+      </ns0:choose>
+      <ns0:names variable="translator narrator" delimiter="; ">
+        <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+        <ns0:label form="short" prefix=", " text-case="title" />
+      </ns0:names>
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="secondary-contributors-booklike">
+    <ns0:group delimiter="; ">
+      <ns0:choose>
+        <ns0:if variable="title">
+          <ns0:names variable="interviewer">
+            <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+            <ns0:label form="short" prefix=", " text-case="title" />
+          </ns0:names>
+        </ns0:if>
+      </ns0:choose>
+      <ns0:choose>
+        <ns0:if type="post webpage" match="none">
+          
+          <ns0:group delimiter="; ">
+            <ns0:names variable="illustrator narrator" delimiter="; ">
+              <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+              <ns0:label form="short" prefix=", " text-case="title" />
+            </ns0:names>
+            <ns0:choose>
+              <ns0:if variable="container-title" match="none">
+                <ns0:group delimiter="; ">
+                  <ns0:names variable="container-author">
+                    <ns0:label form="verb-short" suffix=" " text-case="title" />
+                    <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+                  </ns0:names>
+                  <ns0:names variable="editor translator" delimiter="; ">
+                    <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+                    <ns0:label form="short" prefix=", " text-case="title" />
+                  </ns0:names>
+                  <ns0:names variable="compiler chair organizer curator series-creator executive-producer" delimiter="; ">
+                    <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+                    <ns0:label form="long" prefix=", " text-case="title" />
+                  </ns0:names>
+                </ns0:group>
+              </ns0:if>
+              <ns0:else>
+                <ns0:choose>
+                  
+                  <ns0:if variable="editor-translator" match="none">
+                    <ns0:names variable="translator" delimiter="; ">
+                      <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+                      <ns0:label form="short" prefix=", " text-case="title" />
+                    </ns0:names>
+                  </ns0:if>
+                </ns0:choose>
+              </ns0:else>
+            </ns0:choose>
+          </ns0:group>
+        </ns0:if>
+        <ns0:else>
+          <ns0:group delimiter="; ">
+            <ns0:names variable="container-author">
+              <ns0:label form="verb-short" suffix=" " text-case="title" />
+              <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+            </ns0:names>
+            <ns0:names variable="editor translator" delimiter="; ">
+              <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+              <ns0:label form="short" prefix=", " text-case="title" />
+            </ns0:names>
+            <ns0:names variable="illustrator narrator" delimiter="; ">
+              <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+              <ns0:label form="short" prefix=", " text-case="title" />
+            </ns0:names>
+            <ns0:names variable="compiler chair organizer curator series-creator executive-producer" delimiter="; ">
+              <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+              <ns0:label form="long" prefix=", " text-case="title" />
+            </ns0:names>
+          </ns0:group>
+        </ns0:else>
+      </ns0:choose>
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="database-location">
+    <ns0:choose>
+      <ns0:if variable="archive-place" match="none">
+        
+        <ns0:text variable="archive_location" />
+      </ns0:if>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="number">
+    <ns0:choose>
+      <ns0:if variable="number">
+        <ns0:group delimiter=", ">
+          <ns0:group delimiter=" ">
+            <ns0:text variable="genre" text-case="title" />
+            <ns0:group delimiter=" ">
+              <ns0:label variable="number" form="short" text-case="capitalize-first" />
+              <ns0:text variable="number" />
+            </ns0:group>
+          </ns0:group>
+          <ns0:choose>
+            <ns0:if type="thesis">
+              <ns0:choose>
+                
+                <ns0:if variable="archive DOI URL" match="any">
+                  <ns0:text variable="publisher" />
+                </ns0:if>
+              </ns0:choose>
+            </ns0:if>
+          </ns0:choose>
+        </ns0:group>
+      </ns0:if>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="locators-booklike">
+    <ns0:choose>
+      <ns0:if type="article-journal article-magazine article-newspaper broadcast event interview patent performance periodical post post-weblog review review-book speech webpage" match="any" />
+      <ns0:else-if type="paper-conference">
+        <ns0:choose>
+          <ns0:if variable="collection-editor compiler editor editorial-director" match="any">
+            <ns0:group delimiter=", ">
+              <ns0:text macro="version" />
+              <ns0:text macro="edition" />
+              <ns0:text macro="volume-booklike" />
+            </ns0:group>
+          </ns0:if>
+        </ns0:choose>
+      </ns0:else-if>
+      <ns0:else>
+        <ns0:group delimiter=", ">
+          <ns0:text macro="version" />
+          <ns0:text macro="edition" />
+          <ns0:text macro="volume-booklike" />
+        </ns0:group>
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="version">
+    <ns0:group delimiter=" ">
+      <ns0:label variable="version" text-case="capitalize-first" />
+      <ns0:text variable="version" />
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="edition">
+    <ns0:choose>
+      <ns0:if is-numeric="edition">
+        <ns0:group delimiter=" ">
+          <ns0:number variable="edition" form="ordinal" />
+          <ns0:label variable="edition" form="short" />
+        </ns0:group>
+      </ns0:if>
+      <ns0:else>
+        <ns0:text variable="edition" />
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="volume-booklike">
+    <ns0:group delimiter=", ">
+      
+      <ns0:choose>
+        <ns0:if type="document report standard">
+          <ns0:group delimiter=" ">
+            <ns0:text variable="collection-title" text-case="title" />
+            <ns0:text variable="collection-number" />
+          </ns0:group>
+        </ns0:if>
+      </ns0:choose>
+      <ns0:group delimiter=" ">
+        <ns0:label variable="supplement-number" text-case="capitalize-first" />
+        <ns0:text variable="supplement-number" />
+      </ns0:group>
+      <ns0:choose>
+        <ns0:if variable="volume" match="any">
+          <ns0:choose>
+            
+            <ns0:if variable="volume-title" />
+            <ns0:else-if is-numeric="volume" match="none" />
+            <ns0:else>
+              <ns0:group delimiter=" ">
+                <ns0:label variable="volume" form="short" text-case="capitalize-first" />
+                <ns0:number variable="volume" form="numeric" />
+              </ns0:group>
+            </ns0:else>
+          </ns0:choose>
+        </ns0:if>
+        <ns0:else>
+          <ns0:group>
+            <ns0:label variable="number-of-volumes" form="short" text-case="capitalize-first" suffix=" " />
+            <ns0:text term="page-range-delimiter" prefix="1" />
+            <ns0:number variable="number-of-volumes" form="numeric" />
+          </ns0:group>
+        </ns0:else>
+      </ns0:choose>
+      <ns0:group delimiter=" ">
+        <ns0:label variable="issue" text-case="capitalize-first" />
+        <ns0:text variable="issue" />
+      </ns0:group>
+      <ns0:group delimiter=" ">
+        <ns0:label variable="page" form="short" suffix=" " />
+        <ns0:text variable="page" />
+      </ns0:group>
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="reviewed-title">
+    <ns0:choose>
+      <ns0:if variable="reviewed-title">
+        
+        
+        <ns0:text variable="reviewed-title" font-style="italic" />
+      </ns0:if>
+      <ns0:else>
+        
+        <ns0:text variable="title" font-style="italic" />
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="reviewed-title-intext">
+    <ns0:choose>
+      <ns0:if variable="reviewed-title">
+        
+        
+        <ns0:text variable="reviewed-title" form="short" font-style="italic" text-case="title" />
+      </ns0:if>
+      <ns0:else>
+        
+        <ns0:text variable="title" form="short" font-style="italic" text-case="title" />
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="format">
+    <ns0:choose>
+      <ns0:if variable="genre medium" match="any">
+        <ns0:group delimiter="; ">
+          <ns0:choose>
+            <ns0:if variable="number" match="none">
+              <ns0:text variable="genre" text-case="capitalize-first" />
+            </ns0:if>
+          </ns0:choose>
+          <ns0:text variable="medium" text-case="capitalize-first" />
+        </ns0:group>
+      </ns0:if>
+      <ns0:else>
+        <ns0:text macro="generic-type-label" />
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="format-intext">
+    <ns0:choose>
+      <ns0:if variable="genre" match="any">
+        <ns0:text variable="genre" text-case="capitalize-first" />
+      </ns0:if>
+      <ns0:else-if variable="medium">
+        <ns0:text variable="medium" text-case="capitalize-first" />
+      </ns0:else-if>
+      <ns0:else>
+        <ns0:text macro="generic-type-label" />
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="generic-type-label">
+    
+    <ns0:choose>
+      <ns0:if type="dataset">
+        <ns0:text term="dataset" text-case="capitalize-first" />
+      </ns0:if>
+      <ns0:else-if type="software">
+        <ns0:text term="software" text-case="capitalize-first" />
+      </ns0:else-if>
+      <ns0:else-if type="interview personal_communication" match="any">
+        <ns0:choose>
+          <ns0:if variable="archive container-title DOI publisher URL" match="none">
+            <ns0:text term="personal-communication" text-case="capitalize-first" />
+          </ns0:if>
+          <ns0:else-if type="interview">
+            <ns0:text term="interview" text-case="capitalize-first" />
+          </ns0:else-if>
+        </ns0:choose>
+      </ns0:else-if>
+      <ns0:else-if type="map">
+        <ns0:text term="map" text-case="capitalize-first" />
+      </ns0:else-if>
+      <ns0:else-if type="collection">
+        <ns0:text term="collection" text-case="capitalize-first" />
+      </ns0:else-if>
+      <ns0:else-if type="song">
+        <ns0:text term="song" text-case="capitalize-first" />
+      </ns0:else-if>
+      <ns0:else-if type="motion_picture">
+        <ns0:text term="motion_picture" text-case="capitalize-first" />
+      </ns0:else-if>
+      <ns0:else-if type="post">
+        <ns0:text term="post" text-case="capitalize-first" />
+      </ns0:else-if>
+      <ns0:else-if type="review">
+        <ns0:text term="review" text-case="capitalize-first" />
+      </ns0:else-if>
+      <ns0:else-if type="review-book">
+        <ns0:text term="review-book" text-case="capitalize-first" />
+      </ns0:else-if>
+      <ns0:else-if type="broadcast">
+        <ns0:text term="broadcast" text-case="capitalize-first" />
+      </ns0:else-if>
+      <ns0:else-if type="figure">
+        <ns0:text term="figure" text-case="capitalize-first" />
+      </ns0:else-if>
+      <ns0:else-if type="graphic">
+        <ns0:text term="graphic" text-case="capitalize-first" />
+      </ns0:else-if>
+    </ns0:choose>
+  </ns0:macro>
+  
+  <ns0:macro name="container">
+    <ns0:choose>
+      <ns0:if type="article-journal article-magazine article-newspaper periodical post-weblog review review-book" match="any">
+        
+        <ns0:text macro="container-periodical" />
+      </ns0:if>
+      <ns0:else-if type="paper-conference">
+        
+        <ns0:choose>
+          <ns0:if variable="editor editorial-director collection-editor container-author" match="any">
+            <ns0:text macro="container-booklike" />
+          </ns0:if>
+          <ns0:else>
+            <ns0:text macro="container-periodical" />
+          </ns0:else>
+        </ns0:choose>
+      </ns0:else-if>
+      <ns0:else-if type="post webpage" match="none">
+        
+        <ns0:text macro="container-booklike" />
+      </ns0:else-if>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="container-periodical">
+    <ns0:group delimiter=". ">
+      <ns0:group delimiter=", ">
+        <ns0:text variable="container-title" font-style="italic" text-case="title" />
+        <ns0:choose>
+          <ns0:if variable="volume">
+            <ns0:group>
+              <ns0:text variable="volume" font-style="italic" />
+              <ns0:text variable="issue" prefix="(" suffix=")" />
+            </ns0:group>
+          </ns0:if>
+          <ns0:else>
+            <ns0:text variable="issue" font-style="italic" />
+          </ns0:else>
+        </ns0:choose>
+        <ns0:choose>
+          <ns0:if variable="number">
+            
+            <ns0:group delimiter=" ">
+              <ns0:text term="article-locator" text-case="capitalize-first" />
+              <ns0:text variable="number" />
+            </ns0:group>
+          </ns0:if>
+          <ns0:else>
+            <ns0:text variable="page" />
+          </ns0:else>
+        </ns0:choose>
+      </ns0:group>
+      <ns0:choose>
+        <ns0:if variable="issued">
+          <ns0:choose>
+            <ns0:if variable="issue number page volume" match="none">
+              
+              <ns0:text variable="status" text-case="capitalize-first" />
+            </ns0:if>
+          </ns0:choose>
+        </ns0:if>
+      </ns0:choose>
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="container-booklike">
+    <ns0:choose>
+      <ns0:if variable="container-title" match="any">
+        <ns0:group delimiter=" ">
+          <ns0:choose>
+            <ns0:if type="song">
+              <ns0:text term="on" text-case="capitalize-first" />
+            </ns0:if>
+            <ns0:else>
+              <ns0:text term="in" text-case="capitalize-first" />
+            </ns0:else>
+          </ns0:choose>
+          <ns0:group delimiter=", ">
+            <ns0:names variable="executive-producer">
+              <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+              <ns0:label form="long" text-case="title" prefix=" (" suffix=")" />
+              <ns0:substitute>
+                <ns0:names variable="series-creator" />
+                <ns0:names variable="editor-translator">
+                  <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+                  <ns0:label form="short" text-case="title" prefix=" (" suffix=")" />
+                </ns0:names>
+                
+                <ns0:names variable="editor">
+                  <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+                  <ns0:label form="short" text-case="title" prefix=" (" suffix=")" />
+                </ns0:names>
+                <ns0:names variable="editorial-director">
+                  <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+                  <ns0:label form="short" text-case="title" prefix=" (" suffix=")" />
+                </ns0:names>
+                <ns0:names variable="compiler" />
+                <ns0:choose>
+                  <ns0:if type="event performance speech" match="any">
+                    <ns0:names variable="chair" />
+                    <ns0:names variable="organizer" />
+                  </ns0:if>
+                </ns0:choose>
+                <ns0:names variable="curator" />
+                <ns0:names variable="collection-editor">
+                  <ns0:name and="symbol" initialize-with=". " delimiter=", " />
+                  <ns0:label form="short" text-case="title" prefix=" (" suffix=")" />
+                </ns0:names>
+                <ns0:names variable="container-author" />
+              </ns0:substitute>
+            </ns0:names>
+            <ns0:group delimiter=": " font-style="italic">
+              <ns0:text variable="container-title" />
+              <ns0:text macro="volume-title" />
+            </ns0:group>
+          </ns0:group>
+          <ns0:text macro="parenthetical-container" />
+          <ns0:text macro="bracketed-container" />
+        </ns0:group>
+      </ns0:if>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="publisher">
+    <ns0:group delimiter="; ">
+      <ns0:choose>
+        <ns0:if type="thesis">
+          <ns0:choose>
+            <ns0:if variable="archive DOI URL" match="none">
+              <ns0:text variable="publisher" />
+            </ns0:if>
+          </ns0:choose>
+        </ns0:if>
+        <ns0:else-if type="post webpage" match="any">
+          
+          <ns0:group delimiter="; ">
+            <ns0:text variable="container-title" text-case="title" />
+            <ns0:text variable="publisher" />
+          </ns0:group>
+        </ns0:else-if>
+        <ns0:else-if type="paper-conference">
+          
+          <ns0:choose>
+            <ns0:if variable="collection-editor compiler editor editorial-director" match="any">
+              <ns0:text variable="publisher" />
+            </ns0:if>
+          </ns0:choose>
+        </ns0:else-if>
+        <ns0:else-if type="article-journal article-magazine article-newspaper periodical post-weblog review review-book" match="none">
+          <ns0:text variable="publisher" />
+        </ns0:else-if>
+      </ns0:choose>
+      <ns0:group delimiter=", ">
+        <ns0:choose>
+          <ns0:if variable="archive-place">
+            
+            
+            
+            <ns0:choose>
+              <ns0:if variable="archive_collection">
+                <ns0:group delimiter=" ">
+                  <ns0:text variable="archive_collection" />
+                  <ns0:text variable="archive_location" prefix="(" suffix=")" />
+                </ns0:group>
+                <ns0:text variable="archive" />
+                <ns0:text variable="archive-place" />
+              </ns0:if>
+              <ns0:else>
+                <ns0:group delimiter=" ">
+                  <ns0:text variable="archive" />
+                  <ns0:text variable="archive_location" prefix="(" suffix=")" />
+                </ns0:group>
+                <ns0:text variable="archive-place" />
+              </ns0:else>
+            </ns0:choose>
+          </ns0:if>
+          <ns0:else>
+            <ns0:text variable="archive" />
+          </ns0:else>
+        </ns0:choose>
+      </ns0:group>
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="access">
+    <ns0:choose>
+      <ns0:if variable="DOI" match="any">
+        <ns0:text variable="DOI" prefix="https://doi.org/" />
+      </ns0:if>
+      <ns0:else-if variable="URL">
+        <ns0:group delimiter=" ">
+          <ns0:choose>
+            <ns0:if variable="issued status" match="none">
+              <ns0:group delimiter=" ">
+                <ns0:text term="retrieved" text-case="capitalize-first" />
+                <ns0:date variable="accessed" form="text" suffix="," />
+                <ns0:text term="from" />
+              </ns0:group>
+            </ns0:if>
+          </ns0:choose>
+          <ns0:text variable="URL" />
+        </ns0:group>
+      </ns0:else-if>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="event">
+    <ns0:choose>
+      <ns0:if variable="event event-title" match="any">
+        
+        <ns0:choose>
+          <ns0:if type="paper-conference">
+            <ns0:choose>
+              <ns0:if variable="collection-editor compiler editor editorial-director issue page volume" match="none">
+                
+                <ns0:group delimiter=", ">
+                  <ns0:text macro="event-title" />
+                  <ns0:text variable="event-place" />
+                </ns0:group>
+              </ns0:if>
+            </ns0:choose>
+          </ns0:if>
+          <ns0:else>
+            
+            <ns0:group delimiter=", ">
+              <ns0:text macro="event-title" />
+              <ns0:text variable="event-place" />
+            </ns0:group>
+          </ns0:else>
+        </ns0:choose>
+      </ns0:if>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="event-title">
+    <ns0:choose>
+      
+      <ns0:if variable="event-title">
+        <ns0:text variable="event-title" />
+      </ns0:if>
+      <ns0:else>
+        <ns0:text variable="event" />
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  
+  <ns0:macro name="publication-history">
+    <ns0:choose>
+      <ns0:if type="patent">
+        <ns0:text variable="references" prefix="(" suffix=")" />
+      </ns0:if>
+      <ns0:else>
+        <ns0:group delimiter="; " prefix="(" suffix=")">
+          
+          <ns0:choose>
+            <ns0:if variable="issued">
+              <ns0:choose>
+                <ns0:if variable="issue number page volume" match="any">
+                  <ns0:text variable="status" text-case="capitalize-first" />
+                </ns0:if>
+              </ns0:choose>
+            </ns0:if>
+          </ns0:choose>
+          <ns0:choose>
+            <ns0:if variable="references">
+              
+              <ns0:text variable="references" />
+            </ns0:if>
+            <ns0:else>
+              <ns0:group delimiter=" ">
+                <ns0:text term="original-work-published" text-case="capitalize-first" />
+                <ns0:choose>
+                  <ns0:if is-uncertain-date="original-date">
+                    <ns0:text term="circa" form="short" />
+                  </ns0:if>
+                </ns0:choose>
+                <ns0:date variable="original-date">
+                  <ns0:date-part name="year" />
+                </ns0:date>
+              </ns0:group>
+            </ns0:else>
+          </ns0:choose>
+        </ns0:group>
+      </ns0:else>
+    </ns0:choose>
+  </ns0:macro>
+  
+  <ns0:macro name="legal-cites">
+    
+    
+    
+    
+    
+    
+    <ns0:group delimiter=" ">
+      <ns0:choose>
+        <ns0:if type="treaty">
+          <ns0:group delimiter=", " suffix=".">
+            
+            
+            <ns0:names variable="author">
+              <ns0:name initialize-with="." form="short" delimiter="-" />
+            </ns0:names>
+            <ns0:text macro="date-legal" />
+            
+            <ns0:text macro="container-legal" />
+          </ns0:group>
+        </ns0:if>
+        <ns0:else>
+          <ns0:group delimiter=" " suffix=".">
+            <ns0:group delimiter=", ">
+              <ns0:text macro="title-legal" />
+              <ns0:text macro="container-legal" />
+            </ns0:group>
+            <ns0:text macro="date-legal" />
+            <ns0:text macro="parenthetical-legal" />
+          </ns0:group>
+        </ns0:else>
+      </ns0:choose>
+      <ns0:text variable="references" />
+      <ns0:text macro="access" />
+    </ns0:group>
+  </ns0:macro>
+  <ns0:macro name="title-legal">
+    <ns0:choose>
+      <ns0:if type="bill legal_case legislation regulation treaty" match="any">
+        <ns0:text variable="title" text-case="title" />
+      </ns0:if>
+      <ns0:else-if type="hearing">
+        
+        <ns0:group delimiter=": " font-style="italic">
+          <ns0:text variable="title" text-case="capitalize-first" />
+          <ns0:group delimiter=" ">
+            <ns0:text term="hearing" form="long" text-case="capitalize-first" />
+            <ns0:group delimiter=" ">
+              <ns0:group delimiter=" ">
+                
+                <ns0:text term="on" />
+                <ns0:text variable="number" />
+              </ns0:group>
+              <ns0:group delimiter=" ">
+                
+                <ns0:text term="at" form="long" />
+                <ns0:text variable="section" />
+              </ns0:group>
+            </ns0:group>
+          </ns0:group>
+        </ns0:group>
+      </ns0:else-if>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="date-legal">
+    <ns0:choose>
+      <ns0:if type="treaty">
+        <ns0:date variable="issued" form="text" />
+      </ns0:if>
+      <ns0:else-if type="legal_case">
+        <ns0:group prefix="(" suffix=")" delimiter=" ">
+          <ns0:text variable="authority" />
+          <ns0:choose>
+            <ns0:if variable="container-title" match="any">
+              
+              <ns0:date variable="issued" form="numeric" date-parts="year" />
+            </ns0:if>
+            <ns0:else>
+              
+              <ns0:date variable="issued" form="text" />
+            </ns0:else>
+          </ns0:choose>
+        </ns0:group>
+      </ns0:else-if>
+      <ns0:else-if type="bill hearing legislation regulation" match="any">
+        <ns0:group prefix="(" suffix=")" delimiter=" ">
+          <ns0:group delimiter=" ">
+            <ns0:date variable="original-date">
+              <ns0:date-part name="year" />
+            </ns0:date>
+            <ns0:text term="and" form="symbol" />
+          </ns0:group>
+          <ns0:choose>
+            <ns0:if variable="issued">
+              
+              <ns0:date variable="issued">
+                <ns0:date-part name="year" />
+              </ns0:date>
+            </ns0:if>
+            <ns0:else>
+              
+              <ns0:date variable="submitted" form="text" />
+            </ns0:else>
+          </ns0:choose>
+        </ns0:group>
+      </ns0:else-if>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="container-legal">
+    
+    <ns0:choose>
+      <ns0:if type="treaty">
+        <ns0:group delimiter=" ">
+          <ns0:number variable="volume" />
+          <ns0:text variable="container-title" />
+          <ns0:choose>
+            <ns0:if variable="page page-first" match="any">
+              <ns0:text variable="page-first" />
+            </ns0:if>
+            <ns0:else>
+              <ns0:group delimiter=" ">
+                <ns0:label variable="number" form="short" text-case="capitalize-first" />
+                <ns0:text variable="number" />
+              </ns0:group>
+            </ns0:else>
+          </ns0:choose>
+        </ns0:group>
+      </ns0:if>
+      <ns0:else-if type="legal_case">
+        <ns0:group delimiter=" ">
+          <ns0:choose>
+            <ns0:if variable="container-title">
+              <ns0:group delimiter=" ">
+                <ns0:text variable="volume" />
+                <ns0:text variable="container-title" />
+                <ns0:group delimiter=" ">
+                  <ns0:label variable="section" form="symbol" />
+                  <ns0:text variable="section" />
+                </ns0:group>
+                <ns0:choose>
+                  <ns0:if variable="page page-first" match="any">
+                    <ns0:text variable="page-first" />
+                  </ns0:if>
+                  <ns0:else>
+                    <ns0:text value="___" />
+                  </ns0:else>
+                </ns0:choose>
+              </ns0:group>
+            </ns0:if>
+            <ns0:else>
+              <ns0:group delimiter=" ">
+                <ns0:label variable="number" form="short" text-case="capitalize-first" />
+                <ns0:text variable="number" />
+              </ns0:group>
+            </ns0:else>
+          </ns0:choose>
+        </ns0:group>
+      </ns0:else-if>
+      <ns0:else-if type="bill">
+        <ns0:group delimiter=", ">
+          <ns0:group delimiter=" ">
+            <ns0:text variable="genre" />
+            <ns0:group delimiter=" ">
+              <ns0:choose>
+                
+                <ns0:if variable="chapter-number container-title" match="none">
+                  
+                  <ns0:label variable="number" form="short" text-case="capitalize-first" />
+                </ns0:if>
+              </ns0:choose>
+              <ns0:text variable="number" />
+            </ns0:group>
+          </ns0:group>
+          <ns0:group delimiter=" ">
+            <ns0:text variable="authority" />
+            
+            <ns0:text variable="chapter-number" />
+          </ns0:group>
+          <ns0:group delimiter=" ">
+            <ns0:text variable="volume" />
+            <ns0:text variable="container-title" />
+            <ns0:text variable="page-first" />
+          </ns0:group>
+        </ns0:group>
+      </ns0:else-if>
+      <ns0:else-if type="hearing">
+        <ns0:group delimiter=" ">
+          <ns0:text variable="authority" />
+          
+          <ns0:text variable="chapter-number" />
+        </ns0:group>
+      </ns0:else-if>
+      <ns0:else-if type="legislation">
+        <ns0:choose>
+          <ns0:if variable="number">
+            
+            <ns0:group delimiter=", ">
+              <ns0:text variable="number" prefix="Pub. L. No. " />
+              <ns0:group delimiter=" ">
+                <ns0:text variable="volume" />
+                <ns0:text variable="container-title" />
+                <ns0:text variable="page-first" />
+              </ns0:group>
+            </ns0:group>
+          </ns0:if>
+          <ns0:else>
+            <ns0:group delimiter=" ">
+              <ns0:text variable="volume" />
+              <ns0:text variable="container-title" />
+              <ns0:choose>
+                <ns0:if variable="section">
+                  <ns0:group delimiter=" ">
+                    <ns0:label variable="section" form="symbol" />
+                    <ns0:text variable="section" />
+                  </ns0:group>
+                </ns0:if>
+                <ns0:else>
+                  <ns0:text variable="page-first" />
+                </ns0:else>
+              </ns0:choose>
+            </ns0:group>
+          </ns0:else>
+        </ns0:choose>
+      </ns0:else-if>
+      <ns0:else-if type="regulation">
+        <ns0:group delimiter=", ">
+          <ns0:group delimiter=" ">
+            <ns0:text variable="genre" />
+            <ns0:group delimiter=" ">
+              <ns0:label variable="number" form="short" text-case="capitalize-first" />
+              <ns0:text variable="number" />
+            </ns0:group>
+          </ns0:group>
+          <ns0:group delimiter=" ">
+            <ns0:text variable="volume" />
+            <ns0:text variable="container-title" />
+            <ns0:choose>
+              <ns0:if variable="section">
+                <ns0:group delimiter=" ">
+                  <ns0:label variable="section" form="symbol" />
+                  <ns0:text variable="section" />
+                </ns0:group>
+              </ns0:if>
+              <ns0:else>
+                <ns0:text variable="page-first" />
+              </ns0:else>
+            </ns0:choose>
+          </ns0:group>
+        </ns0:group>
+      </ns0:else-if>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="parenthetical-legal">
+    <ns0:choose>
+      <ns0:if type="hearing">
+        <ns0:group prefix="(" suffix=")" delimiter=" ">
+          
+          <ns0:text term="hearing" form="verb" />
+          <ns0:names variable="author">
+            <ns0:name and="symbol" delimiter=", " />
+          </ns0:names>
+        </ns0:group>
+      </ns0:if>
+      <ns0:else-if type="bill legislation regulation" match="any">
+        
+        <ns0:text variable="status" prefix="(" suffix=")" />
+      </ns0:else-if>
+    </ns0:choose>
+  </ns0:macro>
+  <ns0:macro name="citation-locator">
+    
+    <ns0:group delimiter=" ">
+      <ns0:choose>
+        <ns0:if locator="page paragraph" match="any">
+          <ns0:label variable="locator" form="short" />
+        </ns0:if>
+        <ns0:else>
+          <ns0:label variable="locator" text-case="capitalize-first" />
+        </ns0:else>
+      </ns0:choose>
+      <ns0:text variable="locator" />
+    </ns0:group>
+  </ns0:macro>
+  <ns0:citation et-al-min="3" et-al-use-first="1" disambiguate-add-year-suffix="true" disambiguate-add-names="true" disambiguate-add-givenname="true" collapse="year" givenname-disambiguation-rule="primary-name-with-initials">
+    <ns0:sort>
+      <ns0:key macro="author-sort" names-min="3" names-use-first="1" />
+      <ns0:key macro="date-sort-group" sort="ascending" />
+      <ns0:key macro="date-sort" sort="ascending" />
+      <ns0:key variable="status" />
+    </ns0:sort>
+    <ns0:layout prefix="(" suffix=")" delimiter="; ">
+      <ns0:group delimiter=", ">
+        <ns0:text macro="author-intext" />
+        <ns0:text macro="date-intext" />
+        <ns0:text macro="citation-locator" />
+      </ns0:group>
+    </ns0:layout>
+  </ns0:citation>
+  <ns0:bibliography hanging-indent="true" et-al-min="21" et-al-use-first="19" et-al-use-last="true" entry-spacing="0" line-spacing="2">
+    <ns0:sort>
+      <ns0:key macro="author-sort" />
+      <ns0:key macro="date-sort-group" sort="ascending" />
+      <ns0:key macro="date-sort" sort="ascending" />
+      <ns0:key variable="status" />
+      <ns0:key macro="title" />
+    </ns0:sort>
+    <ns0:layout>
+      <ns0:choose>
+        <ns0:if type="bill hearing legal_case legislation regulation treaty" match="any">
+          
+          <ns0:text macro="legal-cites" />
+        </ns0:if>
+        <ns0:else>
+          <ns0:group delimiter=" ">
+            <ns0:group delimiter=". " suffix=".">
+              <ns0:text macro="author-bib" />
+              <ns0:text macro="date-bib" />
+              <ns0:text macro="title-and-descriptions" />
+              <ns0:text macro="container" />
+              <ns0:text macro="event" />
+              <ns0:text macro="publisher" />
+            </ns0:group>
+            <ns0:text macro="access" />
+            <ns0:text macro="publication-history" />
+          </ns0:group>
+        </ns0:else>
+      </ns0:choose>
+    </ns0:layout>
+  </ns0:bibliography>
+</ns0:style>

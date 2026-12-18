@@ -1,0 +1,4 @@
+DIERS RefHub v0.14.9 – PubMed-NBIB-Dateiimport
+Unter Bibliothek > Weitere Importoptionen > RIS / EndNote / PubMed-NBIB.
+Unterstützt PMID, PMCID, Journal, Autoren, Jahr, DOI, Abstract, Keywords und rohe Quelldaten.
+Bitte vor Versionswechsel SQLite-Sicherung anlegen.

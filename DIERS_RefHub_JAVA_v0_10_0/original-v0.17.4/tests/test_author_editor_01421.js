@@ -1,0 +1,25 @@
+const assert=require('assert'),fs=require('fs'),vm=require('vm'),path=require('path');
+const html=fs.readFileSync(path.join(__dirname,'..','DIERS_RefHub_v0_16_6.html'),'utf8');
+const script=html.split('<script>')[1].split('</script>')[0];new vm.Script(script);
+const extract=(name,next)=>{const start=script.indexOf('function '+name+'(');const end=script.indexOf('function '+next+'(',start+1);assert(start>=0&&end>start,name);return script.slice(start,end)};
+const names=['rhAuthorsToRows','rhAuthorRow','rhMoveAuthor','rhNormalizeAuthorsField','rhApplyAuthors','rhCancelAuthors','rhAuthorEditorHtml'];
+const functions=script.slice(script.indexOf('function rhAuthorsToRows('),script.indexOf('function render(){',script.indexOf('function rhAuthorsToRows(')));
+const context={esc:x=>String(x).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;'),document:{},notify:()=>{},rhRefreshPreview:()=>{}};vm.createContext(context);vm.runInContext(functions,context);
+const rows=s=>JSON.parse(JSON.stringify(context.rhAuthorsToRows(s)));
+assert.deepStrictEqual(rows('Müller, Thomas; Schmidt, Anna'),[['Müller','Thomas'],['Schmidt','Anna']]);
+assert.deepStrictEqual(rows('Thomas Müller'),[['Müller','Thomas']]);
+assert.deepStrictEqual(rows('van der Waals'),[['van der Waals','']]);
+assert.deepStrictEqual(rows('Müller, T.; Schmidt, A.'),[['Müller','T.'],['Schmidt','A.']]);
+assert(context.rhAuthorEditorHtml().includes('rhApplyAuthors()'));
+assert(context.rhAuthorRow('Müller','Thomas').includes('data-first'));
+assert(html.includes('onclick="rhNormalizeAuthorsField()"'));
+assert(html.includes('${rhAuthorEditorHtml()}'));
+assert(html.includes("if(document.getElementById('rh-author-editor')&&!document.getElementById('rh-author-editor').hidden)"));
+// Simulate DOM row controls, applying and canceling without modifying other reference fields.
+let refresh=0,message='';const authors={value:'Müller, Thomas; Schmidt, Anna'};const panel={hidden:false};const row=(l,f)=>({querySelector:key=>({value:key==='[data-last]'?l:key==='[data-first]'?f:'',focus(){}})});context.rhEditorDraft={};
+const samples=[row('Schmidt','Anna'),row('Müller','Thomas')];
+context.document={getElementById:id=>id==='rh-authors'?authors:id==='rh-author-editor'?panel:null,querySelectorAll:sel=>sel==='#rh-author-rows .rh-author-row'?samples:[]};context.rhRefreshPreview=()=>refresh++;context.notify=x=>message=x;
+assert.strictEqual(context.rhApplyAuthors(),true);assert.strictEqual(authors.value,'Schmidt, Anna; Müller, Thomas');assert.strictEqual(panel.hidden,true);assert.strictEqual(refresh,1);
+panel.hidden=false;context.rhCancelAuthors();assert.strictEqual(authors.value,'Schmidt, Anna; Müller, Thomas');assert.strictEqual(panel.hidden,true);
+samples[0]=row('','Anna');assert.strictEqual(context.rhApplyAuthors(),false);assert(message.includes('Nachnamen'));
+console.log('Author editor v0.14.3: parse, ambiguity, UI wiring, apply/cancel and validation passed');

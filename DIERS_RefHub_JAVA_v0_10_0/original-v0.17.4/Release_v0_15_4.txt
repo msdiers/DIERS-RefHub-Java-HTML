@@ -1,0 +1,4 @@
+DIERS RefHub v0.15.4 – Testrelease
+Aenderungen und Testbericht: beiliegende Markdown-Dateien.
+Start unter Windows: RefHub_starten.bat
+Vor Versionswechsel lokale SQLite-Bibliothek sichern.
