@@ -1,0 +1,6 @@
+DIERS RefHub v0.13.2 – Word Export
+- Erstellt DOCX anhand ExportTemplate.dotx (Kopfzeilen, Layout, PubList-Absatzformat)
+- APA-7-Arbeitsausgabe fuer mehrere Typen; kursiver Journal-/Buchtext, optionale RefHub-Nummern
+- TXT/HTML unveraendert
+- Keine Datenbankmigration, keine neue Installation erforderlich
+- Eingeschraenkt: kein CSL-validierter APA-Prozessor; Word-Vorlage ist fest mitgeliefert und nicht frei editierbar in der Anwendung.

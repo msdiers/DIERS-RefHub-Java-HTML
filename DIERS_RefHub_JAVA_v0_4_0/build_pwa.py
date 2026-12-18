@@ -1,0 +1,201 @@
+from pathlib import Path
+import hashlib
+import re
+
+
+ROOT = Path(__file__).resolve().parent
+SOURCE = ROOT / "original-v0.17.4" / "DIERS_RefHub_v0_16_6.html"
+ASSETS = ROOT / "assets"
+VERSION = "0.4.0"
+
+
+def build():
+    source = SOURCE.read_text(encoding="utf-8-sig")
+    matches = list(re.finditer(r"<script>\s*(.*?)\s*</script>", source, re.S | re.I))
+    if len(matches) != 2:
+        raise RuntimeError(f"Expected two original inline scripts; found {len(matches)}")
+
+    core, workflows = (match.group(1) for match in matches)
+    core, seed_count = re.subn(r"const seed=\[[\s\S]*?\];", "const seed=[];", core, count=1)
+    if seed_count != 1:
+        raise RuntimeError("Original demo seed block was not found")
+    enrich_count = core.count(" await rhScholarEnrichPending(target);")
+    core = core.replace(
+        " await rhScholarEnrichPending(target);",
+        " if(window.RefHubPwa)rhScholarPending.forEach(r=>{r.enrichNote='Kein automatischer Metadatenabruf; es werden nur Angaben aus der lokalen BibTeX-Datei importiert.'});else await rhScholarEnrichPending(target);",
+    )
+    if enrich_count != 1:
+        raise RuntimeError("BibTeX enrichment hook was missing or ambiguous")
+    core = core.replace(
+        "Fehlende APA-7-Kernfelder werden über Crossref und OpenAlex gesucht.",
+        "Fehlende Angaben bleiben leer; diese Local-First-PWA fragt keine Metadatenserver ab.",
+    )
+    core = core.replace(
+        "Kernfelder werden geprüft, fehlende Daten aus DOI- oder Titelrecherche ergänzt.",
+        "Kernfelder werden lokal geprüft; fehlende Angaben bleiben unverändert leer.",
+    )
+    csl_id_assignment = "const out={type:RH_CSL_KIND[r.type]||'document',title:String(r.title),id:String(r.id||'')};"
+    if core.count(csl_id_assignment) != 1:
+        raise RuntimeError("CSL export identifier assignment was missing or ambiguous")
+    core = core.replace(
+        csl_id_assignment,
+        "const out={type:RH_CSL_KIND[r.type]||'document',title:String(r.title)};",
+    )
+    no_progress_guard = "if(nextOffset<=offset)throw new Error('Abruf ohne Fortschritt.');"
+    if core.count(no_progress_guard) != 1:
+        raise RuntimeError("Research pagination progress guard was missing or ambiguous")
+    core = core.replace(
+        no_progress_guard,
+        "if(nextOffset<=offset&&offset<total)throw new Error('Abruf ohne Fortschritt.');",
+    )
+    core = core.replace("let refs=load('refhub_refs_v1',seed)", "let refs=load('refhub_refs_v1',[])")
+    core = core.replace("view='library',activeGroup='',selected='r1'", "view='library',activeGroup='',selected=''")
+    core = core.replace("DIERS RefHub v0.16.6:", "DIERS RefHub PWA v0.1.0:")
+    core = core.replace("if(data.app!=='DIERS RefHub'||data.version!=='0.16.6')",
+                        "if(!window.RefHubPwa&&(data.app!=='DIERS RefHub'||data.version!=='0.16.6'))")
+    core = core.replace(
+        "nextSequence:Number(localStorage.getItem('refhub_seq_next_v1'))||1})",
+        "nextSequence:Number(localStorage.getItem('refhub_seq_next_v1'))||1,baseRevision:window.RefHubPwa.revision})",
+    )
+    core = core.replace(
+        "Demo-Bibliothek: Die Ausgangsreferenzen sind ausdrücklich fiktiv. Referenzen und Gruppen werden in der lokalen SQLite-Datenbank gespeichert. Ein gemeinsamer Teamserver ist noch nicht implementiert.",
+        "Private Bibliothek: Referenzen und Einstellungen werden lokal in IndexedDB dieses Browsers gespeichert. Teamfunktionen sind in v0.1.0 noch nicht angebunden.",
+    )
+    core = core.replace(
+        "Die lokale SQLite-Datenbank ist die primäre Datenquelle. Browserdaten dienen nur als vorübergehende Ausfallsicherung.",
+        "Die private Bibliothek wird lokal in IndexedDB gespeichert. Private Daten werden nicht an einen Teamserver übertragen.",
+    )
+    core = core.replace("Prototyp</h3>", "PWA v0.1.0</h3>")
+    core = core.replace(
+        " ${button('Demodaten zurücksetzen','resetData()')}",
+        "",
+    )
+    core = core.replace(
+        "In der Desktop-Version werden die lokale Datenbank, Server-Verbindung, Sprache, Vorlagen und Synchronisationsoptionen hier konfiguriert.",
+        "Externe Recherche, klinische Bewertung und Team-Synchronisation sind in v0.1.0 noch nicht portiert. Die Sicherung und Wiederherstellung lokaler Daten ist oben verfügbar.",
+    )
+    core = core.replace(
+        "Noch kein Unternehmensserver verbunden.",
+        "Der zentrale Teamserver ist in v0.1.0 noch nicht angebunden.",
+    )
+    core = core.replace(
+        "Geplant: Owner / Editor / Viewer, private Gruppen als Standard, Gruppenfreigaben mit ausgewählten Teammitgliedern, Versionskonflikte und Offline-Synchronisation. Der Prototyp sendet keine Daten an einen Server.",
+        "Teamfreigaben, Rollen, Konfliktauflösung und Synchronisation sind noch offen. Private Bibliotheksdaten bleiben lokal.",
+    )
+    core = core.replace("Referenz aus dieser Demo-Bibliothek löschen?",
+                        "Diese Referenz aus der privaten Bibliothek löschen?")
+    core = core.replace(
+        "function resetData(){if(!confirm('Alle Änderungen in dieser Demo löschen und fiktive Ausgangsdaten wiederherstellen?'))return;refs=structuredClone(seed);refs.forEach(r=>r.sequence=null);rhMigrateSequences();groups=['Klinische Bewertung','Ganganalyse','Validierungsstudien','Prothesenversorgung'];checked.clear();selected='r1';persist();nav('library')}",
+        "function resetData(){notify('Daten zurücksetzen ist in v0.1.0 nicht verfügbar.')}",
+    )
+    core = core.replace(" ${button('Daten als JSON herunterladen','downloadJson()')}", "")
+    core = core.replace(
+        "PubMed, Europe PMC und OpenAlex direkt durchsuchen und Treffer in die Bibliothek übernehmen",
+        "PubMed, Europe PMC und OpenAlex durchsuchen; Scholar/ResearchGate im Browser öffnen",
+    )
+    core = core.replace(
+        "PubMed, Europe PMC und OpenAlex: direkte Suche über offizielle Schnittstellen. Bei über 1.000 Fundstellen bitte die Suchanfrage eingrenzen. Google Scholar: Suche im Browser, BibTeX-Zitation in RefHub importieren. ResearchGate: Suche im Browser. Es werden keine automatisierten Scholar-Abfragen durchgeführt.",
+        "PubMed, Europe PMC und OpenAlex verwenden offizielle Schnittstellen; Suchanfragen werden an die gewählte Quelle gesendet. Maximal 1.000 Treffer. Scholar und ResearchGate öffnen sich im Browser; kein Scraping.",
+    )
+    core = core.replace(
+        "Externe Recherche, klinische Bewertung und Team-Synchronisation sind in v0.1.0 noch nicht portiert. Die Sicherung und Wiederherstellung lokaler Daten ist oben verfügbar.",
+        "Recherche und klinische Bewertung sind lokal verfügbar. Team-Synchronisation und automatischer PDF-Abruf bleiben offen. Sicherung und Wiederherstellung lokaler Daten sind verfügbar.",
+    )
+    core = core.replace("SQLite", "IndexedDB")
+    workflows = workflows.replace("saved in SQLite.", "saved in the local browser database.")
+    workflows = workflows.replace("SQLite", "IndexedDB")
+    workflows = workflows.replace(
+        "Demo-Bibliothek: Die Ausgangsreferenzen sind ausdrücklich fiktiv. Referenzen und Gruppen werden in der lokalen SQLite-Datenbank gespeichert. Ein gemeinsamer Teamserver ist noch nicht implementiert.",
+        "Private Bibliothek: Referenzen und Einstellungen werden lokal in IndexedDB dieses Browsers gespeichert. Teamfunktionen sind in v0.1.0 noch nicht angebunden.",
+    )
+    workflows = workflows.replace(
+        "Demo library: initial references are fictional. References and groups are stored in the local SQLite database. A shared team server is not yet implemented.",
+        "Private library: this browser stores references and settings in IndexedDB. Team features are not connected in v0.1.0.",
+    )
+    workflows = workflows.replace(
+        "The local IndexedDB database is the primary data source. Browser data are only a temporary fallback.",
+        "This browser stores the private library in IndexedDB. Private data are not sent to a team server.",
+    )
+    workflows = workflows.replace(
+        "Demonstrationsdaten sind fiktiv",
+        "Private Daten bleiben lokal",
+    )
+    workflows = workflows.replace("Demo records are fictional", "Private data remain local")
+    workflows = workflows.replace(
+        "Demo-Bibliothek: Die Ausgangsreferenzen sind ausdrücklich fiktiv. Referenzen und Gruppen werden in der lokalen IndexedDB-Datenbank gespeichert. Ein gemeinsamer Teamserver ist noch nicht implementiert.",
+        "Private Bibliothek: Referenzen und Einstellungen werden lokal in IndexedDB dieses Browsers gespeichert. Teamfunktionen sind in v0.1.0 noch nicht angebunden.",
+    )
+    workflows = workflows.replace(
+        "Demo library: initial references are fictional. References and groups are stored in the local IndexedDB database. A shared team server is not yet implemented.",
+        "Private library: this browser stores references and settings in IndexedDB. Team features are not connected in v0.1.0.",
+    )
+    workflows = workflows.replace("'● Lokal · Demo-Modus':'● Local · Demo mode'",
+                                  "'● Lokal · Privat':'● Local · Private'")
+    workflows = workflows.replace(
+        "DIERS RefHub · UI-Prototyp v0.16.6 · Demonstrationsdaten sind fiktiv",
+        "DIERS RefHub · PWA v0.1.0 · Privatdaten bleiben lokal",
+    )
+    workflows = workflows.replace(
+        "DIERS RefHub · UI-Prototyp v0.16.6 · Private Daten bleiben lokal",
+        "DIERS RefHub · PWA v0.1.0 · Privatdaten bleiben lokal",
+    )
+    workflows = workflows.replace(
+        "DIERS RefHub · UI prototype v0.16.6 · demo data are fictional",
+        "DIERS RefHub · PWA v0.1.0 · private data stay local",
+    )
+    core = core.replace("0.1.0", VERSION)
+    workflows = workflows.replace("0.1.0", VERSION)
+
+    ASSETS.mkdir(exist_ok=True)
+    (ASSETS / "legacy-core.js").write_text(core, encoding="utf-8", newline="\n")
+    (ASSETS / "legacy-workflows.js").write_text(workflows, encoding="utf-8", newline="\n")
+
+    loader = '<script>window.RefHubPwa.loadLegacy(["assets/legacy-core.js","assets/legacy-workflows.js","assets/pwa-imports.js"]);</script>'
+    output = source
+    for index, match in reversed(list(enumerate(matches))):
+        output = output[:match.start()] + (loader if index == 0 else "") + output[match.end():]
+
+    output = output.replace("</head>", """<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#123047">
+<meta name="description" content="Lokale Literaturverwaltung und Teamzusammenarbeit">
+<script src="pwa-bootstrap.js"></script>
+</head>""", 1)
+    output = output.replace("</header>", '<div id="rh-pwa-controls" aria-label="Lokale Daten"></div></header>', 1)
+    output = output.replace("DIERS RefHub — UI-Prototyp v0.16.6 · SQLite", "DIERS RefHub — PWA v0.1.0")
+    output = output.replace("PROTOTYP v0.16.6", "PWA v0.1.0")
+    output = output.replace("● Lokal · Demo-Modus", "● Lokal · Privat")
+    output = output.replace("Demonstrationsdaten sind fiktiv", "Privatdaten bleiben lokal")
+    output = output.replace("UI-Prototyp v0.16.6", "PWA v0.1.0")
+    output = output.replace("Lokaler API-Dienst · Referenzen in SQLite, PDFs im lokalen Ordner",
+                            "Privatdaten bleiben in diesem Browser · Teamserver separat")
+    output = output.replace("SQLite: aktiv", "IndexedDB: aktiv")
+    output = output.replace("SQLite: Fehler", "IndexedDB: Fehler")
+    output = output.replace("0.1.0", VERSION)
+
+    pwa_styles = """<style>
+#rh-pwa-controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#rh-pwa-controls .btn{padding:7px 9px;font-size:11px}
+#rh-pwa-status{font-size:10px;color:#527183;white-space:nowrap}
+#rh-pwa-import{display:none}
+@media(max-width:900px){#rh-pwa-status{display:none}}
+</style>"""
+    output = output.replace("</head>", pwa_styles + "\n</head>", 1)
+    (ROOT / "index.html").write_text(output, encoding="utf-8", newline="\n")
+    cache_id = hashlib.sha256(
+        (output + core + workflows + (ROOT / "pwa-bootstrap.js").read_text(encoding="utf-8")).encode("utf-8")
+    ).hexdigest()[:12]
+    worker = (ROOT / "service-worker.js").read_text(encoding="utf-8")
+    worker, count = re.subn(
+        r'const CACHE_NAME = "diers-refhub-pwa-v[0-9.]+(?:-[a-f0-9]+)?";',
+        f'const CACHE_NAME = "diers-refhub-pwa-v{VERSION}-{cache_id}";',
+        worker,
+        count=1,
+    )
+    if count != 1:
+        raise RuntimeError("Service worker cache name is missing or ambiguous")
+    (ROOT / "service-worker.js").write_text(worker, encoding="utf-8", newline="\n")
+    print(f"Built {ROOT / 'index.html'} from {SOURCE}")
+
+
+if __name__ == "__main__":
+    build()
